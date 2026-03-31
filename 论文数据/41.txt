@@ -1,0 +1,562 @@
+ABS debuts digital twin to enhance safety, cut downtime, and extend lifespan of FPSOs, FLNGs, and FSRUs (offshore energy)
+October 28, 2025, by Melisa Cavcic
+The American Bureau of Shipping (ABS), a classification society, has launched a real-time 3D structural digital twin life-cycle management tool, which is a web-based solution tailored for floating production storage and offloading (FPSO), floating liquefied natural gas (FLNG), and floating storage and regasification unit (FSRU) owners and operators.
+ABS’ EagleTwin structural digital twin is said to integrate inspection and Class data with any computerized maintenance management system (CMMS) for comprehensive structural life-cycle management, in an attempt to improve safety of offshore operations by enabling a better understanding an asset’s condition for compliance and safety.
+The cloud-based software is a SOC Type 2 platform, seen as the gold standard in data security, and is available worldwide through the ABS MyFreedom portal. EagleTwin also entails specialized tools for gauging, planning, and CAD features, providing enhanced accuracy and efficiency in structural assessments.
+This solution, which provides an interactive 3D digital representation of an offshore asset, enables more informed decision-making for repair and inspection operations by giving operators a more complete picture of the structural health of their offshore asset.
+John McDonald, ABS President and COO, commented: “EagleTwin is designed to tackle some of the key challenges of offshore asset management and inspection planning. By providing operators with a dynamic digital twin, our tool delivers real-time insights into asset conditions and risk factors, enabling more informed decision-making and early detection of potential issues.
+“This not only enhances safety and operational efficiency but also helps protect and maximize the market value of critical assets—reducing unplanned downtime, extending asset life, and supporting long-term investment strategies.”
+This launch comes months after ABS gave its blessing to SBM Offshore’s NearZero FPSO design, which incorporates low-carbon technologies that are perceived to collectively create a near-zero Scope 3 carbon emissions profile, achieving up to an 80% cut in greenhouse gas (GHG) emissions.
+
+ABS, KRISO level up small modular nuclear reactors collab (offshore energy)
+October 28, 2025, by Naida Hakirevic Prevljak
+Classification society ABS and the Korea Research Institute of Ships & Ocean Engineering (KRISO) have signed a memorandum of understanding (MOU) to cooperate on the application of small modular reactors (SMRs) in the marine and offshore sectors.
+As informed, the agreement establishes a framework for both organizations to exchange information and engage in joint research projects related to concept designs for an SMR-powered ship and a floating SMR power generation platform. Among the objectives are identifying and developing applicable regulatory guidelines and international standards.
+“Nuclear energy offers unmatched energy density, reliability, and strategic independence. It is emerging as a legitimate, practical, and scalable solution for a wide range of strategic uses such as powering ports and producing hydrogen on the shore side and offshore through floating data centers, synthetic fuel platforms and desalination systems,” Christopher J. Wiernicki, ABS Chairman and CEO, commented.
+“Modern nuclear technologies offer the potential to meet energy demands with a reliable power source in many areas of the marine and offshore markets. ABS is taking a … role in the support of nuclear power projects in the industry through our knowledge of international regulations and development of Class-related related safety requirements. We are proud to work with KRISO to continue these advancements in SMR applications,” Patrick Ryan, ABS Senior Vice President and Chief Technology Officer, said.
+“Our institute is dedicating its research capacity to the development of marine decarbonization technologies, with a particular focus on advancing the application of SMRs to ships and offshore plants. Through this MOU, the integration of ABS and KRISO’s … technological expertise and a well-defined division of roles will accelerate progress in core SMR technologies and secure excellence in this emerging field,” Keyyong Hong, President of KRISO, highlighted.
+Last year, the duo also teamed up to work on advancing commercial SMR-powered ships and floating SMR power generation platforms. Under the deal, ABS was to provide an analysis of applicable regulatory guidelines and international standards for the design of SMR-powered ships, while KRISO agreed to develop core technologies for SMR-powered ships.
+This content is available after accepting the cookies.
+View on Offshore-energy.
+In other news, ABS issued approval in principle (AiP) to the affiliates of South Korean conglomerate HD Hyundai – HD Hyundai Heavy Industries (HHI) and HD Korea Shipbuilding & Offshore Engineering (HD KSOE) – for a concept of a floating SMR unit earlier this year.
+The design is intended to generate electricity offshore and near shore, supporting port facilities and onshore communities.
+
+Hydrogen, ammonia and other new energy commodities to deliver over a quarter of emissions reductions in Asia Pacific, says DNV (DNV)
+Green fuels and feedstocks, including hydrogen, ammonia, sustainable fuels and carbon sequestration, will be responsible for over 25% of emissions reductions in Asia Pacific by 2050, according to a new report from DNV.
+While electrification and renewables will drive most of the energy transition in APAC, new energy commodities (NECs) remain essential, in particular for hard-to-abate sectors. 
+International trade is pivotal to deliver deep decarbonization, with 81% of NECs expected to be cross-border.
+The total NEC market in APAC is estimated to be around USD 1.1 trillion per year - or around 3% of the estimated regional GDP for 2050.
+While most of the region’s net zero transition will be achieved through electrification and the expansion of renewable energy, the latest research from the independent energy expert and assurance provider finds new energy commodities (NECs) will be vital for decarbonizing six sectors: aviation, maritime, steel, power, industrial chemicals and cement.
+Together, these clean fuels will significantly enhance sustainability in the region, accelerating economic development and supporting growing populations, while the increased selection of energy sources will also increase resilience to global price shocks and supply shortages.
+Building on DNV’s Energy Transition Outlook, The role of new energy commodities in decarbonizing Asia Pacific assesses the role of NECs in achieving net zero in APAC and has been launched during the Asia Clean Energy Summit (ACES), held in conjunction with Singapore International Energy Week (SIEW) 2025.
+Amid recent uncertainty surrounding market stimulus for hydrogen and its derivatives - resulting in project delays and slowed investment - DNV’s report aims to spotlight the scale of opportunity by offering practical guidance to unlock potential, such as the industry-led harmonization of standards and certification frameworks, enabling technical interoperability and market access.. 
+Brice Le Gallo, Vice-President and Regional Director, Asia Pacific, Energy Systems at DNV said: “Reaching net zero won’t be possible without NECs, especially in Asia-Pacific where diverse solutions are needed due to the region’s geography. Hydrogen, ammonia, sustainable fuels, and carbon capture are essential for industries that are hard to decarbonize. Without expanding NECs, these sectors risk falling behind.
+“Our study shows that scaling up these technologies will change how energy is traded across the region and will need major investment, strong partnerships and bold innovation. The transformation ahead is huge and both governments and businesses must rise to the challenge."
+Geographical imbalances between countries with cost-efficient supply and those with concentrated industrial demand mean that international trade will play a pivotal role in future APAC energy markets. 
+DNV expects 81% of NECs to be traded and, as a result, scaling these fuels will require pragmatic mechanisms for cross-border interoperability across the region. 
+By 2050, Japan, South Korea and Singapore are expected to be among the largest NEC consumers in APAC, but limited domestic supply will make them heavily reliant on imports. 
+Australia, meanwhile, is well-positioned to lead in meeting regional demand, though emerging regional and international producers are rapidly scaling up and could become strong competitors in the future. 
+“Within the region’s diverse range of countries, six key industries (aviation, maritime, steel, power, industrial chemicals and cement) will depend heavily on NECs to achieve deep decarbonization,” said Thomas Koller, Regional Hydrogen, Ammonia and Sustainable Fuels Lead, Asia Pacific, Energy Systems at DNV.
+“From sustainable aviation fuel in the skies to ammonia and methanol powering ships in Singapore, and hydrogen driving green steel, each sector has a clear pathway. Carbon capture and storage (CCS) will also play a critical role, particularly for steel and cement, where direct electrification is not yet feasible.”
+Meeting demand from these sectors will require extensive new infrastructure across APAC, including some 12 billion solar panels and 2.7 million wind turbines by 2050 – equivalent, for example, to nearly 240 times the current combined solar and wind capacity of Australia.
+In addition, 189 new ports and 1,221 carriers need to be built to support new energy commodity production and trade in the region. 
+DNV’s research pinpoints three strategic priorities to accelerate adoption of new energy commodities across APAC, including building resilient regional supply chains through infrastructure investment and aligned standards. Focus must also be given to managing biomass resources in aviation and maritime through balanced, flexible strategies, as well as enabling carbon capture and storage  for hard-to-abate industries by strengthening market signals with carbon pricing, mandates and certification frameworks.
+Le Gallo added: “The energy transition is already happening, with emissions expected to peak this year. To meet APAC’s climate goals, we need to completely rethink how energy is made, moved and used.
+“Strong policies across all countries are crucial to speed up the use of new energy sources and tackle challenges like high costs, lack of infrastructure and inconsistent standards. Full regional alignment is tough, but practical cooperation between countries can help scale up industrial decarbonization.”
+
+DNV sets up $200m fund for research into autonomy and societal risks (tradewinds)
+Class society supporting external projects in the Nordic region
+Det Norske Veritas Foundation chair Jon Fredrik Baksaas (left) with DNV CEO Remi Eriksen.Photo: DNV
+Published 27 October 2025, 15:55
+Norwegian class society DNV has set up a new NOK 2bn ($200m) research fund to support external projects in the Nordic region.
+The giant group said the fund will generate dividends of between NOK 50m and NOK 100m each year.
+The aim is to back research that benefits both industry and wider society in the following three areas: autonomy, new critical raw materials and societal risks.
+The fund has been set up by the independent Det Norske Veritas Foundation.
+“We are proud to establish a research fund of this size. It is an important and long-term contribution to strengthening scientific basic research in the Nordic region,” said Jon Fredrik Baksaas, chair of the foundation.
+“We hope the fund will generate positive ripple effects for businesses, society and people.”
+The first allocation is planned for the fourth quarter of next year. Funding will last at least until 2030, overseen by a dedicated committee of both external and internal members.
+“This is excellent news. A research fund of this scale will have a significant impact on Norwegian and Nordic basic research,” said Norway’s minister of research and higher education, Sigrun Aasland.
+“I would like to commend DNV as a knowledge-based company for taking the lead in supporting research. To address the major societal challenges we face, we need more private companies to invest in research.”
+Hovik-based DNV first set up a research department in 1954 and continues to invest 6% of its revenue into research, development and innovation.
+The new fund is in addition to this existing commitment and will focus solely on financing external work.
+“The research fund will support basic research within safety, sustainability and digital systems to promote scientific progress and knowledge development,” added DNV chief executive Remi Eriksen.
+“This will create a foundation for value creation in areas such as autonomy, new raw materials and sustainable societies.”
+Last week, DNV said nuclear power has the potential to be a viable economic option for shipowners by 2050 if the industry sticks to its current green targets.
+A study led by the class society found that major economic and regulatory hurdles meant small reactors on ships were a financial non-starter before the industry embarked on its drive to net-zero emissions by 2050.
+The high cost of green fuels has made the industry revisit nuclear as a viable option — but it would remain out of reach if shipping dumps its emission-cutting targets, DNV said.
+
+Maritime nuclear propulsion hinges on costs and acceptance, says DNV (shippingwatch)
+A new white paper offers insights into the technological maturity and financial costs associated with nuclear propulsion for ships.
+Maritime nuclear propulsion is gaining interest, but there are still key challenges to address if shipowners are to adopt it as a maritime fuel, according to a white paper from Norwegian classification society DNV.
+While nuclear propulsion is used on a small number of military navy vessels, no civilian maritime nuclear facilities have been commissioned in more than four decades.
+”Nuclear propulsion, once regarded as a distant prospect, is now under active consideration as a real option for the commercial maritime fleet,” writes Ole Christen Reistad, senior principal researcher and lead author of the DNV paper.
+The white paper on nuclear propulsion – presented Wednesday this week – offers updates on reactor concepts currently being developed for marine use and its costs.
+The most important characteristics for reactors to be installed on vessels is that they have to be compact and require infrequent refuelling, and managing them should be guaranteed to be safe.
+Several companies are working on technologies such as pressurized water reactors (PWRs), gas-cooled reactors, and heat-pipe reactors, among others.
+Innovative technology must however give cost-effective benefits tailored for maritime use, in order to make nuclear propulsion a fuel of choice.
+“For nuclear propulsion to become commercially viable in shipping, the business case must account for the full lifecycle costs, including fuel supply, reactor maintenance, and waste management,” DNV’s Reistad writes.
+Energy production, storage and management
+The supply chain for nuclear energy production has faced some setbacks. New land-based nuclear power plants have shown a wide range of costs, and European and US reactors have experienced significant cost overruns, ranging from 76% to 190% after inflation adjustments.
+Small Modular Reactors (SMRs) are expected however to see increased investment over the next 25 years, and their advancements in reactor designs offer potential for more cost-effective nuclear energy and therefore also maritime nuclear propulsion systems in the future.
+Investment should also be directed to ports for bunkering, as currently refuelling logistics are to be found only on specialized ports.
+Like most energy sources, nuclear energy also comes with a by-product - namely, nuclear radioactive waste.
+Development of dedicated storage and disposal of spent nuclear fuel, says the analysis, will be fundamental for the credibility of the supply chain.
+Safety and trust
+Nuclear propulsion will demands a highly skilled crew, which will increasing operational costs.
+Safety, security and non-proliferation of radiation will need to be a priority especially at a regulatory landscape. Rules will need to be clearly outlined, together with new standards for fuel management and ship constructions, among others.
+The analysis considers nuclear energy as a potential cornerstone of the future of the maritime energy transition but also points to bottlenecks.
+“Its acceptance will depend not only on technical performance but also on the confidence of the public it serves,” writes Ole Christen Reistad, senior principal researcher and lead author at DNV.
+
+FLOWRA and ClassNK to collaborate (NK)
+Tokyo, 28th October 2025
+The Floating Offshore Wind Power Technology Research Association (FLOWRA) of Japan and Nippon Kaiji Kyokai (ClassNK) have signed today, 28th October 2025, a Memorandum of Understanding to explore technology development cooperation in the field of floating offshore wind. FLOWRA and ClassNK will explore the possibilities of collaboration in floating offshore wind development.
+FLOWRA is a technical research association that works with overseas organisations to research and develop common basic technologies for floating offshore wind to reduce costs and risks.
+ClassNK is an independent, non-profit international classification society, ensuring maritime safety and environmental protection through comprehensive inspection and certification services across a global network.
+Comments by Masakatsu Terazaki, Chairperson of FLOWRA Board of Directors
+ClassNK is a globally respected classification society with a long history and proven achievements. It has consistently contributed to maritime safety, the protection of human life, and the preservation of the marine environment. In recent years, it has taken on a key role in promoting a carbon-neutral society by providing impartial inspection and certification services in the renewable energy sector, including offshore wind.
+Since FLOWRA was founded, we have built a strong working relationship with ClassNK through technical exchanges and expert advice on the development and standardisation of floating offshore wind technologies. Signing this formal agreement strengthens our partnership and supports the advancement of technology and its early integration into society.
+Comments by Hayato SUGA, President & CEO of ClassNK
+The development of technologies, standards, and specifications that FLOWRA aims to establish as a common foundation for floating offshore wind power will play a vital role in the large-scale deployment and industrialization of floating offshore wind power in the future. We fully endorse this objective and have consistently worked with FLOWRA, and, and we are honored to formally conclude a Memorandum of Understanding (MoU) with FLOWRA.
+ClassNK has been engaged in the field of floating offshore wind power to promote its safe implementation in society, including involvements in Wind Farm Certification, class registration, and Marine Warranty Survey for demonstration projects off the coasts of Fukushima, Goto, and Kitakyushu (cities in Japan) as well as in the formulation of standards in cooperation with the Government of Japan. Leveraging the knowledge and experience we have accumulated through these activities, we will work together with FLOWRA to contribute to technological development, standardization, and the accelerated social implementation of floating offshore wind power.
+
+ClassNK Customer Hub - Ship in Service - Release of seamless electronic application function (NK )
+30 October 2025
+ClassNK Customer Hub - Ship in Service
+ClassNK Customer Hub - Ship in Service - is a web portal service that can be conveniently used by shipowners and management companies.
+In addition to the existing functions of NK-SHIPS, it aims to establish a superior connection between shipowners, management companies and ClassNK through a seamless electric application as well as function as a hub for other systems (Our web service and other external ship management software).
+The seamless electronic application function has been released on 30 October2025. Through the ClassNK Customer Hub - Ship in Service -, our customers can easily submit electronic applications while checking Certificate/Status information online. Applications can also be viewed, edited, or canceled after submission. Each application is accompanied by one of the following statuses:
+Applied : Under review for acceptance
+Registered : Application successfully accepted
+Assigned : Surveyor / Auditor has been designated
+Serviced : Requested service has been completed
+Completed : Administrative processing is underway
+Functionality will gradually expand in different phases to provide a greater service for our customers.
+For more details about this service including the seamless electronic application function, please refer to the brochure and manual below, or visit the dedicated website accessible via the link in the image.
+
+Bureau Veritas Supports New China-France Green Shipping Corridor (BV)
+Oct. 27 2025
+Bureau Veritas Marine & Offshore (BV) participated in the 2025 North Bund Forum, co-hosted by China’s Ministry of Transport and the Shanghai Municipal People's Government. The forum, themed “Collaboration for Sustainable Global Shipping Development”, brought together over 400 leaders to promote maritime sustainability. A key focus was the International Green Shipping Corridor Cooperation Initiative, including the launch of the joint green shipping corridor between Ningbo-Zhoushan Port in China and HAROPA Port in France — a collaborative effort to advance maritime decarbonization.
+Alex Gregg-Smith, Senior Vice President, Asia Pacific (APA) at Bureau Veritas Marine & Offshore (fourth from the left), at the opening ceremony of 2025 North Bund Forum.
+At the forum, 30 major cooperation outcomes were announced, including the seven-point framework of the Green Shipping Corridor Initiative. This framework supports the development of an international green corridor network, clean energy vessels, near-zero-carbon ports, and sustainable fuel supply and certification systems.
+The corridor between Ningbo-Zhoushan and HAROPA Ports is a strategic partnership involving Bureau Veritas Marine & Offshore, Zhejiang Provincial Seaport Investment & Operation Group, HAROPA Ports, MSC Group, MSC Terminal Investment Limited, CMA CGM, and the China Waterborne Transport Research Institute. Building on a Memorandum of Understanding signed during the Maritime Silk Road Forum, the corridor exemplifies broad cooperation across ports, shipping lines, classification societies, and research institutions.
+As a core technical partner, BV will provide technical support for corridor development and emissions reduction. It will work with stakeholders to advance the corridor from initiative to implementation through certification and innovative solutions.
+
+Bureau Veritas calls for greater regulatory alignment to unlock nuclear powered shipping by 2045 (BV)
+Oct. 28 2025
+Bureau Veritas Marine & Offshore (BV), a world leader in testing, inspection, and certification, has published a summary report – titled Maritime Nuclear Development – which outlines how the technological viability, alongside significant safety improvements in modern nuclear propulsion systems, could lead to full operational deployment by 2045. However, the report stresses that while nuclear propulsion, and Floating Nuclear Power Plants (FNPPs), are technologically feasible, regulatory and liability frameworks must urgently evolve to enable safe and sustainable deployment.
+The study highlights the need for a greater convergence between the International Maritime Organization (IMO) and the International Atomic Energy Agency (IAEA) to create a coherent global framework for nuclear-powered shipping. Existing conventions, including the 1981 Nuclear Ship Code, are ill-equipped to support the development and integration of modern nuclear systems and must be revised if the technology is to move beyond pilot projects.
+BV’s report confirms that the first Small Modular Reactors (SMRs) could be deployed in maritime applications from as early as 2030, beginning with port-to-port operations and national-level projects, before wider international adoption. Furthermore, the report details the improved safety profile of Gen IV SMR technology (also known as advanced modular reactors or AMRs), which brings the promise of passive safety designs and provides “walk-away-safe” conditions for a shut down without external power of human action.
+However, in order to facilitate the deployment of SMRs, new regulatory provisions and liabilities frameworks are needed to accommodate the unique aspects of civil maritime nuclear application.
+Growing momentum is already visible, with initiatives such as the IAEA’s Atomic Technology License for Applications at Sea (ATLAS) expected project, combined with the IMO’s first steps to review the 1981 Nuclear Ship Code. However, if the industry is to realize the potential of nuclear propulsion technology, renewed cooperation from the insurance community through the reopening of the 1962 Brussels Convention is essential. As dedicated land infrastructure and a robust supply chain will be needed, this will call for greater support for nuclear power as a clean energy source from financial institutions.
+
+IMO bans ‘forever chemical’ from shipboard fire extinguisher use （LL）
+28 Oct 2025
+Solas and HSC updates are set to kick in on January 1, 2026
+USE or storage of fire-extinguishing media containing the ‘forever chemical’ perfluorooctane sulfonic acid is to be banned on ships from the start of next year.
+The new restrictions form part of updates to the Safety of Life at Sea and High-Speed Craft codes agreed by the International Maritime Organization, according to loss-prevention advice from P&I club Gard.
+PFOS, as it is known, is resistant to heat and is able to repel both oil and water. Historically, it was considered ideal for a wide range of industrial applications.
+These included firefighting foams, particularly those used to tackle so-called Class B fires involving flammable liquids.
+However, PFOS does not break down easily in the environment and can contaminate soil, surface waters, groundwater, drinking water and the food chain.
+It also accumulates in living organisms over time and has been associated with serious health risks, including cancer, liver damage, cardiovascular disease and infertility.
+As a result, it was classified as a persistent organic pollutant under the 2009 Stockholm Convention, and land-based fire brigades in many countries stopped using it long ago.
+However, it is still permitted in certain jurisdictions and on many vessels. Furthermore, many PFOS-based firefighting foams have a long shelf life and may have been supplied to ships prior to regulatory updates.
+The IMO has now acted by adopting amendments to Solas Chapter II-2 and the 1994 and 2000 High-Speed Craft codes.
+These changes regulate the on board use and storage of fire-extinguishing media containing PFOS in both fixed and portable firefighting systems and equipment.
+The maximum allowable concentration limit has been set at 10 mg per kg, which equates to 0.001% by weight.
+New vessels constructed on or after January 1, 2026 must comply upon delivery. Existing vessels must comply no later than the first survey conducted on or after January 1, 2026.
+Gard recommends that owners ensure compliance by adopting a structured compliance plan.
+This should include a review of system inventories and safety certificates, in order to identify all firefighting systems and equipment that contain PFOS-based extinguishing media.
+Where documentation is unavailable, this will entail sampling and testing the equipment in accordance with a recognised standard.
+Non-compliant extinguishing media should be removed or replaced and delivered to appropriate shore-based reception facilities. Tanks and systems should then be thoroughly cleaned to remove any residues.
+All replacement kit should be type-approved and certified in accordance with applicable IMO guidelines. Documentation to prove this point — such as the manufacturer’s declaration and laboratory test reports — should be kept.
+However, a simple statement from the manufacturer proclaiming the foam PFOS-free may not be sufficient. A proper declaration should include details such as type, production period, batch number, and reference to the type approval certificate.
+Compliance must then be verified by the flag state or a recognised organisation.
+The presence of PFOS may be recorded in a ship’s Inventory of Hazardous Materials for Hong Kong Convention purposes. Owners should update their IHM if necessary, in line with both EU and IMO requirements.
+Classification societies can advise in the case of any difficulties, Gard added.
+
+Major flag states backed postponing IMO Net Zero Framework (seatrade)
+Only three of the member states of the IMO in the top 10 flag-states voted against delaying the NZF discussions by a year.
+October 28, 2025
+The majority of top flag states voted either in favour of postponing the Net Zero Framework (NZF) by a year, or abstained, according to figures released by the IMO.
+A readout of the voting on whether or not to adjourn the recent extraordinary meeting of the Marine Environment Protection Committee (MEPC) by a year showed that world’s two largest flag states – Liberia and Panama voted in favour of the postponement.
+Of 106 yes and no votes there was a simple majority of 54 voting yes, while a further 21 member states abstained and eight were not present.
+The world’s fourth and sixth largest flag states Hong Kong and China voted in favour of the adjournment with China representing both registries as Hong Kong is a Special Administrative Region of the East Asian giant. The eighth largest-flag state Bahamas also voted in favour of postponing the NZF.
+The world’s ninth and tenth largest flag-states, and also two of the world’s largest shipowning nations, Greece and Japan respectively, abstained from the vote.
+Of the top 10 flag states only three voted in against the adjournment. These were third largest – Marshall Islands, fifth place Singapore, and Malta which runs the seventh largest ship registry. 
+The low-lying Pacific archipelago of the Marshall Islands is particularly worried over the impact climate change and rising sea levels which could put much of the country underwater. The island city state of Singapore is also increasingly concerned over rising sea levels and has been active in backing maritime decarbonisation including setting up the largely industry funded Global Centre for Maritime Decarbonisation.
+While EU nations have been strongly supportive of the NZF as a bloc joining Greece in abstaining was another major shipping nation - Cyprus.
+While voting in favour of the adjournment does not equal outright opposition to the NZF the fact it was backed by major flag state and shipowning nations potentially makes the process of approving the framework more difficult. Even the current requirement for tacit acceptance would be tipped against by objection of parties controlling 50% of global shipping tonnage. 
+Should it be shifted to explicit acceptance, as there was a reported move to do at the extraordinary prior to the adjournment vote, achieving the required two-thirds acceptance level from states representing over 50% of tonnage would be even more difficult and a process that could drag on for many years.
+Meanwhile the NZF will continue to face considerable opposition from the US, Saudi Arabia and other oil and gas producing states. Bahrain, Iran, Kuwait, Malaysia, Qatar, Russia, Saudi Arabia, UAE, and US were all among states that voted in favour the adjournment.
+
+Progress at IMO green talks despite MEPC delay （LL）
+27 Oct 2025
+Intersessional talks on the IMO’s carbon price showed a contrast with the acrimonious MEPC talks from the week before, according to reports. But it’s still unclear what the technocrats can achieve amid the broader political impasse
+INTERNATIONAL Maritime Organization green talks held in the wake of the Marine Environment Protection Committee bombshell have suggested countries can still make progress on carbon pricing, according to green shipping researchers present.
+The pivotal MEPC meeting was adjourned for a year on October 17, throwing the IMO’s emissions work plan into doubt, because of divisions over its plan to tax some big ships’ greenhouse gas emissions.
+But the intersessional working group on greenhouse gas emissions (ISWG-GHG) meeting went ahead as planned last week, despite doubts about whether its Net-Zero Framework will be adopted next year.
+The ISWG is a technical forum, closed to the press, for countries to work on the nuts and bolts of the NZF, on questions such as how the money from a carbon tax should be spent, and how to rank and reward alternative ship fuels.
+The UCL Shipping and Oceans Research Group said in a report that the talks were promising despite the challenges witnessed at MEPC the week before.
+“We observed constructive participation from all parties — including those with prior concerns — which led to real progress on key technical guidelines,” UCL research fellow Annika Frosch said.
+“Even previously contentious topics such as the Net-Zero Fund experienced broad and active involvement from many delegations, helping to clarify priorities like establishing the Governing Board and fundamental principles to guide the fund’s future work.”
+UCL’s report on the ISWG-GHG session, which was off limits to the press, said the reward mechanism would likely remain fluid, though there was good support among governments for differentiating rewards to different fuels.
+UCL said the definition of zero or near-zero (ZNZ) fuels looked unlikely to go beyond the detail in the Marpol amendment so far, based on the discussion last week.
+That means a GHG fuel intensity (GFI) score below 19 grams of CO2 equivalent per megajoule before 2035 and 14 gCO2e per MJ after 2035.
+Greens want a stricter definition so that polluting options, such as crop-based biofuels, aren’t given subsidies over hydrogen-based e-fuels. The latter are more expensive though, so can be expected to face political resistance.
+There were mixed signals on the Net-Zero Fund at last week’s talks, judging by delegates’ submissions.
+“Some were keen to move forwards with urgency and develop some initial governing provisions that would provide a minimum further clarity, but there was also opposition to this,” UCL said.
+UCL professor Tristan Smith said adoption was still a possibility. But the future adoption could depend on further blocking by the US and Saudi Arabia.
+“Even if there are sound fundamentals for IMO action, the state of geopolitics in 12 months’ (or more) time will likely still be significant to success or failure,” Smith said.
+Lloyd’s Register, a class society, said in a report that countries want further work done on the legal status of the Net-Zero Fund’s governing provisions, and on the participation of non-parties and observer organisations to its governing board.
+LR said the green lifecycle assessment guidelines could be amended at MEPC84, which will be held in April or May 2026.
+LR added that since the last MEPC didn’t officially finish, several Marpol changes were not adopted, though these had nothing to do with the NZF.
+These include the designation of the North-East Atlantic Ocean as an Emission Control Area for NOx, SOx and particulate matter.
+If adopted, it would have come into force on March 1, 2027 and for into effect for SOx emissions on March 1, 2028.
+
+Tripartite reaffirms support for IMO as global regulator (ICS)
+28 October 2025
+In light of recent developments, the Tripartite participating organisations reaffirmed their support to the International Maritime Organization (IMO) as the global regulator for international shipping, capable of delivering effective regulations in close collaboration with the maritime community.
+The Tripartite Forum of shipbuilders, shipowners and classification societies convened for their annual conference in Busan, South Korea, bringing together more than 70 delegates from 13 countries.
+The Tripartite has been meeting for over two decades and has a distinguished record of tackling the most significant engineering challenges, notably initiating the development of the Common Structural Rules for bulk carriers and tankers, Permanent Means of Access for tankers, and the mandatory standards for coating ballast and cargo tanks.
+Tripartite’s recent meeting, from 22 to 23 October 2025, continued this tradition with discussions on the more pressing technical issues facing the industry. The range of topics explored in this year’s forum included decarbonisation, onboard carbon capture, autonomous ships, biofouling, ballast water treatment, underwater radiated noise, software maintenance and grey water. Delegates who contributed to the extraordinary session of the MEPC at the International Maritime Organization (IMO) also discussed the implications for the maritime sector, in light of that meeting. On this timely occasion, the Tripartite participating organisations reaffirmed their support to the IMO as the global regulator for international shipping, capable of delivering effective regulations in close collaboration with the maritime community.
+IMO’s immediate past Secretary General, Kitack Lim, was a guest of honour at this year’s event and brought with him a depth of knowledge and experience.
+On behalf of this year’s organising association International Chamber of Shipping Secretary General, Thomas A. Kazakos, said:
+“The shipyards of tomorrow will not only build vessels; they will build confidence in the industry’s ability to meet its sustainability goals. By working closely with classification societies and shipowners, shipbuilders can ensure that the ships of the future are not only compliant with new regulations and fuels but are also designed to operate safely, efficiently, and competitively in an increasingly complex world. Collaboration, foresight, and a continued focus on safety will be the foundation on which the next generation of shipbuilding excellence is built.”
+The Tripartite organisations welcomed the progress made in the working groups on Underwater Radiated Noise, Future Proofing of the Maritime Safety Regime, Safe Decarbonisation, Safe Digital Transformation, Ship Life-Time GHG Accounting, Automated Fuel Consumption and Data Gathering.
+Next year’s forum will take place in Q4 2026, in Japan.
+
+Update from BIMCO Secretary General & CEO David Loosley (BIMCO)
+29 October 2025
+The maritime industry stands at a crossroads. The imperative to decarbonise has never been clearer yet recent deliberations at the International Maritime Organization’s Marine Environment Protection Committee (MEPC) have underscored the urgency of aligning ambition with pragmatism. BIMCO fully endorses the IMO’s greenhouse gas (GHG) strategy and the target of achieving net zero emissions by or around 2050. However, guided by our motto as the practical voice of shipping, we recognise that ambition must be accompanied by realism and should not outpace feasibility. 
+Our position is unwavering: the solution must be globally enforceable, operationally viable and economically fair. Fragmentation, whether through regional initiatives or inconsistent enforcement, threatens to undermine the progress we collectively strive for. 
+While recent delays to the Net Zero Framework timeline may frustrate some, they do not signal a pause in progress. On the contrary, this is an opportunity to refocus our collective efforts on measures that reduce emissions today – measures that also make strong business sense. Speed optimisation, data harmonisation and voyage efficiency are proven strategies that deliver both environmental and commercial value. These are not stopgaps; they are smart steps forward. 
+Representing two-thirds of the world’s tonnage by deadweight and with a membership which spans all corners of the globe and every segment of shipping, BIMCO is uniquely placed to advise policymakers on the likely impact of regulations. We will continue to offer valuable technical and operational insight, regardless of the direction Member States choose in the near term. Additionally, we remain committed to supporting our members – whether by assisting with the commercial implementation of policy decisions or by helping them understand their regulatory obligations. 
+Turning complexity into clarity is exactly what it means to be the practical voice of shipping. In response to the US Trade Representative’s fees on Chinese-built ships, we developed a dedicated USTR clause to help the industry manage the commercial consequences. This clause provides a clear mechanism for allocating risk and responsibility in charter parties, allowing business to proceed with clarity and confidence. Furthermore, just last week, we announced our intention to draft a comparable clause to address the newly introduced Chinese port fees affecting US vessels. This swift action reflects our commitment to equipping the industry with timely, effective solutions to geopolitical disruptions. 
+As trade tensions and regulatory landscapes continue to shift, our focus remains firmly on supporting our members, the wider industry, regulators and Member States with practical tools and well-informed guidance. The journey to net zero will be long and demanding, but taking action now will help ease the process. Through unity, discipline, and pragmatic thinking, we can keep shipping strong, competitive, and sustainable. 
+
+Recycling crisis looms for aging container ships warns Bimco (tradewinds)
+Only ten container ships have been recycled so far this year and almost a quarter of the boxship fleet is more than 20 years old.
+October 24, 2025
+Bimco’s Chief Analyst, Niels Ramussen, reveals that low recycling levels since 2021 has continued this year with only ten vessels recycled since January. Container ships 20-years-old or more now make up 24% of the fleet, he said, compared with 16% at the beginning of 2020. 
+“As a result, we estimate that a recycling overhang of minimum 500 ships and 1.8 million teu now exists,” he declared.
+Historically, the Bimco analysis reveals that between 2000 and 2019, 20% of container ships were recycled before the age of 20, and 53% before they reached 25. The combination of a strong market before the financial crisis followed by a weaker market with more recycling makes the two-decade period a good reflection of recycling during average market conditions, Rasmussen said. 
+However, there is currently a very large orderbook and extra capacity is being absorbed by longer voyages to avoid the Red Sea as well as regulatory requirements to improve efficiency. Recycling, therefore, could well run at a higher level in the future. 
+Therefore, Bimco also used the recycling volumes of the weak market conditions prevailing in the 2010s, Rasmussen explained. Using this as a basis for calculation resulted in a significantly higher overhang of 850 ships and 3.1 million teu.
+However, whether the number of ships is at the low 500, the higher 850, or somewhere in between, the implications for recycling yards are daunting. Rasmussen reveals that the highest-ever annual recycling occurred in 2016 when 185 ships of 600,000 teu were recycled. 
+“It is worth noting that the estimated overhang is larger than the orderbook for ship segments smaller than 8,000 teu,” he pointed out. “This may indicate that fleet growth in the coming years will be driven exclusively by the larger ships which, in turn, could drive further cascading of larger ships into routes where smaller ships are currently deployed.”
+The boxship overhang comes at a critical time for the recycling sector. The long-awaited Hong Kong Convention came into force in June, establishing rigorous new standards for the dismantling of ships. Most Indian recycling facilities – an estimated 110 out of 120 – comply with the Convention. However, few Bangladeshi yards comply, and not a single Pakistani facility meets the Convention’s requirements. 
+The conclusion that must be drawn, therefore, is that a substantial volume of additional recycling capacity is urgently needed.  
+
+InterManager urges seafarers to take enclosed-space safety survey (seatrade)
+Spending a few minutes completing the anonymous online survey will help shape better regulation and action on enclosed-space incidents, association says.
+October 27, 2025
+InterManager has urged seafarers to participate in its global survey to better understand why fatal incidents in enclosed spaces continue to happen, despite regulatory changes, long-standing training requirements, and focus campaigns by Port State Control.
+The renewed call follows recent amendments to IMO resolution A.1050(27) adding information on the causes and spread of oxygen-depleted environments, better emergency response plans, enhanced training,  and individual risk assessments for each enclosed space.
+According to InterManager statistics, in 2023 there were 14 enclosed-space incidents reported resulting in 34 fatalities, almost double the number recorded in 2022. The incidents often follow a similar pattern; a person is incapacitated in the oxygen-depleted environment of an enclosed space, then colleagues rush to their aid and succumb to the same hazard themselves.
+Speaking to Seatrade Maritime News, Captain Kuba Szymanski, secretary general of InterManager said focussing on the seafarer response to their colleague was the wrong way to look at such tragedies. Humans are wired to act selflessly and help one another in emergencies, he said, and while emergency response training is an important part of the solution, the focus should be on preventing unnecessary and unwitting access to enclosed spaces. Beyond the control of seafarers, poor ship design and ventilation have also played a role in past fatal incidents, he added.
+InterManager’s survey, conducted in co-operation with The Nautical Institute and IMarEST, seeks honest, first-hand insight from those who face these risks daily. The aim is to identify what barriers remain in practice, not just on paper.
+“We’ve been discussing enclosed-space safety for many years, and despite the rules, people are still dying in confined spaces at sea,” said Szymanski. “The IMO has now strengthened its rulings, but we need to hear from those on the front line to understand what’s really happening onboard. Please take part and share your experiences.”
+The anonymous survey takes a few minutes to complete and is open to all seafarers, shipboard officers, superintendents, HSEQ staff. The survey can be accessed.
+
+European Commission confirms scrutiny of break with bloc’s unity at IMO （LL）
+24 Oct 2025
+Greece doubles down on decarbonisation swerve as Athens and Nicosia get a hard look from Brussels
+BRUSSELS has confirmed that it is “looking into” last week’s deviation by two member countries from the common EU position on the International Maritime Organization’s proposed decarbonisation pathway for shipping.
+Greece and Cyprus both abstained in a procedural vote last week that resulted in the IMO putting its Net-Zero Framework on pause for one year rather than give members the chance to vote for its adoption.
+Opposition to the framework, that would have made shipping the first industry subject to enforceable global climate regulations and pricing, was led by the US and Saudi Arabia.
+However, the EU bloc of 27 member states is expected to vote in accordance with a commonly-decided negotiating position and up to last week had unfailingly done so at the IMO.
+In another sign of how divisive the proposed decarbonisation framework proved to be, a third EU member nation, Malta, stuck to the common line and voted for the regulation to be put to an adoption vote.
+That, however, broke a general habit of Greece, Cyprus and Malta aligning on shipping policy matters as the southern European trio comprises the biggest flag states in the bloc for international shipping.
+The European Commission on Friday said that it continues to stand firmly behind the “shared objective” of putting global shipping on a path towards net zero emissions by 2050.
+“We are ready to work towards building bridges with all other parties to enable the adoption at the next session of the IMO [MEPC] in one year,” the EC said in response to an inquiry from Lloyd’s List.
+A new council mandate may potentially be needed, depending on the outcome of upcoming negotiations on the file, said Anna-Kaisa Itkonen, commission spokesperson for climate action and energy.
+“The commission is looking into the position taken by certain EU member states during the voting process last week,” she said.
+Greece, however, appears to be doubling down on its reservations over the IMO’s strategy.
+Rancour over the IMO squabble spilled over into discussions earlier this week on the bloc’s joint position for next month’s COP30 climate summit in Brazil.
+EU environment ministers reportedly were only able to agree a text after a Greek veto forced the complete removal of a paragraph making a positive reference to the IMO measures.
+Greek prime minister Kyriakos Mitsotakis has come out with a personal op-ed in the Financial Times, branding the emphasis on decarbonising shipping and aviation and “tackling all emissions at once” as “shortsighted” against the background of continued use of coal and oil on land.
+Polite though it may be, Mitsotakis’ scepticism towards the speed and direction of European climate action overall raises questions over the Greek stance towards the next chapter at the IMO.
+The country’s powerful shipping industry has hitherto let it be known that it was broadly on board with IMO net zero targets as long as the framework took into account industry realities and provided for funds raised through an IMO climate levy to be largely ploughed back into the shipping industry.
+Since the end of the MEPC committee, the country’s shipping minister Vasilis Kikilias has stated that he expected Greece to “play an important role” in the ongoing discussions.
+Kikilias said the framework the IMO had put forward for adoption last week had “serious weaknesses in terms of implementation timetables, the unfair treatment of LNG fuel, and the unjustifiably high penalties for shipping which, if adopted, would likely cause serious disruptions to global trade and increases in product prices”.
+Over the next year, he urged IMO member governments to continue negotiating but to take on board industry views “with realism and fairness”.
+Greece has always been a staunch supporter of the IMO as sole regulator of the shipping industry, the minister underlined.
+
+US and China pause port levies for one year after Trump-Xi meeting in Busan （LL）
+30 Oct 2025
+A moment of restraint in US-China trade tensions saw both sides freeze port levies and trim tariffs following a leaders’ summit in Busan
+FREE TO READ
+WASHINGTON and Beijing have agreed to put on hold the port levies imposed on each other, senior officials from both sides have confirmed.
+“The US will suspend for one year the implementation of its Section 301 measures targeting China’s maritime, logistics, and shipbuilding industries,” a spokesperson for China’s Ministry of Commerce told reporters.
+“In response, China will also pause its countermeasures against the US for one year,” the spokesperson added.
+US trade envoy Jamieson Greer earlier today also hinted at plans to delay the investigation into China’s shipbuilding sector.
+The announcements came after a face-to-face meeting between US President Donald Trump and his Chinese counterpart Xi Jinping earlier today in Busan, South Korea.
+The meeting was seen as a capstone to the broader understanding reached by their trade teams in Kuala Lumpur a few days earlier.
+“China is willing to work with the US to safeguard and implement the important consensus reached by the two heads of state,” the Commerce Ministry said in a statement.
+The suspension unveiled today follows a period of heightened tensions.
+In April, the US Trade Representative announced its formal port fee rules on Chinese-linked vessels, citing alleged unfair competition in logistics and maritime services. The measures — kept largely intact — took effect on October 14.
+China’s Ministry of Transport retaliated by implementing matching port fees on US vessels on the same day, having published the new regulations only days earlier.
+The twin levies were expected to ripple through the shipping industry, affecting asset prices, newbuilding investments, logistics costs, and route planning.
+Cosco Shipping, China’s largest state-owned shipping company, was projected to sustain a financial hit exceeding $1bn within the first year of enforcement.
+Some from the industry also viewed the fallout from the port fees as a potential driver of higher freight rates.
+“The removal of the twin disruptions of punitive tariffs against Chinese container imports and uncertainty over the port tariffs could work against carriers efforts to raise rates as the market enters the traditional slack season in November with carriers still slow in removing surplus capacity,” Linerlytica said in a report earlier this week.
+It remains unclear when the two governments will formally halt the collection of the fees or whether payments that have already been made will be refunded.
+According to the Ministry of Commerce, other consensus reached includes the US halving tariffs imposed on China over fentanyl issues to 10%, while China will adjust its countermeasures accordingly.
+The US will also suspend for one year the “50% Rule” adopted by the Bureau of Industry and Security on September 29 to expand its export controls,  while China will hold off on enforcement of related export restrictions on rare earths it introduced on October 9.
+
+US, South Korea reach $350bn investment deal with shipbuilding focus （LL）
+30 Oct 2025
+Trump has approved the construction of a nuclear-powered submarine for South Korea, stating that it will be built at Hanwha Philly Shipyard in the US
+WASHINGTON and Seoul have agreed on a $350bn investment framework that allocates $200bn in cash investments to the US and $150bn to a shipbuilding co-operation initiative, the South Korean government said on Tuesday.
+The agreement was reached at the Korea-US summit on October 29 during US President Donald Trump’s visit to the Asian country for the Asia-Pacific Economic Cooperation meeting in Gyeongju.
+The $150bn will be used to fund the “Make American Shipbuilding Great Again” initiative, under which South Korea will take the lead.
+In a briefing on the results of the summit, South Korea’s chief policy adviser Kim Yong-beom said: “The two countries agreed that the MASGA initiative will be led by South Korean companies, and the agreement covers investments and guarantees.”
+He added: “This agreement includes ship financing, which provides long-term funding for the construction of new vessels. This reduces the burden on our foreign exchange market and increases the likelihood of our companies securing shipbuilding orders.”
+Until the recent summit, the US had insisted that the $350bn investment in the US, including the $150bn pledged through the MASGA initiative, would be made up entirely of cash investments.
+However, the detailed agreement reached this time recognises government-backed financing solely for investments in shipbuilding co-operation.
+The day after the summit, Trump announced that he had approved South Korea’s construction of a nuclear-powered submarine, expected to be built at Hanwha’s shipyard in Philadelphia.
+“Our Military Alliance is stronger than ever before and, based on that, I have given them approval to build a Nuclear Powered Submarine, rather than the old fashioned, and far less nimble, diesel powered Submarines that they have now,” the president wrote on Truth Social during his visit to South Korea.
+“South Korea will be building its Nuclear Powered Submarine in the Philadelphia Shipyards, right here in the good ol’ USA. Shipbuilding in our Country will soon be making a BIG COMEBACK.”
+Philly Shipyard was renamed Hanwha Philly Shipyard after the US shipbuilder was acquired by the South Korean conglomerate Hanwha Group from Aker for $100m in December 2024.
+In August of this year, Hanwha Group announced that it would invest $5bn in expanding its shipyard.
+In October, in response to US trade measures against China’s shipbuilding industry, the Chinese government banned five US subsidiaries of Hanwha Ocean, including Hanwha Philly Shipyard, from doing business with Chinese companies.
+When contacted by Lloyd’s List, Hanwha Ocean said in a written statement: “We support the significant and crucial decisions made by the presidents of South Korea and the US. We will fully co-operate with both governments. Hanwha is ready to contribute its cutting-edge shipbuilding technology.”
+
+India secures $5bn DP World investment （LL）
+30 Oct 2025
+Investment will support Modi’s push to boost India’s shipbuilding and maritime sectors
+DP World today committed $5bn in investments into India’s infrastructure to boost its supply chain networks and shipping sector.
+DP World aims to enhance India’s “competitiveness in global trade,” with these investments, the port operator said in a statement.
+The funding will focus on green coastal shipping, shiprepair, skill development and advanced freight mobility.
+Various Memoranda of Understanding were signed between DP World and key Indian maritime players.
+DP World subsidiary Drydocks World and Cochin Shipyard signed two of the five MOUs.
+The first was an agreement of heads of terms to expand and operate the international shiprepair facility in Kochi.
+The second MOU was a tripartite agreement between the two companies and the Centre of Excellence in Maritime and Shipbuilding.
+Cochin Port Authority and DP World will also collaborate to enhance Kerala’s maritime infrastructure by upgrading DP World’s International Container Transshipment Terminal at Kochi.
+DP World signed an MOU with Deendayal Port Authority and Nevomo to design and install a 750 metre magrail booster pilot track at the port of Deendayal. This will allow automated, low-emission port operations.
+Sagarmala Finance and DP World subsidiary Unifeeder signed an MOU to advance green coastal and shortsea shipping across India.
+“This new investment combined with the strategic partnerships, reaffirm our commitment to advancing India’s maritime and logistics industry, and cementing the nation’s position in global trade,” DP World group chairman and chief executive Sultan Ahmed bin Sulayem said.
+The collaborations with Cochin Shipyard were made to support India’s Maritime Amrit Kaal Vision 2047, India’s road map for transforming its maritime sector.
+Speaking at the Maritime Leaders Conclave during India Maritime Week 2025 on Wednesday, prime minister Narendra Modi highlighted the growth of India’s maritime sector and the importance of the blue economy in the years ahead.
+DP World operates five container terminals in India, handling a total of 6m teu per annum. It also has three free trade warehousing zones, 5m sq ft of warehousing space and five container freight stations.
+
+Shipbuilding top of mind as Modi underscores India’s maritime ambitions （LL）
+30 Oct 2025
+Other improvements in port efficiencies under Maritime India Vision 2030 were highlighted during his address at India Maritime Week 2025
+“SHIPBUILDING is now among India’s top priorities,” India’s Prime Minister Narendra Modi said during his address at India Maritime Week in Mumbai on Wednesday.
+Modi highlighted India’s age-old dominance in shipbuilding, citing 6th century cave paintings depicting designs of a three-masted ship.
+His cabinet in September unveiled an $8bn (Rs709bn) plan to fund initiatives that will accelerate India’s shipbuilding ambitions. Foreign investments will play a key role in propelling India as a shipbuilder.
+Other initiatives include promoting long-term financing, supporting the development of greenfield and brownfield shipyards, and developing advanced maritime skills among maritime workers.
+Additionally, New Delhi also granted infrastructure asset status to large ships to open new avenues for shipbuilders. This will also unlock new investment opportunities.
+Shipbuilding has been in focus for many maritime players globally in the past year on the back of geopolitical tensions between the US and China. Chinese shipyards have seen newbuilding orders plummet because of US port fees.
+South Korean shipyards have stepped in to capture the lost business, with some shipyards forming deeper collaborations with the US to build shipyards in the US.
+Indian shipyards have also taken in more newbuilding orders on the back of this.
+Cochin Shipyard two weeks ago secured a landmark deal from French container carrier CMA CGM for six 1,700 teu dual-fuel feeder containerships.
+The yard also entered a partnership earlier this year with South Korea’s HD Hyundai Heavy Industries.
+But it remains to be seen if US and Chinese port fees will hold, given Thursday’s announcement of a pause on port fees for one year by the US and China.
+Newbuilding orders at Indian shipyards will also need to increase substantially for India to become a top-three shipbuilding nation.
+Modi also took stock of the progress that India has made in the maritime space.
+“Today, India’s ports are counted among the most efficient in the developing world; in many aspects, they are performing even better than those in the developed world,” Modi said.
+The Maritime India Vision 2030 started in 2021 and launched 150 initiatives. This has nearly doubled the capacity of important ports and substantially reduced turnaround times according to Modi.
+Modi compared India’s averaged container dwell time of less than three days as being better than that of “several developed nations”. Turnaround times have also dropped from 96 hours to 48 hours.
+Modi also thanked PSA Singapore for its investment into expanding the Bharat Mumbai Container Terminal at Jawaharlal Nehru.
+Looking ahead, Modi has set high targets of quadrupling the capacity of major Indian ports while increasing India’s share in handling containerised cargo.
+In development is the new Vadhavan port in the state of Maharashtra which will be able to handle 23m teu a year. This would put Vadhavan into the top 10 biggest container ports in the world.
+Modi stated that the cost of building the port was around $8.5bn.
+
+Singapore and China elevate cooperation on green shipping corridor (offshore energy)
+October 27, 2025, by Ajsa Habibic
+Singapore and China have agreed to collaborate on establishing a green and digital shipping corridor, with the aim of fostering innovation, enhancing maritime connectivity, and supporting the global transition towards a more sustainable maritime sector.  
+To formalize the collaboration on the Singapore-China Green and Digital Shipping Corridor (GDSC), the Ministry of Transport of the Republic of Singapore and the Ministry of Transport of the People’s Republic of China signed a memorandum of understanding (MoU) on October 19.
+This agreement builds on the earlier established municipality-level and provincial-level green shipping corridor projects with Tianjin and Shandong, elevating the cooperation to the national level.
+Under the MoU, Singapore and China will work with industry stakeholders to advance maritime decarbonization, enhance port and supply chain efficiency, and develop supporting technologies, infrastructure, and standards to promote a more sustainable and connected maritime ecosystem.
+In addition, the agreement seeks to strengthen digitalization in maritime transport operations by promoting the use of data-driven systems to enhance efficiency, resilience, and transparency across the maritime value chain.
+Last month, Singapore also signed an MoU to set up a green shipping corridor with India and develop infrastructure and technologies that support the maritime sector’s transition to zero or near-zero greenhouse gas emission fuels.
+
+Maritime Singapore sees industry and government partnership as pivotal (tradewinds)
+”Some of the main challenges are cost of operations, cost of people,” Singapore Shipping Association president T.S. Teo says in an interview with ShippingWatch.
+Apart from as president of the Singapore Shipping Association (SSA), T.S. Teo is a member of one of the historically dominant shipping families of the city-state.
+In that sense, he represents an element of the heritage that shaped the important maritime hub. And he is, currently, the voice of 520 SSA members expecting the flurry of today’s challenges to be handled properly.
+There are a lot of competitors.
+SSA president T.S. Teo
+”Singapore is attractive to many companies who seek the network of an established and strong maritime community. The stability of the country, the stability of the currency make it attractive to reside and have their operations here,” TS Teo tells ShippingWatch during an interview.
+The son of Pacific International Lines’ founder YC Chang, he has lived the ups and downs of the industry, a roallercoaster business where comfortable gains can swiftly be replaced by substantial losses. In 2021, a sharp downturn forced the family to give up decades of majority ownership of the container carrier to Temasek, the investment fund of the state of Singapore.
+Part of Temasek’s maritime portfolio, on par with the world’s largest ports company, PSA International, PIL is still one of the cornerstones generating jobs and atrracting other shipping stakeholdes to the hub.
+Two years ago, SSA had around 500 members so in that respect, the number of individual companies is going in the right direction.
+However, T.S. Teo is very conscious that maritime Singapore is challenged for a number of reasons and must act rapidly not to lose momentum.
+”Some of the main challenges are cost of operations, cost of people. But that also apllies for places like Hong Kong, even Shanghai, the cost is coming up,” he says and continues:
+”It can be addressed in terms of how you can raise productivity, how you can use AI to increase your revenue. Another challenge is talent, attracting talent into the maritime industry.”.
+He recalls how Singapore over a few decades transformed from a place where ”you could not even get filtered water” to a globally top ranking state in terms of business environement, wealth and growth.
+And just like SSA turns 40 this year, Singapore turns 60.
+Government plays key role
+An important tool to found a solid shipping hub has been favorable tax incentives orchestered by Singapore’s government and MPA, Maritime and Ports Authority.
+”When Singapore first became independent, it was really poor. The government acted and brought industry in from day one. They also knew the maritime sector played a very important role. Given the geographical advantage, it became a transshipment port,” the president explains.
+”It went further by offering tax incentive. In fact, it is one of the first countries in the world that offered tax incentive for industries to attract industries into Singapore.”
+Over the years, the once regional maritime hub transformed into a global powerhouse able to offer all aspects of the industry.
+Another challenge is talent, attracting talent into the maritime industry
+SSA president T.S. Teo
+But today, other hubs have managed to gain a competitive edge offering similar or perhaps even better packages of incentives.
+”There are a lot of competitors. Shanghai is a competitor, Dubai is a competitor, Hong Kong is a competitor. Different countries have their own advantages. Dubai, in terms of the tax. But I am quite confident that as much as there are weaknesses in Singapore as well, it is issues that the MPA is very forthright in terms of dealing with.”
+”Singapore has a very strong tripartite partnership amongst the government, the industry, and the unions. We just had a meeting today talking about all the challenges. So having a very positive government looking at tackling these issues, I believe will still continue to put Singapore on the front.”
+
+‘Genuine world first’: Rolls-Royce tests pure methanol marine engine (tradewinds)
+Company will target ferry operators and offshore vessel owners
+Rolls-Royce’s pure methanol test engine at its south Germany test bed.Photo: Felix Kaestle
+Published 27 October 2025, 16:59
+Rolls-Royce has tested a high-speed engine running solely on methanol fuel.
+The tests were conducted at the engineering firm’s facilities in Friedrichshafen, southern Germany.
+“This is a genuine world first,” said Rolls-Royce Power Systems chief executive Dr Jorg Stratmann.
+“To date, there is no other high-speed engine in this performance class that runs purely on methanol.”
+The MeOHmare project is funded by the German Ministry for Economic Affairs & Energy. Rolls-Royce, injection system specialist Woodward L’Orange and the WTZ Rosslau technology and research centre are taking part.
+The goal is to develop a comprehensive concept for a carbon-neutral marine engine based on green methanol by the end of this year.
+Rolls-Royce said it had to rethink its approach to fuel combustion as it developed a high-speed methanol engine, because the fuel, which is an alcohol, has different ignition qualities than more traditional fuels.
+Head of methanol engine development Dr Johannes Kech said: “We have fundamentally redesigned the combustion process, the turbocharging and the engine control system — and even adapted our test bench infrastructure.
+“Initial tests show that the engine is running smoothly — now it’s time for fine-tuning.”
+Rolls-Royce sees the single-fuel methanol engine being of interest to ferry and offshore vessel operators.
+
+Japan presses ahead with $13bn multi-hydrogen engine trials (tradewinds)
+J-Eng prepares to deliver the first ammonia dual-fuel engine as consortium with Yanmar and Kawasaki in multi-hydrogen engine trials
+Japan Engine Corp (J-Eng) has been working on hydrogen and ammonia-fuelled engines. It will begin trials on a two-stroke hydrogen engine in 2026, while its two-stroke ammonia engine (pictured) is about to be delivered to a shipyard.Photo: J-Eng
+Published 29 October 2025, 06:23
+A consortium of Japanese tech firms has completed trials of a marine hydrogen engine.
+The land-based tests took place at Japan Engine Corp’s facilities, in partnership with Kawasaki Heavy Industries and Yanmar Power Solutions.
+Launched in 2020 with government support, the project has seen partners develop a liquid hydrogen fuel supply system.
+Under the ¥2trn ($13bn) fund, Kawasaki Heavy is developing an eight-cylinder medium-speed four-stroke engine.
+Yanmar is developing a smaller four-stroke engine, while Japan Engine Co is working on a low-speed two-stroke engine.
+Initial trials have been conducted on the two four-stroke engines, while Japan Engine expects to begin tests in early 2026.
+After land-based trials, the three companies expect to team up with shipowners and shipyards to conduct onboard trials
+Two years ago, J-Eng was part of a project led by Japanese owner Mitsui OSK Lines, which designed a hydrogen-fuelled multipurpose vessel, gaining approval-in-principle from ClassNK.
+Last month, J-Eng announced the completion of tests on its first ammonia dual-fuel engine.
+Tests on the 50-bore, seven-cylinder engine were completed over the summer, and it is now slated for a midsize gas carrier under construction at Japan Marine United’s Ariake yard.
+The yard is listed as building a single 40,000-cbm gas carrier for NYK, which will be operated by Yara Clean Ammonia.
+This vessel is scheduled for delivery in November 2026.
+The engine maker is also developing a larger 60-bore ammonia dual-fuel engine.
+
+CMA CGM's return to Russia could inspire competitors to follow suit (tradewinds)
+Several of the largest container lines are likely to follow CMA CGM if its return to Russia is successful, expects Peter Sand, chief analyst at Xeneta.
+Although the war in Ukraine continues unabated, several of the world’s largest container lines are likely to be keeping a close eye on freight opportunities to Russia, says Peter Sand, chief analyst at Xeneta, after the French container giant CMA CGM decided to resume port calls in St. Petersburg from Nov. 17.
+“I think a lot of other big shipping companies are watching closely what CMA CGM is doing. If they can manage it without too much trouble, it’s likely that the others will follow suit,” he tells ShippingWatch.
+There is nothing illegal about it, but you have to do it quietly
+Peter Sand, chief analyst, Xeneta
+The French shipping company withdrew from Russia in 2022, along with its competitors Maersk, Hapag-Lloyd, Ocean Network Express, and Zim, following Russia’s invasion of Ukraine.
+However, CMA CGM recently announced its return to Russia. It coincided with the opening of a port call in St. Petersburg on its route from Germany to Finland.
+This followed a visit to St. Petersburg in September, where the shipping company pointed out that 28 Russian and international shipping companies have never stopped their activities in Russia.
+Therefore, CMA CGM would consider “all options open to them, in strict compliance with the applicable sanctions regime,” the company explained.
+Sand is not surprised that the French shipping major has returned to Russia.
+“CMA CGM has previously been one of the shipping companies testing the waters. For example, if we look at the Red Sea, where they are among the few who have continued their voyages with protection from the French naval force,” says Sand.
+“This is not something they go out and plaster on the front pages of newspapers. There is nothing illegal about it, but you have to do it quietly, which I think they have tried to do. It may well be that the moral voice dictates that you should do something else. But you can’t pass legal judgment on that.”
+ShippingWatch has asked CMA CGM to elaborate on the considerations behind the company’s return to Russia.
+CMA CGM replies that it does not wish to comment on the matter at this time.
+Refraining for now
+CMA CGM joins the Swiss-Italian shipping company MSC, among others, which has been one of the few major container shipping companies to continue sailing to Russia despite the war.
+In line with its competitors, MSC announced in February 2022 that it would no longer ship cargo to and from the country after the invasion of Ukraine.
+We reassess the situation constantly
+Hapag-Lloyd
+According to the company’s website, however, the shipping company continues to ship food – mainly fruit – medicine, and humanitarian aid to and from Russia. This type of cargo is not subject to international sanctions.
+Among the other large shipping companies, Hamburg-based Hapag-Lloyd has also dropped sailings to Russia since 2022. The company emphasizes to ShippingWatch that the boycott remains in place – at least for now.
+“For now, we can say that there is no change for the time being, but we reassess the situation constantly,” writes a spokesperson for the shipping company.
+Maersk also rejects that a return to Russia is on the drawing board.
+“Our position remains unchanged,” the group writes in an email response to ShippingWatch.
+Carriers explore opportunities in strained market
+When Peter Sand points out that container carriers are “closely” following CMA CGM’s return to Russia, it is particularly due to the bleak outlook facing the market in the coming years.
+Order books among container lines are currently at record levels, with a capacity of approximately 10 million teu for delivery over the next few years.
+At the same time, demand and freight rates have been artificially inflated as a result of the crisis in the Red Sea. This has sent ships on an average 14-day longer journey on routes from Asia to Europe, absorbing some of the excess capacity.
+With too many ships at sea, great uncertainty about demand due to high and fluctuating US customs duties, and the prospect of falling freight rates, it therefore makes sense that container lines are interested in finding new ways to make money.
+“Looking at the overall business, we are facing a market that is likely to be loss-making for container carriers as we move into 2026,” explains Sand.
+“That’s why you have to turn over every stone you can and see if there’s anything you can do differently to mitigate the financial losses that are coming if you do nothing.”
+According to Sand, CMA CGM’s return also reveals that Russia has long been something they have been exploring, as decisions like this are not made overnight.
+Several are already present
+Although Russia has been the target of extensive sanctions from the EU, the US, and the G7 countries since its invasion of Ukraine, the volume of containers moving out of—and especially into—Russian ports has apparently remained stable.
+When the sanctions were first introduced, container imports to Russia’s most important container port, St. Petersburg, fell by up to 90%.
+However, by 2023, trade had already recovered and almost reached pre-war levels, according to the German Kiel Institute.
+In 2025, Russia’s three largest container ports in St. Petersburg, Vladivostok, and Novorossiysk have all seen an increase in volumes, according to the analyst firm Lloyd’s List on Tuesday, citing figures from Dynamar. However, the levels are still significantly below pre-war volumes.
+This is largely due to the fact that smaller Asian shipping companies in particular have moved in and taken over the transport operations that Western shipping companies abandoned.
+Among others, Chinese and South Korean shipping companies such as SITC and Namsung Shipping Co have continued sailing to the eastern Russian port city of Vladivostok.
+In addition, Turkish shipping companies such as Arkas Line and Seago Line have also continued trading with the Russians in the Black Sea.
+CMA CGM’s first call in Russia since the outbreak of the Ukraine war will be made by the feeder ship North, which, according to Alphaliner, is expected to call at St. Petersburg on Nov. 17.
+
+CMA CGM plans USD 450m investment in Red Sea terminal (tradewinds)
+The investment of USD 450m will go towards building a new container terminal together with a Saudi Arabian partner.
+French container line CMA CGM plans to invest in the construction and operation of a new container terminal on the Red Sea through its subsidiary CMA Terminals.
+CMA Terminals has signed a term sheet for a potential joint venture with Saudi Arabia’s national port operator Red Sea Gateway Terminal (RSGT) on the project.
+“By combining CMA CGM’s global expertise with RSGT’s local strength, we will contribute to making Jeddah an important logistics gateway on the Red Sea,” said Rodolphe Saadé, chairman and CEO of CMA CGM Group.
+The upcoming Terminal 4 represents an investment of USD 450m and will be part of Jeddah Islamic Port.
+The port is located in the middle of the Red Sea on the Saudi Arabian side. The terminal will have a capacity of 2.6 million TEU (20-foot containers).
+According to a press release on the agreement, the partnership will boost capacity, technology, and reliability at the port and strengthen its position as a key logistics hub in the Red Sea.
+The Saudi operator already has a long-term concession to operate the port with the Saudi port authority Mawani. The construction of a new terminal is an option in the concession.
+
+China first for London P&I Club (tradewinds)
+The first P&I insurer from the International Group has opened a representative office in Shanghai.
+October 24, 2025
+The London P&I Club opened a representative office in the Pudong district of Shanghai.
+It becomes the first member of the International Group of P&I Clubs to open a representative office in China.
+“From London P&I Club's perspective, it is a strategic move to set up an office in Shanghai and a reflection of the Club's long-term commitment to Asia, said James Bean, Chief Executive of The London P&I Club.
+“China has become one of the most important centres of global shipping, and our members’ business interests here have grown steadily over the past two decades. Establishing a representative office in Shanghai’s Pudong district – at the heart of China’s new Free Trade Zone – demonstrates our commitment to being closer to our members and partners, and to supporting their needs within this key maritime and financial hub.”  
+Heading up the new office will be Wenjie Gao as general manager who the club said has extensive experience in the Chinese shipping and marine insurance sectors.
+For the last decade the London P&I Club has been represented through an agreement with Peoples Insurance Company of China (PICC).
+
+Tonnage tsunami: can ports withstand the ULC surge? （LL）
+29 Oct 2025
+Global ports are bracing for a wave of ultra-large containerships that have the potential to overwhelm infrastructure and cripple supply chains. With ports under increasing strain at the hands of these industry behemoths and supply chains still fragile, the industry faces a race against time to adapt. Another black swan event could turn today’s congestion into tomorrow’s crisis
+FREE TO READ
+CONTAINER port congestion — already a recurring headache — could soon become a whole lot worse.
+The Ever Given (IMO: 9811000) incident may have thrust global shipping inefficiencies into the public spotlight, but it was just one in a series of black swan events it preceded, whether the pandemic, the Red Sea crisis or Russia’s invasion of Ukraine, that laid bare deep-rooted vulnerabilities in the global supply chain. Now, with a new wave of ultra-large containerships poised to hit the water — the weapon of choice for big carriers on mainline trades — ports face a looming crisis.
+Vessel upsizing and cascading are familiar challenges, but the sheer volume of fresh ULC tonnage threatens to overwhelm port infrastructure and strain global supply chains like never before.
+Indeed, major carriers have poured billions into fleet expansion, with many newbuildings designed for alternative fuels and tighter emissions standards.
+Shipyards in China and South Korea, backed by state financing, have eagerly secured orders for high-margin ULCs. Flush with post-2021 profits and strong credit ratings, container lines have obliged — fuelling orderbooks that now stretch to 2029.
+According to Alphaliner, the backlog of orders for new containerships has reached record levels and is now far in excess of 10m teu, representing some 31.1% of the fleet capacity in service.
+With growth in global container demand expected to be muted at best through to the end of the decade, many, and rightly so, have pointed to the overcapacity bloodbath that lies in wait.
+Only time will tell just how profound the impact of this tonnage deluge will be on freight markets. To compensate carriers will almost certainly look to accelerate the scrapping of vessels deemed surplus to requirements or entering their twilight years. However, only so many ships can be sent to the beaches for scrap, with cash buyers already concerned over the prospect of recycling capacity constraints.
+What is also important however is the composition of newbuildings. The large majority fall into the category of ULCS, or 14,000+ teu ships, and a significant number up and above 18,000 teu. Indeed, the latest newbuilding figures from Alphaliner show there are as many vessels under construction as there are in operational fleet, with as many as 170 units due off the ramps in the next five years alone.
+To make way, carriers will likely revert to their tried-and-tested strategy of redeploying tonnage to secondary and intermediary trades — in reality, their only viable option.
+Fundamentally, key ports serving the trunk trades, most notably Asia-Europe, have been purpose-built and upgraded to accommodate ultra-large vessels. Yet the sheer volume of new ships entering service will trigger a tipping point. It’s not just the rollout of 18,000+ teu or even 23,000+ teu, but the cascading displacement of 14,000+ teu ships that must be reassigned to other trades to clear space.
+Lloyd’s List recently noted how West Africa is emerging as an unlikely destination for Mediterranean Shipping Co’s 23,000 teu giants, thanks to a handful of transhipment terminals tailored to their scale. But such facilities are rare, and global port capacity to absorb this wave of ULC tonnage remains severely limited.
+Scale without synchrony
+ULCs promise economies of scale at sea, but they have exposed inefficiencies ashore. The post-pandemic surge in trade revealed how many ports lacked the labour and infrastructure — dockworkers, truckers and cranes — to handle the volume of cargo lifted off these industry titans in one fell swoop. Longer berthing times, expanded storage needs, and service unreliability turned scale into strain.
+Eleanor Hadland, ports and terminals senior analyst at Drewry, highlighted a critical disconnect between theoretical terminal capacity and operational reality. While port infrastructure may appear adequate on paper, the rise of ULCs has revealed a mismatch between ship design and port functionality.
+Terminals originally built for steady flows of mid-sized vessels are increasingly faced with erratic arrivals and missed berthing windows, disrupting yard planning and landside logistics.
+“Before the pandemic, there was far greater emphasis on fixed weekly and daily schedules. Carriers are now making far more use of blank sailings, so there’s far more intermittency and volatility,” she told Lloyd’s List.
+This volatility undermines reliability, and when vessels miss their berthing windows, the pressure cascades across the supply chain. Even highly developed ports such as Shanghai — designed to handle multiple ULCs simultaneously — struggle when ships miss their slots. Cargo piles up, yard space tightens and queues build rapidly. This cascading pressure is now mirrored across ports worldwide.
+Yet, Hadland argues, this stress is often misattributed to terminal inefficiency.
+ULCs may generate economies of scale, but they place far more stress on the rest of the supply chain, she explained. “It just so happens that ports are where you see it. People say, ‘the yard is full, the congestion is bad, the waiting time is long’. But no one says, ‘there aren’t enough trucks’ or ‘rail capacity is lacking’.”
+While adding more trains or trucks could be part of the solution, Hadland noted that such conversations are rarely prioritised. Instead, the blame tends to fall squarely on terminal operators.
+In Europe, where trade growth remains modest, infrastructure investment tends to be cautious and incremental — favouring slow, cashflow-funded yard conversions over rapid upgrades or speculative terminal expansions. Whereas in China, robust trade growth and high utilisation levels continue to justify large-scale port development, highlighting stark regional contrasts in how ports are adjusting to the era of ULCs, explained Hadland.
+Tiemen Meester, group chief operating officer of DP World’s Ports & Terminals division, emphasised that while the rise of ULCs was anticipated, the industry underestimated how quickly ports could adapt.
+“You see workhorse-sized vessels, let’s say between 12,000 and 18,000 teu, cascading into the sub and north/south trades definitely accelerating. For the first time, you see very large ships on the west coast of Africa that would be unthinkable a decade ago,” said Meester.
+Common-user terminals — those not controlled by shipping lines, such as in the case of DP World — face particular challenges in scaling up height, reach and depth, as they lack the agility to accelerate investments. Meester warned that deploying larger ships comes with significant capital costs and requires a clear business rationale, which often lags behind operational needs. As a result, the number of terminals capable of handling these vessels has “proportionally reduced”.
+Igor van den Essen, APM Terminals’ chief executive for Africa and Europe, added that schedule reliability is a critical factor in managing congestion. Larger vessels don’t necessarily mean more cargo per port call, but when arrivals are unpredictable, it disrupts resource planning and landside logistics. He pointed to the ripple effects of events such as the Suez Canal disruption, which forced vessels into ports not designed for their size, compounding delays.
+In regions like Africa, the problem is often external to the terminal itself, van den Essen added. Ports such as Abidjan and Lagos suffer from inadequate infrastructure beyond the gate, with trucks waiting days to access terminals. Rail solutions are being explored, but progress is slow.
+Meanwhile, in Europe, legacy port locations like Genoa face geographic constraints that limit expansion, making it difficult to reconfigure the existing ecosystem. Van den Essen stressed that overcoming these challenges demands integrated logistics and tighter supply chain coordination.
+Shipping economist Martin Stopford offers a sobering assessment of ULCs, arguing their operational inefficiencies — particularly excessive time spent in port — have undermined their productivity. Despite continued orders, he believes the upward trend in vessel size has peaked and failed to deliver on its promise.
+Stopford warned that geopolitical shifts, too, are pushing cargo into smaller and medium-sized ports that lack the infrastructure to cope with surging volumes. These changes are not accompanied by large-scale, high-profile investments, but rather piecemeal adjustments — often without sufficient funding.
+Instead of building even bigger ports, Stopford advocated for a regional distribution model.
+“In other words, you do what McKinsey always said you were supposed to do with containerisation,” said Stopford.
+“You have some very big distribution centres like Rotterdam, for example, you stick all the containers from Mexico or Malaysia, or wherever it is, on to a small ship and take it to the final destination, which might be somewhere like Aberdeen or Newcastle, or anywhere in Northwest Europe.”
+This approach, he estimated, could reduce carbon emissions by 40%-60% without requiring fully green ships — offering both environmental and operational benefits.
+Still, he acknowledged that carriers are now locked into a ULC future.
+What this future looks like will depend on how the industry responds to the challenge of accommodating larger vessels, and how successful they become in developing more adaptive port ecosystems capable of managing scale efficiently.
+If these adjustments fall short, localised congestion may become routine as vessel queues grow. With supply chains already strained, another disruptive event — geopolitical, environmental, or economic — could swiftly push ports from disruption to paralysis.
+
+Opinion: Wind propulsion should be recognized as green fuel (shippingwatch)
+If wind is recognized as a fuel in the IMO agreement, shipping can reduce emissions faster and cheaper, believes John Cooper, CEO of BAR Technologies.
+The International Maritime Organization’s extraordinary MEPC session ended last Friday without adopting the Net-Zero Framework (NZF). That is disappointing for a sector that has been calling for global clarity to invest confidently in decarbonisation.
+The job now is to ensure that when the IMO process resumes, the rules fully recognise wind as a core part of shipping’s energy future
+John Cooper, CEO, BAR Technologies
+But the work hasn’t stopped: the Intersessional Working Group on GHG convenes this week to keep developing the guidelines that will ultimately make the NZF operable – and here is where wind comes into play.
+As technical talks resume, wind must be recognised explicitly as propulsive energy – not merely as an “efficiency gain.”
+Today, compliance and reward mechanisms are built around fuel use: they measure emissions reductions in terms of fuel energy consumed or substituted. If wind propulsion isn’t treated as an equivalent energy source, its contribution simply disappears from the equation, and so does the incentive to invest.
+By counting wind energy on the same footing as fuel, a ship that sources 10% of its propulsive power from the wind would receive 10% of the corresponding compliance reward.
+This isn’t special pleading; it’s technology-neutral accounting that values delivered zero-emission energy, regardless of whether it comes from a sail, a rotor or a molecule. It also supports the IMO’s own goal: closing the cost gap between fossil and zero- or near-zero-emission solutions by rewarding real-world GHG reductions.
+Recognising wind as energy sends a powerful message: that shipping can lead the global transition, not follow it. We already have a renewable energy source that works at full scale today; we just need to count it properly.
+Wind power is already a viable option for many vessel types. Today, the most suitable candidates are those with clean, flat decks – such as bulk carriers and tankers – with around 25,000 vessels in the global fleet ready for retrofit and roughly 1,500 newbuilds per year.
+Recognising wind as energy sends a powerful message: that shipping can lead the global transition, not follow it
+John Cooper, CEO, BAR Technologies
+Looking ahead, new designs of containerships and general cargo vessels are evolving to better accommodate wind propulsion systems. Ultimately, wind-assisted technologies will find application across all vessel types operating in regions where wind conditions make them a sound investment — that is, outside the low-wind equatorial zones and across the windier ocean routes farther from the equator.
+Shipowners, operators and charterers should see this as an immediate opportunity, not a distant policy debate. Recognizing wind as energy directly reduces fuel consumption and exposure to volatile bunker markets, improves CII performance and cuts compliance costs under any future carbon-pricing regime. It stretches every tonne of expensive alternative fuel further, freeing capital for the next wave of investments in new fuels and vessels. In short, it makes fleets more competitive now, while positioning them for what comes next.
+The adjournment may delay the framework, but it doesn’t change the direction of travel. Most industry voices have called it a setback, not a surrender and urged continued work so the NZF can be adopted next year with greater confidence.
+The job now is to ensure that when the IMO process resumes, the rules fully recognise wind as a core part of shipping’s energy future. Do that, and the transition becomes faster, fairer and far more affordable, with a growing share of zero-emission miles already under sail.
+If we get it right, the next time the MEPC meets, we won’t just be debating timelines; we’ll be charting the fastest, most cost-effective route to net zero, powered by the oldest energy source there is.
+BAR Technologies is focusing on advanced technologies for the decarbonisation of the maritime world, including wind propulsion, ship aerodynamics and optimised hullforms.
+
+Alternative-fuel ships make up more than half of orderbook amid IMO uncertainty, Clarksons says (tradewinds)
+New talks needed to shift entrenched positions on net zero, according to broker
+Published 24 October 2025, 17:19
+Ships capable of using alternative fuels comprise more than half of the world orderbook at a time of great uncertainty over future fuels, Clarksons Research has calculated.
+It said newbuilding contracting levels have “moderated” this year, with 1,388 ships of 61.3m gt ordered in the first three quarters.
+Volumes, however, remain 6% above the 10-year average.
+The UK research firm said 336 ships of 29m gt ordered in 2025 were alternative fuel-capable, representing 47% of the gross tonnage contracted.
+This brings the alternative fuel-capable backlog to 154.3m gt, or 51% of the total.
+“With deliveries of alternative fuel-capable vessels continuing, 9% of the fleet is currently alternative fuel-capable,” Clarksons said.
+It also noted that the International Maritime Organization had delayed its vote on the adoption of a shipping carbon levy until at least 2026, after strong lobbying by the US and Saudi Arabia against the measures.
+In a vote last Friday, a “thin majority” of states backed the postponement, Clarksons said.
+“Next steps for shipping emissions regulations are now uncertain; renegotiation of the measures is now needed and implementation timelines will now need to be amended,” it added.
+Clarksons believes that, given the entrenched split between countries’ views, it is unclear whether an extra year will change their positions.
+Discussions have continued at an intersessional working group ending on Friday.
+Green shipping projects are still being established, however.
+Sumitomo was awarded a government grant by the Maritime & Port Authority of Singapore this month for the front-end engineering design phase of its project to enhance the safety and efficiency of ammonia as a marine fuel at the port.
+The Japanese trading house aims to conduct a demonstration of ammonia bunkering there in 2027.
+And last month, WinGD announced it will offer the first ethanol-capable two-stroke marine engines in 2026, with deliveries for newbuildings and retrofit applications starting in 2027.
+The new engine is adapted from its methanol-capable engine to account for the higher energy density of ethanol and thus the lower fuel volumes required.
+WinGD will confirm at a later date whether the engine will be optimised for ethanol or have it as a secondary application to methanol.
+“Ethanol is an emerging alternative fuel, which has promise for marine applications, as it is already priced competitively in some markets and is less toxic than methanol,” said Clarksons.
+“However, shipping will face competition from other sectors, with the aviation and road transport sectors already in advanced project stages to use ethanol as a fuel."

@@ -1,0 +1,122 @@
+Chapter 2 Literature Review
+
+This chapter establishes the theoretical and empirical foundations for investigating the application of large language models in Maritime English translation. The literature review is organized into three major sections. Section 2.1 articulates the theoretical framework, examining the fundamental principles of LLMs, the established translation theories applicable to Maritime English, and the mechanisms through which these two domains intersect. Section 2.2 surveys previous studies on Maritime English translation, including standardization efforts, educational approaches, and machine translation applications. Section 2.3 reviews the rapidly evolving literature on LLM-based translation, encompassing domain adaptation techniques, quality assessment methodologies, and risk governance considerations. Each section concludes by identifying research gaps that motivate the present investigation.
+
+
+## 2.1 Theoretical Framework
+
+The theoretical framework for this study draws upon three interconnected domains: computational linguistics (specifically, the architecture and capabilities of large language models), translation studies (encompassing theories of equivalence, purpose, and specialized language), and the emerging field of controlled neural generation for domain-specific applications. This section explicates the foundational concepts from each domain and articulates their integration.
+
+### 2.1.1 Fundamental Principles of Large Language Models
+
+The advent of large language models represents a watershed moment in natural language processing, fundamentally reshaping the landscape of machine translation and cross-lingual applications. Understanding the architectural foundations and operational characteristics of LLMs is essential for analyzing their behavior in specialized translation contexts.
+
+The transformer architecture, introduced by Vaswani et al. (2017), constitutes the foundational infrastructure upon which contemporary LLMs are built. Unlike recurrent neural networks that process sequences sequentially, the transformer employs a self-attention mechanism that enables parallel processing of input tokens while capturing long-range dependencies. The multi-head attention mechanism allows the model to attend to different representational subspaces simultaneously, facilitating nuanced understanding of contextual relationships. This architectural innovation has proven remarkably effective for translation tasks, as it enables the model to maintain coherence across extended passages and to capture subtle semantic relationships that inform translation decisions.
+
+The evolution from neural machine translation (NMT) systems to large language models represents a qualitative transformation in translation technology. Traditional NMT systems, typically based on encoder-decoder architectures with attention mechanisms, were trained primarily on parallel corpora to optimize translation quality for specific language pairs. While effective within their training distribution, these systems exhibited limited adaptability to specialized domains and struggled with terminology consistency and contextual nuancing. The emergence of LLMs, particularly decoder-only models trained on massive multilingual corpora through autoregressive language modeling, has introduced new capabilities that transcend the limitations of conventional NMT.
+
+Contemporary LLMs exhibit several core capabilities relevant to translation applications. First, contextual understanding enables the model to interpret input text within its broader semantic and pragmatic context, potentially facilitating more accurate rendering of ambiguous expressions. Second, instruction-following capability allows users to guide model behavior through natural language prompts, opening possibilities for controlled generation that adheres to domain-specific requirements. Third, in-context learning enables the model to adapt its behavior based on examples provided within the prompt, suggesting potential for domain adaptation without parameter updates. Fourth, multi-task integration allows a single model to perform diverse language tasks, including translation, summarization, and question answering, within a unified framework.
+
+However, these capabilities are accompanied by inherent limitations that are particularly consequential for specialized translation. The probabilistic generation mechanism prioritizes fluency and semantic coherence, potentially at the expense of terminological fidelity. The tendency toward paraphrastic compression may sacrifice technically critical modifiers and qualifications. Furthermore, the phenomenon of hallucination—generating plausible but factually unsupported content—poses significant risks in domains where accuracy is paramount.
+
+### 2.1.2 Theoretical Foundations of Maritime English Translation
+
+The translation of Maritime English is informed by multiple theoretical perspectives that address different dimensions of the translation process. These theories provide conceptual frameworks for understanding translation quality, evaluating translation decisions, and guiding intervention strategies.
+
+Functional equivalence theory, associated with the work of Nida (1964) and subsequently developed by various scholars, emphasizes the importance of achieving equivalent communicative effect in the target language. For Maritime English translation, functional equivalence demands that technical instructions, safety procedures, and regulatory requirements produce the same operational outcomes when rendered in the target language. This perspective highlights the importance of maintaining the illocutionary force of regulatory language and preserving the actionable clarity of procedural texts.
+
+Skopos theory, articulated by Vermeer (1989) and elaborated by Nord (1997), foregrounds the purpose (skopos) of translation as the primary determinant of translation strategy. In the maritime context, translation purposes vary according to text type and intended use. Translations of classification society rules serve regulatory compliance purposes demanding maximum precision and terminological consistency. Translations of maritime news serve informational purposes that may permit greater stylistic flexibility while still requiring factual accuracy. Skopos theory thus provides a framework for differentiating translation approaches according to communicative purpose.
+
+Terminology science, as developed within the tradition of Wüster and elaborated by subsequent scholars, addresses the systematic management of specialized vocabulary. Maritime terminology presents distinctive challenges, including extensive use of abbreviations and initialisms (PSC, IACS, SOLAS, AiP), compound noun strings (emergency shut-down system, floating production storage and offloading unit), and polysemous terms with domain-specific meanings (draft, trim, clearance). Terminological principles emphasize the importance of consistency, precision, and standardization—values that may conflict with the paraphrastic tendencies of LLM generation.
+
+Register and genre theory, drawing upon systemic functional linguistics, provides analytical tools for characterizing the distinctive linguistic features of Maritime English. Maritime texts exhibit characteristic patterns of modality (the system of shall/should/may expressing obligation, recommendation, and permission), nominalization (verification of compliance, installation of equipment), and passive voice usage. These register features carry functional significance in maritime communication and must be preserved in translation to maintain the intended regulatory and technical meanings.
+
+### 2.1.3 Integration Mechanisms of LLMs and Maritime English Translation
+
+The integration of LLM capabilities with Maritime English translation requirements necessitates mechanisms that constrain and guide the generation process to align with domain-specific norms. Three primary integration mechanisms have emerged in the literature and practice: prompt engineering, terminology constraints, and retrieval-augmented generation.
+
+Prompt engineering involves the strategic formulation of instructions that direct model behavior toward desired outcomes. For specialized translation, prompts may specify domain context, enumerate terminology requirements, and provide explicit instructions for handling particular linguistic features. Effective prompt design can mitigate some LLM limitations by focusing attention on critical translation decisions and establishing expectations for output characteristics. However, prompt engineering alone may prove insufficient for ensuring terminological consistency and factual accuracy across complex texts.
+
+Terminology constraints represent a more structured intervention that enforces fixed translations for designated terms. By providing the model with a terminology database and instructions to adhere to specified translations, this approach addresses the consistency challenges identified in LLM translation. Terminology constraints are particularly relevant for handling abbreviations, proper names, and technical terms that should maintain consistent renderings throughout a document.
+
+Retrieval-augmented generation (RAG) extends the model's knowledge base by retrieving relevant information from external sources and incorporating it into the generation context. For Maritime English translation, RAG can supply authoritative definitions from IMO instruments, classification society guidelines, and technical standards, thereby grounding translation decisions in domain-specific resources rather than general-purpose training data. This mechanism is particularly valuable for polysemy resolution, ensuring that domain-specific meanings are selected over general-language interpretations.
+
+The concept of controlled generation translation synthesizes these mechanisms into an integrated workflow that balances the generative flexibility of LLMs with the precision requirements of specialized translation. This framework conceptualizes LLM translation not as a single-step process but as an orchestrated pipeline incorporating terminology lookup, contextual retrieval, structured prompting, and post-generation verification. The present study operationalizes this framework in evaluating intervention strategies for Maritime English translation.
+
+The theoretical framework established in this section informs the analytical approach of the present study. It provides conceptual grounding for identifying error-prone linguistic features, interpreting error mechanisms, and evaluating the effectiveness of intervention strategies. The following section transitions from theoretical foundations to empirical precedents by surveying previous research on Maritime English translation.
+
+
+## 2.2 Previous Studies on Maritime English Translation
+
+Research on Maritime English spans multiple disciplinary perspectives, including applied linguistics, maritime education, translation studies, and computational linguistics. This section reviews relevant literature across these domains, with particular attention to studies that inform understanding of Maritime English characteristics and translation challenges.
+
+### 2.2.1 Studies on Maritime English Standardization and Education
+
+The standardization of Maritime English has been a persistent concern within the international maritime community, driven by safety imperatives and the need for effective communication among multilingual crews and stakeholders.
+
+The Standard Marine Communication Phrases (SMCP), adopted by the International Maritime Organization in 2001, represents the most authoritative effort to standardize maritime communication. The SMCP provides standardized phrases for shipboard and ship-to-shore communication, encompassing emergency procedures, navigation, cargo operations, and administrative communications. While the SMCP focuses on spoken communication rather than written texts, it establishes principles of clarity, standardization, and unambiguity that extend to broader Maritime English usage.
+
+Cross-national research has examined Maritime English competence across different national contexts. Fan et al. (2015) conducted comparative analysis of Maritime English abilities among seafarers from different countries, identifying systematic variations in terminology knowledge, comprehension accuracy, and communicative effectiveness. Their findings underscore the importance of standardized training and the challenges of achieving consistent Maritime English proficiency across the international maritime workforce.
+
+Pedagogical research has addressed strategies for developing Maritime English competence. Ahmmed (2018) examined effective methods for Maritime English instruction, emphasizing the integration of technical content knowledge with language skills development. John et al. (2017) investigated communication performance among non-native English speakers in maritime contexts, identifying common difficulties and proposing targeted interventions. Vidhiasi and Syihabuddin (2022) explored teaching strategies for Maritime English that address the distinctive characteristics of the domain.
+
+The International Maritime English Conference (IMEC) has served as a primary forum for research on Maritime English education and communication since its inception. Conference proceedings from 2016 to 2023 document evolving concerns in the field, including the impact of digitalization on maritime communication, the challenges of multicultural crews, and emerging approaches to Maritime English instruction. These proceedings reflect the ongoing scholarly attention to Maritime English as a specialized domain requiring dedicated research and pedagogical approaches.
+
+### 2.2.2 Studies on Machine Translation in Specialized Domains
+
+Machine translation applications in specialized domains have received extensive research attention, though Maritime English has been relatively underrepresented in this literature compared to domains such as legal, medical, and technical translation.
+
+Research on neural machine translation in legal contexts has documented characteristic challenges including terminology consistency, the preservation of legal effect, and the handling of culture-specific concepts. Studies have demonstrated that general-purpose NMT systems frequently produce errors when applied to legal texts, including mistranslation of legal terms, loss of prescriptive force, and inappropriate simplification of complex syntactic structures. These findings have implications for Maritime English, which shares characteristics with legal language in its regulatory dimensions.
+
+Medical translation research has similarly documented domain-specific challenges and the limitations of general-purpose translation systems. The high stakes associated with medical translation—where errors can impact patient safety—parallel the safety-critical nature of Maritime English translation. Research in this domain has explored domain adaptation techniques, quality assessment methodologies, and human-machine collaboration frameworks that may inform Maritime English applications.
+
+Within the maritime domain specifically, Visan (2023) examined translation errors in maritime terminology, documenting patterns of inconsistency, inappropriate generalization, and loss of technical precision in machine-translated maritime texts. This study provides direct evidence of the challenges that characterize Maritime English translation and establishes baseline expectations for error types that LLM-based approaches must address.
+
+### 2.2.3 Research Gaps of Previous Studies on Maritime English Translation
+
+The review of previous studies reveals significant gaps that the present research addresses. First, existing research on Maritime English has focused primarily on spoken communication, education, and training, with comparatively limited attention to written translation and particularly to machine-assisted translation approaches. Second, while machine translation research has extensively examined legal and medical domains, the maritime domain remains understudied, despite its distinctive characteristics and safety-critical nature. Third, the emergence of LLM technology creates new possibilities and challenges that have not been systematically investigated in the maritime context. The present study addresses these gaps by examining LLM-based translation of Maritime English texts with attention to domain-specific features and error mechanisms.
+
+The transition from established translation technologies to LLM-based approaches introduces new considerations that require dedicated investigation. The following section reviews the emerging literature on LLM-based translation, examining domain adaptation approaches, quality assessment methodologies, and governance considerations that inform the present study.
+
+
+## 2.3 Previous Studies on LLM-Based Translation
+
+The application of large language models to translation tasks has generated a rapidly expanding body of research. This section reviews key developments in domain adaptation, translation quality assessment, and risk governance, with attention to findings that inform Maritime English applications.
+
+### 2.3.1 Studies on Domain Adaptation and Fine-Tuning of LLMs
+
+Domain adaptation remains a central challenge in applying general-purpose LLMs to specialized translation contexts. Researchers have explored multiple approaches to enhancing LLM performance in specific domains, ranging from parameter-efficient fine-tuning to retrieval-augmented methods.
+
+Nguyen et al. (2025) introduced Llamarine, a maritime-specific language model developed through domain-adaptive pretraining on maritime texts. This work demonstrates the feasibility of creating domain-specialized LLMs through continued training and establishes benchmarks for maritime language understanding. While focused on general maritime language tasks rather than translation specifically, Llamarine represents an important precedent for domain-specific LLM development.
+
+Zheng et al. (2024) developed DragFT, a domain-adaptive fine-tuning methodology that enables efficient adaptation of LLMs to specialized domains. Their approach addresses the challenge of maintaining general capabilities while acquiring domain-specific knowledge, a balance particularly relevant for translation applications that require both linguistic competence and domain expertise.
+
+Research on medical domain LLMs has explored parallel challenges in adapting language models for specialized applications. Maity and Saikia (2025) investigated LLM applications in healthcare, examining strategies for maintaining accuracy in high-stakes contexts. Yang et al. (2025) examined domain adaptation challenges in medical AI, documenting both the potential and limitations of LLM-based approaches. These studies provide methodological insights transferable to maritime applications.
+
+Wang et al. (2024) introduced Synslator, an interactive translation framework that combines LLM capabilities with user feedback mechanisms. This approach represents an evolution toward human-AI collaborative translation that may prove valuable for specialized domains where automated translation requires expert validation.
+
+Multi-agent workflow frameworks have emerged as a promising architecture for complex translation tasks. These frameworks distribute translation responsibilities across multiple specialized agents, potentially including terminology verification, style consistency checking, and domain-specific quality assessment. Such architectures may address limitations of single-model approaches by incorporating specialized checking mechanisms.
+
+### 2.3.2 Studies on Translation Quality Assessment and Risk Governance
+
+The assessment of LLM translation quality requires evaluation frameworks that capture both linguistic quality and domain-specific accuracy. Research has examined both automated metrics and human evaluation approaches for LLM-generated translations.
+
+Yan et al. (2024) and Briva-Iglesias et al. (2024) conducted comparative analyses of GPT-4 translation performance against human benchmarks, documenting both capabilities and limitations. These studies establish methodological precedents for rigorous evaluation of LLM translation and identify characteristic error patterns that inform quality assessment frameworks.
+
+The WMT23 metrics shared task, reported by Freitag et al. (2023), advanced understanding of automatic translation evaluation in the context of emerging LLM capabilities. The task examined how traditional metrics perform when applied to LLM outputs and explored new evaluation approaches suited to the distinctive characteristics of LLM-generated text.
+
+Wang et al. (2023) examined document-level translation, addressing challenges that arise when translation must maintain coherence and consistency across extended texts. Document-level considerations are particularly relevant for maritime texts, which often involve complex cross-referencing and must maintain terminological consistency throughout.
+
+Ataman et al. (2025) provided a comprehensive review of machine translation in the LLM era, synthesizing developments and identifying future directions. Their analysis highlights the paradigm shift represented by LLM-based translation and the need for new evaluation and governance frameworks.
+
+Risk governance considerations have received increasing attention as LLM translation expands into high-stakes domains. Panezi and O'Shea (2023) examined legal and ethical dimensions of AI translation, addressing liability, accuracy standards, and professional responsibility. Bajcic (2024) analyzed AI translation in legal contexts, documenting risks associated with automated translation of legally consequential texts.
+
+Briva-Iglesias (2024) investigated human-centered post-editing approaches that maintain human oversight while leveraging LLM capabilities. This research addresses the practical challenge of integrating LLM translation into professional workflows while maintaining quality standards and accountability.
+
+### 2.3.3 Research Gaps of Previous Studies on LLM-Based Translation
+
+Despite rapid progress in LLM-based translation research, significant gaps remain that the present study addresses. First, existing research has not established reproducible controlled translation workflows that systematically integrate terminology constraints, retrieval augmentation, and structured prompting for specialized domains. Second, risk-oriented evaluation frameworks that address safety-critical concerns—such as those central to Maritime English translation—remain underdeveloped. Third, the specific interaction between Maritime English linguistic features and LLM error patterns has not been systematically investigated.
+
+The present study proposes a theory-workflow-empirical evaluation closed loop that addresses these gaps. By grounding intervention strategies in theoretical understanding of error mechanisms, implementing them within a controlled workflow framework, and evaluating their effectiveness through systematic empirical assessment, this research contributes a methodological approach that advances both scientific understanding and practical application of LLM-based maritime translation.
+
+This chapter has established the theoretical and empirical foundations for the present study. The theoretical framework integrates principles from computational linguistics, translation studies, and domain-specific language processing. The literature review has surveyed relevant precedents while identifying gaps that motivate the research. The following chapter elaborates the research methodology that operationalizes these foundations in the empirical investigation.

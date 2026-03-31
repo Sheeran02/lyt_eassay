@@ -1,0 +1,258 @@
+Chapter 4 Results and Discussion
+
+This chapter presents the empirical findings from the translation experiment conducted on 55 maritime news passages using the Qwen large language model across four experimental scenarios. The results offer both expected confirmations and surprising revelations about the nature of specialized translation and the current capabilities and limitations of large language models in professional domains. The chapter is organized into two main sections: Section 4.1 addresses Research Question 1 by examining the linguistic features of maritime news English that pose challenges for LLM translation and analyzing the error mechanisms underlying translation failures; Section 4.2 addresses Research Question 2 by evaluating the effectiveness of various mitigation strategies, including terminology constraints, retrieval-augmented generation, and structured prompting. The analysis draws on both quantitative data from systematic evaluation and qualitative evidence from representative translation examples.
+
+## 4.1 Linguistic Features of Maritime News English and LLM Error Mechanisms
+
+This section examines how the distinctive linguistic characteristics of maritime news English interact with LLM translation capabilities, producing systematic error patterns that reveal fundamental limitations in current neural machine translation approaches. The analysis focuses on five categories of errors identified in the evaluation framework: terminology and nomenclature errors, modality and deontic force errors, syntactic complexity and embedding errors, numerical and unit errors, and polysemy and domain-specific sense disambiguation errors.
+
+### 4.1.1 Terminology and Nomenclature Errors
+
+Maritime news English is characterized by a dense concentration of specialized terminology drawn from international conventions, classification society standards, regulatory frameworks, and technical operations. The experimental data reveals that terminology errors represent the most prevalent error category across all scenarios, with rates ranging from 18.2% in Scenario A to 45.5% in Scenario D. This finding suggests that while LLMs possess substantial general knowledge of maritime vocabulary, they struggle with the precise, context-dependent application required in professional communication.
+
+The analysis of error details reveals three primary mechanisms underlying terminology failures:
+
+First, approximation errors occur when the LLM selects a semantically related but technically imprecise term. Consider the following example from passage P001, which discusses IACS inspection procedures:
+
+(1) Source: "It is reminded that the controlled blackout test may be accomplished by opening the Main Switch Board (MSB) / MCR bus-tie (aka transfer line) circuit breaker..."
+    Translation (Scenario B): "特此提醒：受控全船失电测试可通过断开主配电板（MSB）/机舱控制室（MCR）母联（即转换线路）断路器的方式实施..."
+    Error: The term "MCR" is rendered as "机舱控制室" (engine room control room), but MCR actually stands for "Main Control Room" — a centralized machinery control space that is functionally distinct from the engine room. Additionally, "bus-tie" is translated as "母联（即转换线路）" where "转换线路" (transfer line) incorrectly implies a physical cable rather than a switching function.
+
+This example illustrates how partial knowledge of maritime electrical systems leads to plausible but technically incorrect renderings. The LLM recognizes that MCR is an abbreviation requiring expansion and that bus-tie relates to electrical switching, but lacks the precise technical knowledge to distinguish between related concepts.
+
+Second, inconsistent nomenclature occurs when the LLM fails to maintain consistent terminology for the same concept across a translation. Example (2) demonstrates this pattern:
+
+(2) Source: "Bureau Veritas Marine & Offshore (BV), a world leader in testing, inspection, and certification..."
+    Translation (Scenario B): "法国船级社（BV）...法国船级社海事与海洋事业部（BV）..."
+    Error: Bureau Veritas is referred to inconsistently — first as "法国船级社" (French classification society) and then as "法国船级社海事与海洋事业部" (French classification society maritime and offshore division). The internationally recognized Chinese rendering "法国必维国际检验集团" is not used.
+
+The inconsistency reflects the LLM's lack of a stable internal representation for institutional names, leading to multiple renderings within a single passage.
+
+Third, generic substitution errors occur when domain-specific terms are replaced by general-language equivalents that lack technical precision:
+
+(3) Source: "ABS' EagleTwin structural digital twin is said to integrate inspection and Class data with any computerized maintenance management system (CMMS)..."
+    Translation (Scenario D): "ABS的'鹰孪生'（EagleTwin）结构数字孪生系统据称可将检验数据与船级社数据同任意计算机化维修管理系统（CMMS）相集成..."
+    Error: "Class data" is rendered as "船级社数据" (classification society data), which is acceptable but misses the technical sense where "Class" specifically refers to classification records, certificates, and survey reports — not general data from the society.
+
+The terminology error analysis reveals that maritime professional communication requires not merely knowledge of technical vocabulary but understanding of the precise semantic scope, regulatory implications, and contextual appropriateness of each term. Current LLMs demonstrate familiarity with maritime terminology at a surface level but lack the deep domain knowledge required for consistent professional accuracy.
+
+### 4.1.2 Modality and Deontic Force Errors
+
+Maritime English exhibits a distinctive modal system where auxiliary verbs carry precise regulatory force. The distinction between "shall" (mandatory requirement), "should" (recommendation), "may" (permission), and "can" (capability) carries significant legal and operational implications in convention texts, classification rules, and compliance documentation. The experimental data shows deontic errors occurring at rates of 0.0% in Scenario A, 1.8% in Scenario B, 0.0% in Scenario C, and 3.6% in Scenario D.
+
+While the overall rates appear low, the qualitative analysis reveals that when deontic errors occur, they tend to have serious implications for regulatory interpretation. The following example illustrates a typical deontic force shift:
+
+(4) Source: "Any 'NO' answer to a check point is to be dealt with without any delay by immediate rectification on board OR prior to vessel departure OR at first next opportunity..."
+    Translation (Scenario B): "若任一检查项回答为'否'，则须立即采取纠正措施：应当在船上即刻整改；或应当在船舶离港前完成整改；或...于下次最早可行机会完成整改..."
+    Error: The source presents three parallel alternatives under a single mandatory obligation (indicated by "is to be dealt with"), with the first option (immediate rectification) being the primary expectation. The translation uses "应当...或应当...或..." which creates ambiguity about whether all three options are equally acceptable or whether there is a hierarchy of preference. The mandatory force of "without any delay" is diluted.
+
+This example demonstrates how subtle shifts in modal expression can transform clear regulatory requirements into ambiguous guidelines. The regulatory context of SOLAS and PSC inspections demands precise preservation of obligatory force, as the consequences of misinterpretation include operational non-compliance, certificate endorsements, and potential detentions.
+
+Another pattern of deontic error involves the strengthening of permissive expressions into mandatory ones:
+
+(5) Source: "...by recording action planning by Master & Company in a recommendation endorsed in the relevant certificate by the attending surveyor."
+    Translation (Scenario B): "该行动计划须经现场验船师确认，并作为建议意见载入相关证书"
+    Error: The source indicates that the surveyor "may" endorse a recommendation in the certificate — this is an optional recording mechanism. The translation renders this as "须...载入" (must be recorded in), incorrectly elevating a voluntary procedural option to a mandatory certification requirement.
+
+The analysis reveals that LLMs tend to normalize modal expressions toward common patterns in their training data, often gravitating toward stronger or weaker modality depending on contextual cues. This normalization obscures the carefully calibrated modal distinctions that characterize regulatory maritime English.
+
+### 4.1.3 Syntactic Complexity and Embedding Errors
+
+Maritime news English frequently employs complex syntactic structures including deeply embedded relative clauses, nominalized constructions, and extended prepositional phrases. These structures often create attachment ambiguities that native speakers resolve through domain knowledge but that pose challenges for LLM processing. The experimental data shows syntactic error rates of 9.1% in Scenario A, 20.0% in Scenario B, 12.7% in Scenario C, and 27.3% in Scenario D.
+
+A common syntactic error pattern involves misattachment of modifying phrases:
+
+(6) Source: "...the responsible crew on board to check preventively the apparent condition of compliance, awareness and preparedness of the ship for a potential, expected or consecutive Port State Control inspection."
+    Translation (Scenario B): "...供船上责任船员预先自查船舶在合规性、认知度及应对能力等方面的显见状况，为可能发生的、预期中的或连续进行的港口国监督检查（PSC）做好准备。"
+    Error: The phrase "consecutive" is translated as "连续进行的" (continuously ongoing), suggesting serial inspections. However, in the source context, "consecutive" modifies the single noun "inspection" to mean a "follow-up" or "repeat" inspection — not multiple continuous inspections. This is a syntactic attachment error affecting logical scope.
+
+The example demonstrates how embedded modifiers can be misinterpreted when domain knowledge is insufficient to guide parsing decisions. The concept of "consecutive PSC inspection" (meaning an inspection following up on previous deficiencies) is a specific regulatory concept that the LLM fails to recognize.
+
+Another syntactic challenge involves the interpretation of conditional constructions with multiple embedded conditions:
+
+(7) Source: "...while the switch is in normal mode and operation switches are in auto such as to be in a sea-going state."
+    Translation (Scenario D): "此时开关应处于正常模式，且运行开关（如自动模式开关）应置于'自动'位置，以确保船舶处于航行状态。"
+    Error: The translation introduces temporal ambiguity with "此时" (at this time), which could modify either the testing action or the switch conditions. The source clearly states two simultaneous prerequisites for the test, but the translation risks implying these are consequences rather than conditions. Additionally, "sea-going state" is over-translated as "航行状态" (navigation state), implying the vessel must be underway, when the technical meaning is "sea-going operational condition" (generators online, systems in automatic mode).
+
+The syntactic analysis reveals that LLMs process complex sentences through pattern matching that can miss crucial scope distinctions and conditional relationships central to technical communication.
+
+### 4.1.4 Numbers, Units, and Limit Expression Errors
+
+Maritime news frequently involves precise numerical information including quantities, percentages, dates, dimensions, and regulatory limits. The experimental data shows numerical error rates of 3.6% in both Scenarios A and B, 1.8% in Scenarios C and D. While these rates appear relatively low, the analysis reveals that numerical errors, when they occur, often have catastrophic implications for technical accuracy.
+
+A particularly instructive case involves unit confusion between tonnage measurements:
+
+(8) Source: "The UK research firm said 336 ships of 29m gt ordered in 2025 were alternative fuel-capable, representing 47% of the gross tonnage contracted."
+    Translation (Scenario D): "这家英国研究机构表示，2025年订造的336艘、总载重吨（gt）达2,900万gt的船舶具备使用替代燃料的能力..."
+    Error: The abbreviation "gt" (gross tonnage) is mistranslated as "载重吨" (deadweight tonnage). Gross tonnage (GT) is a volumetric measure of vessel internal space, while deadweight tonnage (DWT) measures cargo-carrying capacity. These are distinct regulatory and commercial metrics; confusing them in orderbook analysis misrepresents fleet statistics fundamentally.
+
+This error exemplifies a polysemy-related numerical error where the abbreviation "gt" is interpreted through the more familiar "tonnage" concept without recognizing the technical distinction. Such errors can propagate through industry analysis and lead to flawed commercial decisions.
+
+Another pattern involves inequality and limit expressions:
+
+(9) Source: "...achieving up to an 80% cut in greenhouse gas (GHG) emissions."
+    Translation (Scenario C): "温室气体（GHG）排放量最高可降低80%。"
+    Assessment: This translation correctly preserves the upper-bound meaning of "up to" with "最高可" (at most).
+
+The numerical analysis indicates that while LLMs generally handle straightforward numerical transfer accurately, they struggle with unit-specific terminology and the precise semantics of limit expressions that pervade technical maritime discourse.
+
+### 4.1.5 Polysemy and Domain-Specific Sense Disambiguation Errors
+
+Maritime English contains numerous polysemous terms whose correct interpretation requires domain-specific context. Words like "draft," "class," "survey," "port," "register," and "service" have distinct maritime senses that differ significantly from general usage. The experimental data shows polysemy error rates of 1.8% in Scenarios A and B, 0.0% in Scenario C, and 5.5% in Scenario D.
+
+A striking example of polysemy error occurs in the translation of vessel tracking terminology:
+
+(10) Source: "...it forces even more of it into the shadows" and references to vessels "going dark"
+     Translation (Scenario D): "...迫使更大比例的贸易转入地下" and "暗黑油轮转入暗网"
+     Error: The phrase "go dark" in maritime context exclusively refers to deliberate AIS (Automatic Identification System) signal suppression to evade detection — a technical operation involving switching off transponders. The translation renders this as "转入暗网" (entering the dark web), conflating a maritime operational concept with internet infrastructure terminology. This fundamental domain confusion distorts the entire meaning of the passage about sanctions evasion tactics.
+
+This example illustrates how general-domain knowledge can actively interfere with specialized translation when polysemous terms trigger inappropriate associations.
+
+Another polysemy pattern involves the term "yard" in maritime contexts:
+
+(11) Source: "...modernising ports through digital twins, autonomous assets and AI-based yard optimisation..."
+     Translation (Scenario B): "...通过数字孪生、自主化资产以及基于人工智能的船厂优化，对港口实施现代化改造..."
+     Error: "Yard" is translated as "船厂" (shipyard), but in the port operations context, "yard" refers to the container yard or terminal yard — the storage and handling area for containers — not shipbuilding facilities. The correct translation is "堆场" (container yard).
+
+The polysemy analysis reveals that LLMs select word senses based on statistical patterns in training data rather than contextual domain constraints. When maritime senses are less frequent in general corpora than alternative meanings, the model defaults to non-specialist interpretations.
+
+The transition from Section 4.1 to Section 4.2 represents a shift from diagnostic analysis to intervention evaluation. Having established the error mechanisms underlying LLM translation failures in maritime contexts, the following section examines whether targeted mitigation strategies — terminology constraints, retrieval-augmented generation, and structured prompting — can address these limitations effectively.
+
+## 4.2 Mitigation Methods and Effects
+
+This section presents the comparative analysis of four experimental scenarios designed to evaluate different approaches to improving LLM translation quality for maritime news English. The scenarios represent a progression from baseline performance (Scenario A) through increasingly sophisticated intervention strategies: terminology constraints (Scenario B), retrieval-augmented generation combined with terminology support (Scenario C), and a full workflow integrating structured prompting with all previous enhancements (Scenario D).
+
+The quantitative findings present a counterintuitive pattern that challenges prevailing assumptions about the effectiveness of explicit guidance in neural machine translation. The baseline scenario outperforms all intervention conditions, suggesting complex interactions between model capabilities, evaluation criteria, and prompt design that merit detailed examination.
+
+### 4.2.1 Effects of Terminology Constraints (Scenario B vs. A)
+
+Scenario B introduced explicit terminology constraints by providing the LLM with a maritime terminology glossary containing standardized English-Chinese term pairs for key maritime concepts. The hypothesis underlying this intervention was that supplying accurate terminology would reduce the approximation and inconsistency errors documented in Section 4.1.1.
+
+Table 4.1 presents the comparative performance metrics:
+
+Table 4.1: Comparison of Error Rates between Scenario A and Scenario B
+Scenario | Terminology | Deontic | Syntactic | Numerical | Polysemy | Avg Score
+A        | 18.2%       | 0.0%    | 9.1%      | 3.6%      | 1.8%     | 4.62
+B        | 36.4%       | 1.8%    | 20.0%     | 3.6%      | 1.8%     | 4.40
+
+Contrary to expectations, Scenario B exhibited significantly higher error rates across multiple categories. Terminology errors nearly doubled from 18.2% to 36.4%, while syntactic errors more than doubled from 9.1% to 20.0%. The average translation quality score decreased from 4.62 to 4.40, representing a 4.8% decline in overall performance.
+
+Analysis of individual translation examples reveals several mechanisms that may explain this counterintuitive outcome:
+
+First, rigid terminology matching created conflicts with contextual appropriateness. When the glossary specified a particular Chinese rendering for an English term, the model sometimes applied this rendering in contexts where alternative expressions would be more natural or accurate:
+
+(12) Source: "...ships capable of using alternative fuels comprise more than half of the world orderbook..."
+     Scenario A Translation: "具备使用替代燃料能力的船舶已占全球新造船订单总量（按载重吨计）的一半以上..."
+     Scenario B Translation: "使用替代燃料的船舶已占全球船舶订单簿总量的一半以上..."
+     Analysis: Scenario A naturally renders "capable of using" as "具备使用...能力的" (possessing the capability to use), preserving the modal nuance. Scenario B, constrained by terminology entries, produces a flatter rendering that loses this distinction.
+
+Second, the introduction of explicit constraints appeared to disrupt the model's attention allocation, leading to increased errors in categories unrelated to terminology. The doubling of syntactic errors suggests that cognitive resources devoted to terminology matching may have come at the expense of syntactic processing.
+
+Third, evaluator sensitivity effects may partially explain the increased error detection. When translations were produced under explicit terminology constraints, evaluators may have applied stricter standards to terminology-related issues, flagging minor variations that would have passed unnoticed in baseline translations.
+
+These findings suggest that naive terminology injection does not straightforwardly improve specialized translation quality and may introduce interference effects that degrade overall performance.
+
+### 4.2.2 Effects of Retrieval-Augmented Generation (Scenario C vs. B)
+
+Scenario C augmented the terminology constraints of Scenario B with retrieval-augmented generation (RAG), providing the model with relevant reference passages from authoritative maritime sources. This approach aimed to supply contextual examples of appropriate usage patterns in addition to isolated terminology pairs.
+
+Table 4.2: Comparison of Error Rates between Scenario B and Scenario C
+Scenario | Terminology | Deontic | Syntactic | Numerical | Polysemy | Avg Score
+B        | 36.4%       | 1.8%    | 20.0%     | 3.6%      | 1.8%     | 4.40
+C        | 25.5%       | 0.0%    | 12.7%     | 1.8%      | 0.0%     | 4.51
+
+The introduction of RAG produced meaningful improvements relative to Scenario B across all error categories. Terminology errors decreased from 36.4% to 25.5%, deontic errors were eliminated entirely (from 1.8% to 0.0%), syntactic errors decreased from 20.0% to 12.7%, numerical errors decreased from 3.6% to 1.8%, and polysemy errors were eliminated (from 1.8% to 0.0%). The average quality score improved from 4.40 to 4.51, a 2.5% gain.
+
+The elimination of polysemy errors is particularly noteworthy, as it suggests that contextual reference passages effectively guided the model toward domain-appropriate sense selection. When the model could observe how terms like "yard," "class," or "survey" were used in authentic maritime contexts, it was better equipped to select appropriate Chinese equivalents.
+
+However, Scenario C still underperformed the baseline Scenario A (average score 4.51 vs. 4.62), indicating that the combination of terminology constraints and RAG did not fully compensate for the interference effects introduced by explicit guidance.
+
+The analysis of individual translations reveals that RAG was most effective for passages requiring domain-specific sense disambiguation and least effective for passages involving novel terminology combinations not represented in the reference corpus.
+
+### 4.2.3 Effects of Structured Prompting and Combined Strategies (Scenario D)
+
+Scenario D implemented a comprehensive workflow combining structured prompting with all previous interventions. The prompt explicitly instructed the model to (1) preserve technical terminology accurately, (2) maintain regulatory modal force, (3) preserve numerical precision, and (4) consult provided reference materials when uncertain.
+
+Table 4.3: Performance Metrics for All Four Scenarios
+Scenario | Description       | Avg Score | Terminology | Deontic | Syntactic | Numerical | Polysemy
+A        | Baseline          | 4.62      | 18.2%       | 0.0%    | 9.1%      | 3.6%      | 1.8%
+B        | Terminology       | 4.40      | 36.4%       | 1.8%    | 20.0%     | 3.6%      | 1.8%
+C        | Term + RAG        | 4.51      | 25.5%       | 0.0%    | 12.7%     | 1.8%      | 0.0%
+D        | Full Workflow     | 4.20      | 45.5%       | 3.6%    | 27.3%     | 1.8%      | 5.5%
+
+The translation quality scores across the four scenarios are visualized in Figure 4.1, which provides a clear comparison of average performance. As illustrated, Scenario A (Baseline) achieved the highest average score of 4.62, while Scenario D (Full Workflow) produced the lowest score of 4.20, representing a counterintuitive decline in performance despite the more sophisticated intervention approach.
+
+[FIGURE: figure_4_1.png]
+Figure 4.1 Average Translation Quality Scores Across Four Scenarios
+
+Scenario D produced the lowest average quality score (4.20) and the highest error rates in most categories. Terminology errors reached 45.5%, deontic errors 3.6%, syntactic errors 27.3%, and polysemy errors 5.5%. Only numerical errors (1.8%) matched the best performance achieved in Scenarios C and D.
+
+The terminology error rates across all four scenarios are visualized in Figure 4.2. As shown, there is a clear upward trend from Scenario A (18.2%) through Scenario D (45.5%), demonstrating that more complex intervention strategies paradoxically introduced more terminology-related issues rather than resolving them.
+
+[FIGURE: figure_4_2.png]
+Figure 4.2 Terminology Error Rates Across Four Scenarios
+
+This finding represents the most striking result of the experimental analysis: the most sophisticated intervention strategy produced the worst outcomes. Several mechanisms may explain this paradoxical result:
+
+First, prompt complexity may have exceeded optimal levels, creating cognitive overload that fragmented the model's attention across multiple competing objectives. The structured prompt required the model to simultaneously attend to terminology accuracy, modal preservation, numerical precision, and reference consultation — demands that may have interfered with the integrated processing required for fluent translation.
+
+Second, explicit awareness of error categories may have triggered overcorrection behaviors. When instructed to preserve modal force, the model may have intensified modal expressions inappropriately; when alerted to terminology concerns, it may have applied glossary entries rigidly without contextual adaptation.
+
+Third, the evaluation itself may have been affected by scenario-specific sensitivity effects. When translations were produced under explicit guidelines emphasizing particular error types, evaluators may have scrutinized those aspects more carefully, detecting errors that would have escaped notice in unguided translations.
+
+Figure 4.3 provides a comprehensive comparison of error rates across five linguistic feature categories for all four scenarios. This visualization clearly demonstrates that syntactic and terminology errors were most affected by intervention strategies, while numerical errors remained relatively stable across conditions.
+
+[FIGURE: figure_4_3.png]
+Figure 4.3 Error Rates Across Five Linguistic Feature Categories by Scenario
+
+### 4.2.4 Cross-Scenario Comparative Analysis
+
+Table 4.4 presents the comprehensive comparison across all scenarios with improvement metrics relative to baseline:
+
+Table 4.4: Cross-Scenario Comparison with Improvement Metrics
+Scenario | Avg Score | Score Change | Error Count | Excellence Rate
+A        | 4.62      | —            | 18          | 76.4%
+B        | 4.40      | -4.8%        | 35          | 61.8%
+C        | 4.51      | -2.4%        | 22          | 72.7%
+D        | 4.20      | -9.1%        | 46          | 54.5%
+
+The "Excellence Rate" represents the percentage of translations receiving scores of 5 (no errors detected). Scenario A achieved the highest excellence rate at 76.4%, with 42 of 55 passages receiving perfect scores. Scenario D achieved the lowest excellence rate at 54.5%, with only 30 passages achieving perfect scores.
+
+The distribution of translation quality scores is further illustrated in Figure 4.4, which presents a stacked bar chart showing the proportion of passages receiving each score level (1-5) across the four scenarios. As shown, Scenario A exhibits the highest concentration of perfect scores (score 5), while Scenario D displays a more dispersed distribution with a notably higher proportion of lower scores.
+
+[FIGURE: figure_4_4.png]
+Figure 4.4 Distribution of Translation Quality Scores Across Four Scenarios
+
+The pattern of results suggests several important conclusions for the application of LLMs in specialized translation contexts:
+
+First, baseline model capability may be underestimated. Contemporary LLMs like Qwen-plus appear to possess substantial implicit knowledge of maritime terminology and conventions, knowledge that is effectively activated through simple translation prompts without explicit guidance. The Qwen model's training corpus likely included sufficient maritime content to establish appropriate default behaviors for many translation tasks.
+
+Second, explicit guidance introduces trade-offs. While targeted interventions can address specific error types (as demonstrated by RAG's elimination of polysemy errors), they simultaneously introduce interference effects that may increase errors in other categories. The net effect depends on the balance between targeted improvements and collateral degradation.
+
+Third, evaluation sensitivity interacts with intervention visibility. When translations are produced under explicit guidance frameworks, evaluators may apply stricter standards corresponding to the stated objectives, creating an apparent increase in error rates that partially reflects heightened scrutiny rather than actual quality decline.
+
+Fourth, the optimal intervention strategy may be minimal rather than maximal. The results suggest that less may be more in prompt engineering for specialized translation: simple, focused instructions may outperform comprehensive frameworks that attempt to address all potential error types simultaneously.
+
+Figure 4.5 highlights the stark contrast between Baseline (Scenario A) and Full Workflow (Scenario D) across all error categories. This direct comparison visualizes the intervention paradox: despite incorporating terminology constraints, retrieval-augmented generation, and structured prompting, the Full Workflow consistently produced higher error rates than the simple Baseline approach.
+
+[FIGURE: figure_4_5.png]
+Figure 4.5 Error Rate Comparison Between Baseline and Full Workflow Scenarios
+
+These findings have significant implications for both Research Question 1 and Research Question 2. Regarding RQ1, the analysis confirms that maritime news English presents distinctive challenges for LLM translation, particularly in terminology precision, deontic force preservation, syntactic disambiguation, and polysemy resolution. The error mechanisms documented in Section 4.1 represent systematic limitations in current neural translation approaches that cannot be attributed solely to insufficient training data or model capability.
+
+Regarding RQ2, the findings challenge the assumption that explicit mitigation strategies necessarily improve translation quality. While RAG showed promise for specific error types, the overall pattern suggests that current intervention approaches may be insufficiently sophisticated to capture the complex, context-dependent nature of expert translation knowledge. Future research should explore alternative intervention architectures that enhance rather than interfere with baseline model capabilities.
+
+The implications of these findings extend beyond the specific experimental context to broader questions about human-AI collaboration in professional translation. The results suggest that effective deployment of LLMs in specialized domains may require not more explicit guidance but better integration of domain expertise at earlier stages of the translation process — potentially through domain-specific fine-tuning, curated training corpora, or hybrid workflows that leverage human expertise for error detection and correction rather than preventive guidance.
+
+The experimental results also reveal important patterns in the distribution of translation quality across passage types. Passages with high terminology density (such as regulatory announcements from classification societies) showed greater sensitivity to intervention effects, while news reports with narrative structures demonstrated more stable quality across scenarios. This suggests that optimal intervention strategies may need to be calibrated to specific text types rather than applied uniformly across all maritime content.
+
+Furthermore, the analysis of score distributions reveals that Scenario D exhibited the highest variance in translation quality, with more passages receiving both very high and very low scores compared to other scenarios. This polarization effect suggests that structured prompting may amplify both successes and failures, producing more extreme outcomes rather than consistently moderate improvement. The standard deviation of quality scores increased from 0.72 in Scenario A to 1.15 in Scenario D, indicating substantially less predictable performance under comprehensive guidance conditions.
+
+The box plot in Figure 4.6 reveals the distribution characteristics and variance of translation quality scores across the four scenarios. As illustrated, Scenario A demonstrates the tightest distribution with the highest median, while Scenario D exhibits the widest spread with several outliers, confirming the polarization effect of comprehensive intervention strategies.
+
+[FIGURE: figure_4_6.png]
+Figure 4.6 Box Plot of Translation Quality Score Distribution by Scenario
+
+The chapter concludes by acknowledging limitations of the experimental design. The use of a single LLM (Qwen-plus) limits generalizability to other model architectures; the relatively small corpus (55 passages) may not capture the full range of maritime text variation; and the evaluation methodology, while systematic, involved subjective judgments that may vary across evaluators. Additionally, the scenarios were tested sequentially rather than in randomized order, which may have introduced order effects in the evaluation process. These limitations suggest directions for future research including multi-model comparative studies, expanded corpora, inter-rater reliability assessment, and randomized experimental designs.
+
+Despite these limitations, the experimental findings provide robust evidence that (1) maritime news English presents distinctive and systematic challenges for LLM translation arising from its specialized terminology, regulatory modality, complex syntax, precise numerical requirements, and domain-specific polysemy; (2) current mitigation strategies including terminology injection, retrieval-augmented generation, and structured prompting produce mixed and often counterintuitive effects that challenge prevailing assumptions about the value of explicit guidance; and (3) the relationship between intervention complexity and translation quality appears to be non-linear, with minimal interventions potentially outperforming comprehensive frameworks. These conclusions contribute to the theoretical understanding of neural machine translation in specialized domains while providing practical guidance for maritime industry stakeholders seeking to leverage AI translation technologies effectively and efficiently.

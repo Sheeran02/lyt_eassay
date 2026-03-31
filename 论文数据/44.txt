@@ -1,0 +1,705 @@
+Sandwich Hull Tank Design from Petrobras Receives ABS Approval (ABS)
+(RIO DE JANEIRO) ABS issued an approval in principle (AIP) to Petrobras for its safety-enhancing “sandwich hull” design concept for floating production storage and offloading (FPSO) tanks.
+The design uses parts of longitudinal and transverse elements constructed with steel-concrete-steel sandwich structures that allow tanks to remain free of internal obstructions, promising to improve operational efficiency during tank inspections and enabling activities to be performed using remotely operated tools and automated devices such as robots.
+ABS completed design reviews based on class requirements.
+“Tank cleanings and inspections are some of the most hazardous jobs for offshore personnel. This new design from Petrobras is expected to provide much safer operations by minimizing the need for humans to enter the tanks. With internal tank surfaces free of obstacles, survey operations can be carried out using advanced technologies and robotic systems,” said Michael Kei, ABS Vice President, Technology.
+ABS is leading the way in applying technologies such as unmanned aerial vehicles (UAVs), crawlers, remotely operated vehicles (ROVs) and wearable technologies to augment traditional class-related surveys and inspections. Learn more here.
+
+DNV and WMMF publish guide to support shipowners' path to net-zero (DNV)
+The maritime industry is experiencing a period of significant transformation, driven by rapidly evolving regulations, increasing commercial pressure, and a global shift towards reducing greenhouse gas (GHG) emissions. In response, DNV and the World Maritime Merchants Forum (WMMF) ESG team have published a new guide to help shipowners navigate these evolving challenges, an effort supported by industry organizations in Hong Kong and worldwide.
+The "Net-Zero Guide: Practical Approaches for Global Shipping Companies" provides a structured roadmap for advancing decarbonization. Drawing on data-driven insights and real-world operator experience, the guide offers actionable steps for shipowners to align operational and investment decisions with both international and regional regulations. It also helps companies navigate uncertainties, adopt best practices, and take pragmatic actions that prepare them for future changes in a rapidly evolving landscape.
+Knut Ørbeck-Nilssen, CEO, DNV Maritime said: “Shipping’s decarbonization journey continues despite the postponement at the IMO. The reality is that energy efficiency and fuel flexibility or readiness are still considered and implemented on vessels. Continuing on this course will maintain competitiveness and contribute to the sector’s long-term decarbonization goals. The collaboration with World Maritime Merchants Forum (WMMF) on this guide is itself a testament to the importance of working together to pave the way for successful decarbonization.”
+Mr. Wang Yong Xin, the President of China Merchants Energy Shipping (CMES) said: “The Net-Zero Guide offers the industry a wealth of practical reference cases in a complex transition environment, helping shipping companies strike a balance between short-term operations and long-term emissions reduction.” 
+The guide addresses the increasing complexity and cost of compliance, especially for small and medium enterprises (SMEs), and outlines procedures to manage costs while supporting the transition of fleets toward net-zero emissions. It also sets out cost-effective actions, such as energy-efficiency upgrades, phased fuel transitions, and targeted fleet renewal or retrofits, to control expenses and avoid stranded assets. By aligning investments with operational improvements and market expectations, shipowners can strengthen their commercial resilience and position themselves for long-term success.
+Shipowners are also urged to embed decarbonization into their core business strategies. This includes linking compliance with fleet investment and financing, while adopting a lifecycle approach to fleet management that balances renewal, retrofits, and operational optimization. Structured competence development and robust change management are essential to building organizational capability and supporting sustainable growth. By leveraging partnerships across the value chain and investing in digitalization and data governance, companies can enhance transparency, ensure regulatory compliance, and unlock long-term efficiencies.
+
+DNV supports Atlas Renewable Energy in securing USD 475 million for major Chilean solar and storage project (DNV)
+DNV acted as market advisor to support Atlas Renewable Energy in securing USD 475 million in financing for the Copiapó hybrid solar and battery storage project in Chile. The financing was arranged with a consortium of leading financial institutions including BBVA, BCI, Crédit Agricole CIB (CACIB), Natixis CIB, SMBC, and Société Générale.
+Located in Chile’s Atacama Region, Copiapó combines 357 MWp of solar capacity with a 320 MW/1.28 GWh battery system, capable of providing four hours of storage. The project will supply clean energy equivalent to 750 GWh per year to CAP Group subsidiaries – CMP and Aguas CAP (part of Chile’s leading steel and mining conglomerate) – under two long-term 15-year power purchase agreements (PPAs). By delivering reliable, 24/7 renewable power, Copiapó will help decarbonize Chile’s steel and mining sectors, among the nation’s largest energy consumers.
+DNV helped de-risk the project’s complex revenue structure for lenders. The scope included market due diligence, review of the power purchase agreements, and battery revenue-stacking and dispatch-optimization analysis to demonstrate long-term bankability. This independent validation strengthened lender confidence and supported the achievement of highly competitive financing terms.
+“Chile is showing what the next chapter of the energy transition looks like,” said Santiago Blanco, Executive Vice President and Regional Director for Latin America, Energy Systems at DNV. “Projects like Copiapó thrive because the country has combined exceptional natural resources — including world-class solar irradiance to a domestic lithium industry — with strong public support and clear, long-term policy signals. This combination creates the conditions for large-scale solar-plus-storage projects to deliver reliable, clean power to industry and serve as a model for other nations to follow.”
+“The Copiapó project reflects Chile’s growing capability to pair renewable generation with storage and supply clean energy to key industrial sectors,” said Esteban Uauy, Global Head of Project Finance at Atlas Renewable Energy. “DNV’s support helped reinforce lender confidence and highlight the project’s strengths in a rapidly evolving market. Together, we’re demonstrating how collaboration and innovation can accelerate the region’s energy transition.”
+This transaction marks a milestone in a record year for Atlas Renewable Energy in Chile, bringing its total project financings closed in the last 13 months to over USD 1.2 billion. The company, an international renewable energy solutions provider with more than 8.4 GW in its portfolio, develops, finances, builds and operates clean-energy projects across Latin America, including 1.5 GW of contracted capacity in Chile.
+Atlas currently operates three large-scale solar plants – Javiera (Atacama), Quilapilún (Metropolitan Region), and Sol del Desierto (Antofagasta) – as well as BESS del Desierto, the country’s first large-scale standalone storage project. Together with Copiapó, these facilities underscore Chile’s emergence as one of the world’s most advanced clean-energy markets. With more than 70% of its power generation already renewable and an 80% target set for 2030, the country is demonstrating how ambitious policy, investor confidence, and technological innovation can align to accelerate decarbonization and inspire similar progress across Latin America and beyond.
+
+DNV expects only brief climate relief for hesitant shipowners （shippingwatch）
+Legislation continues to push shipping towards fuel savings and green transition, says DNV’s head of technical advisory after postponed climate agreement for shipping.
+The postponement of the IMO Net-zero Framework adoption vote and a global agreement on CO2 regulation for shipping may give some shipowners some short-term breathing space.
+However, the long-term direction toward decarbonisation remains unchanged, says Olaf Doerk, Head of Technical Advisory at DNV.
+Speaking to ShippingWatch, Doerk reflects on the breakdown of the IMO negotiations in London in mid-October, which left the timeline for new CO₂ measures uncertain.
+We still have national and European legislation in force, so I don’t expect retrofitting activity to slow down
+Olaf Doerk, head of technical advisory services, DNV
+Doerk expects that the postponement of the climate agreement could lead to delays in the green transition of shipping.
+“For some shipowners – and also for some measures – we may see a delay,” he says.
+The IMO talks reportedly collapsed after intense political pressure from the U.S. administration under President Donald Trump, who has opposed global green transition initiatives.
+Still, Doerk believes the broader momentum for more efficient and climate-friendly shipping will continue.
+“Many shipowners were already well underway modernising their ships to consume less fuel and emit less CO₂,” he says.
+“That trend will not stop.”
+He points out that saving fuel is financially beneficial for ship owners and shipping companies, and that existing climate legislation is already pushing shipping towards becoming more climate-friendly.
+Regulation still in force
+DNV is a Norwegian classification society that, among other things, approves and advises on technical conversions of ships, and the company therefore has a good insight into shipping’s climate related activities.
+Doerk is not sure that an agreement will be reached when the IMO countries meet to discuss the matter next year.
+“I think it might be risky to take it for granted that the IMO agreement will be signed off in 2026,” he says.
+However, he points out that IMO’s overall framework remains in place, while EU regulations — including the emissions trading scheme ETS and FuelEU Maritime — continue to drive the business case for lower emissions.
+The closer you are to the end users, the more interested you often are in offering climate-friendly transport
+Olaf Doerk, head of technical advisory services, DNV
+“We still have national and European regulation in place, so I do not expect that retrofitting activity will slow down,” he notes.
+“Especially all efficiency-related measures will continue. These commercial aspects of the European measures are a real booster for every energy-saving initiative.”
+Retrofitting — installing technical upgrades to improve energy efficiency — first gained momentum in container shipping a decade ago but declined during years of poor freight markets. The COVID-19 pandemic, however, brought renewed profitability and with it a fresh wave of interest.
+“In the wake of the pandemic, we really saw a revitalisation of well-known efficiency measures,” says Doerk.
+“That trend has only strengthened and continues at a high level today.”
+Ship owners are different
+The optimal retrofit strategy, he explains, depends on the vessel type.
+For container ships, retrofitted bulbous bows - reshaped to cut water resistance - have proven especially effective. Tankers and bulk carriers, on the other hand, often benefit from propulsion improvement devices around the propeller and advanced hull coatings that reduce drag.
+Wind-assisted propulsion technologies, such as rotor sails, are also gaining traction across multiple segments.
+However, not all measures fit every ship type.
+“For bulkers and tankers, it’s not as beneficial to retrofit a bulbous bow,” Doerk explains.
+“These vessels are designed to operate at lower speeds, so the potential savings are smaller.”
+Beyond physical upgrades, digital optimisation is now an integral part of retrofit programs. Data-driven software solutions that factor in weather, speed, and routing can yield significant efficiency gains.
+While some shipowners remain cautious, Doerk emphasises that progress is being made across the board.
+“Shipowners are different. Some are more forward-leaning, while others take a wait-and-see approach. But in the end, something is being done in all segments,” he says.
+Doerk notes that in container and car carrier segments, climate initiatives are often driven by cargo owners themselves — companies keen to demonstrate environmental responsibility to consumers.
+“The closer you are to the end consumer, the more interested you tend to be in offering environmentally friendly transport,” says Olaf Doerk.
+
+ClassNK grants Approval in Principle (AiP) and Innovation Endorsement for Products & Solutions to Berthing/Unberthing Assistance System developed by Kawasaki Heavy Industries (NK)
+14 November 2025
+Tokyo - ClassNK has issued an Approval in Principle (AiP) for “Safety Berthing/Unberthing Assistance System” developed by Kawasaki Heavy Industries, Ltd., and granted its Innovation Endorsement for Products & Solutions to the “Berthing and unberthing Assistance System-Human Machine Interface”. ClassNK has also confirmed that the “a-SAFE” notation (BSS)*¹ -Berthing Support System, which indicate ships with advanced safety measures, can be applied to ClassNK-registered vessels equipped with Berthing and unberthing Assistance System-Human Machine Interface.
+ClassNK is involved in various demonstration projects and continuously works to develop necessary safety standards, in order to support the development and implementation of automated/autonomous operation technologies from a safety perspective. Based on these experiences, ClassNK released its “Guidelines for Automated/Autonomous Operation of ships (Version 2.0)" which comprehensively summarizes the requirements for each stage of conceptual design, design development, installation, and maintenance during the operation of automated/autonomous operation technologies.
+For the concept design of “Safety Berthing/Unberthing Assistance System”, ClassNK conducted its safety review based on the requirements of “Guidelines for Automated/Autonomous Operation on ships (Ver.2.0)” and “Part D of Rules for the Survey and Construction of Steel Ships”. Having confirmed its compliance with the requirements, ClassNK issued the AiP.
+Furthermore, for the “Berthing and Unberthing Assistance System – Human Machine Interface,” ClassNK has granted an Innovation Endorsement for Products & Solutions*², which supports the deployment of products and services through third-party certification for equipment and software technology with innovative functions.
+
+LR signs collaboration MoU with Jinan Shipyard （seatrade）
+Qatar Free-Zone yacht and tug yard to align with LR class requirements.
+November 18, 2025
+Lloyd’s Register (LR) announced it has signed a Memorandum of Understanding (MOU) with Qatar Free-Zone-based shipbuilding company Jinan Shipyard to collaborate on the development, classification, inspection, and certification of marine vessels including yachts and tugs.
+The MoU will see Jinan Shipyard align its construction and repair activities with LR classification requirements, and LR will assign qualified surveyors, offer technical guidance, and issue certification upon successful completion of inspections and assessments.
+The agreement runs until December 2026 — with a renewal provision with approval from both parties — and its implementation will be guided by a joint steering committee to ensure collaboration and transparency.
+LR yacht segment director, Engel-Jan de Boer, said: “This partnership reflects our mutual dedication to advancing sustainable and efficient shipbuilding practices in the region. Together, we aim to support the growth of Qatar’s maritime industry and contribute to global standards of excellence.”
+Jumah Abdulla J A Al-Muraikhi , chairman of Jinan Shipyard, said: “This agreement with Lloyd’s Register is a testament of our ambition to set new benchmarks in shipbuilding excellence. By leveraging LR’s global expertise and our advanced facilities in Qatar Free Zone, we are creating a foundation for innovation and growth that will benefit the entire maritime ecosystem in the region.”
+Related:Yangzijiang Maritime Development debuts on SGX
+Kamal El Fassi, business development manager – Qatar, Kuwait and Bahrain, LR, said: “Our collaboration represents an important milestone in our efforts to strengthen the Gulf’s maritime ecosystem. By combining LR’s global expertise with Jinan Shipyard’s growing capabilities, we are helping to shape a future of safer, smarter, and more sustainable shipbuilding across the region.”
+
+Red Sea crisis drives EU ship emissions to highest levels on record （tradewinds）
+Container ships that called at EU ports sharply increased their emissions after rerouting around Africa
+Published 20 November 2025, 00:02
+Container ships rerouted around Africa because of the Red Sea crisis drove European shipping to its highest level of annual emissions yet recorded, according to analysis by clean energy campaigners.
+Transport & Environment (T&E) said European Union emissions rose 13% in 2024 from the previous year from ships calling at European ports as geopolitical crises forced them on longer routes.
+Trade volumes remained flat, but ships steamed faster and further to try to maintain delivery schedules, it said.
+The increase in emissions reversed declining levels per ship since 2018.
+Container ships were responsible for much of the rise, with emissions increasing by around one-third per ship because of increased distances and speed, according to a report by the Brussels-based group.
+“This is a wake-up call,” it said, calling for policy tools that reward energy efficiency and the use of cleaner fuels, which would make it “possible to reduce fuel consumption, without slowing down global trade”.
+The IMO’s net zero proposals for shipping by 2050 included incentives for first-movers that adopt cleaner fuels.
+But the plans have been delayed for a year after a fierce lobbying campaign by the US and Saudi Arabia.
+T&E analysed data from EU reporting systems since 2018 that measure emissions from ships that call at, or transit between, EU ports.
+It also used Clarksons data to conclude that container ship emissions went up by the highest amount of any ship type.
+Boxship emissions increased by 47% compared with 2023, the only double-digit growth of any ship type. In contrast, emissions from LNG carriers were down 22%.
+Shipped LNG has grown since Russia’s invasion of Ukraine, but dropped in 2024. Emissions from oil imports rose to 2019 highs as crude has been sourced from further afield.
+
+Thirty-fourth regular session of the Assembly will approve 2026-2027 work programme and budget. (IMO)
+​The IMO Assembly is open to all 176 Member States and three Associate Members. Observers from accredited organizations also attend.
+The Assembly of the International Maritime Organization (IMO) will meet for its 34th regular session from 24 November to 3 December 2025, to elect Members of the IMO Council and approve the Organization’s work programme and budget. 
+The Assembly is the highest Governing Body of the IMO, consisting of all Member States. The Assembly session will be preceded by the 135th session of the IMO Council (19-21 November). 
+Election of Council 
+The Assembly, which meets every two years in regular sessions, elects the forty Members of the Council. The Council is the Executive Organ of IMO and is responsible, under the Assembly, for supervising the work of the Organization.  
+A new 40-Member IMO Council for the 2026-2027 biennium will be elected, including: 
+Category (a):10 States with the largest interest in providing international shipping services  
+Category (b):10 States with the largest interest in international seaborne trade
+Category (c):20 States not elected under (a) or (b) above, which have special interests in maritime transport or navigation, to ensure representation of all major geographic areas of the world. 
+The candidates for the election are listed here. The election will take place on Friday 28 November, with an in-person, secret ballot.  
+The newly elected Council will meet on 4 December (for the Council’s 136th session) and will elect its Chair and Vice-Chair. 
+Strategic plan, budget and work programme 
+The Assembly is expected to adopt the revised Strategic Plan for the six-year period 2024 to 2029 and the Organization's budget and work programme for 2026 and 2027.
+IMO Awards Ceremony 
+IMO will host the IMO Awards Ceremony on the evening of the first day of the Assembly, 24 November from 5.00pm. The event will be held at IMO Headquarters in London, and will include the presentation of: 
+International Maritime Prize for 2024 
+2025 IMO Honours for Exceptional Bravery at sea 
+More details can be found here. 
+Other resolutions 
+The Assembly will adopt several resolutions on key aspects of the Organization's work, including those covering: 
+IMO Capacity Development Strategy 
+Procedures for port State control, 2025
+Survey Guidelines under the Harmonized System of Survey and Certification (HSSC), 2025 
+2025 Non-exhaustive list of obligations under instruments relevant to the IMO Instruments Implementation Code (III Code) 
+Framework and procedures for the IMO Member State Audit Scheme
+Code on Alerts and Indicators, 2025
+Criteria for the provision of mobile satellite communication systems in the global maritime distress and safety system (GMDSS)
+Charges for distress, urgency and safety communications through recognized mobile satellite services in the GMDSS
+Consolidated Text of the Convention on the International Maritime Organization
+Progressive use of Arabic as a working language of the Organization
+Criteria and procedures for live streaming to the public of IMO Assembly plenary meetings
+Rules of Procedure of the Assembly
+Relations with non-governmental organizations
+
+COP30: NGO’s demand action on shipping emissions (seatrade)
+A group of non-governmental organisations call for governments to step up their efforts to decarbonise the maritime sector after the delay of the IMO Net Zero Framework
+November 14, 2025
+Following last month’s one year delay to the Net Zero Framework (NZF) NGO’s are demanding that governments take decisive action to accelerate the industry’s decarbonisation plans.
+A US-led coalition scuppered the IMO’s attempts to agree a comprehensive road map that would see shipping substantially reduce its greenhouse gas emissions to a fraction of those recorded in 2008.
+The IMO set out a clear pathway to 2050 with interim targets for 2030 and 2040 with many nation states already committed to delivering the reductions in emissions and many vessel operators investing in the green technology that will achieve the industry’s goals.
+In a move that will find support from many in the maritime sector, five NGO’s, Environmental Defense Fund, Pacific Environment, Seas At Risk, Solutions for Our Climate, and Transport & Environment, have set out a six-point action plan that they are calling on governments to commit to in a bid to make sure that the maritime meets its climate obligations.
+The plan calls for governments to: 
+Develop and implement a national action plan on international shipping emissions 
+Set clear domestic targets and mandates for low- and zero-emission marine fuels and vessels
+Deploy financial and regulatory incentives to accelerate ship efficiency and fuel transition
+Enhance port infrastructure and support for alternative fuels, as well as technologies such as wind propulsion and electrification
+Ensure a just and globally equitable transition, especially for developing and small-island nations
+Support urgent action on short-lived climate forcers (methane and black carbon) emitted by international shipping
+Postponement of the NZF was a disappointment for many within and outside the industry but John Yum, head of shipping team at Solutions for Our Climate, argues that individual states can still take action to reduce emissions by expanding green corridors or investing in zero or near zero fuels. 
+He said: “Taking proactive steps now will demonstrate governments’ commitment to achieving net-zero shipping by 2050 and help ensure that, when the IMO reconvenes, it can move forward with stronger ambition rather than face another setback.”
+Meanwhile, Pacific Environment believe that overshooting the Paris target of limiting Earth’s warming to 1.5degs has already been missed and blames “bad actors” for “bullying” countries into inaction.
+Pacific Environment’s climate policy director, Davina Hurt, said, “Now is the time to act”.
+She added: “We call on all member states and zero-emission leaders like California to step up and act on climate change by truly decarbonizing maritime shipping. There is only one planet. We must stand together for the health of our ocean and for future generations.”
+
+What a delay to the IMO’s Net-Zero Framework means for marine insurers （LL）
+Pushing the vote back will greatly increase uncertainty in the market and will likely lead to delays in decarbonising the shipping industry
+14 Nov 2025
+Insurers must be aware of how to support their insured clients in navigating the rapidly changing regulatory landscape and the transition to new fuels
+IN A surprise change of course, the International Maritime Organization has pushed back the vote on the proposed Net-Zero Framework by a year.
+In April, a majority of IMO member countries agreed to the plan, so it was expected that the Net-Zero Framework would be made legally binding at the October meeting of the Marine Environment Protection Committee. Instead, negotiations broke down between member states, and a motion was passed to adjourn discussions on the Net-Zero Framework for 12 months. Insurers may be wondering what effect this could have on the maritime industry.
+The purpose of the IMO’s Net-Zero Framework is to support the organisation in achieving its target of net zero by 2050. The framework proposes to amend Annex VI of the International Convention for the Prevention of Pollution from Ships. Marpol has 158 contracting states representing 98.5% of the world’s tonnage. Of this number, 100 states separately ratify each Annex and Annex VI on air pollution.
+The framework has two elements: a fuel standard and a pricing mechanism. The fuel standard, essentially, requires ships to gradually reduce how much greenhouse gas is emitted for each unit of energy used, across a fuel’s lifecycle. Separately, the framework includes a pricing mechanism for emissions from ships. Ships which emit above the gradually increasing greenhouse gas fuel intensity targets will be required to buy offsets.
+The IMO Net-Zero Fund will be set up to collect any monetary contributions from over-emitting ships and revenue made from the fund will be put towards initiatives including rewarding low-emission ships, supporting research and innovation, and mitigating the impacts of climate change on vulnerable states.
+Compliance levels
+There are two levels of compliance for GHG fuel intensity targets: the base target, which is a lower standard, and a direct compliance target (DCT), a higher standard. Ships are required to calculate their fuel intensity target each year by considering how much GHG is emitted for each unit of energy used. The “well-to-wake” approach is adopted to calculate this, where the entire lifecycle of the fuel is accounted for, from production to use. If a ship’s fuel intensity target exceeds the required level of compliance, penalties will apply. Compliant ships can earn surplus units which can be traded or banked, while non-compliant ships will be expected to mitigate their excess emissions.
+The new framework applies to all ships of 5,000 gt and above, who call at a port in a Marpol Annex VI country. It specifically excludes certain categories of ship, such as military vessels, domestic-only ships, and ships not propelled by mechanical means. Under the framework, shipowners and operators will be the ones obliged to reduce their vessel’s emissions.
+Green tech firms vow to shrug off MEPC shock
+By Declan Bush28 Oct 2025
+Companies in the green shipping arena have argued they can get by without the global regulation they had been expecting before the one-year MEPC delay on October 17
+Read the full article here 
+Enforcement of the framework would be mainly carried out by the port state control of any Marpol Annex VI country. When a ship enters port, national maritime authorities are free to conduct inspections to ensure compliance with international conventions and regulations and impose penalties, including arrest of the ship, if they find the ship to be in breach of international conventions.
+The framework was approved by a majority of IMO member states in April of this year; however, it still needs to be formally adopted. Adoption requires a two-thirds majority of Parties to Marpol and this vote has now been pushed back by a year to October 2026.
+If it is adopted, an “acceptance period” will begin for around 10 months, in which IMO member states will have the opportunity to accept or object to the new framework. If there are no successful objections, then the framework will be entered into force six months after the acceptance period closes. However, these timelines can be modified by the parties to the Marpol Convention during the adoption process.
+Pushing the vote back will greatly increase uncertainty in the market and will likely lead to delays in decarbonising the shipping industry. Significant investment is needed for the shipping industry to transition to low- and no-carbon fuels. Without a clear indication that these fuels will be in demand, investors will not want to commit to funding the research, development, and major infrastructure changes needed to make their use a reality.
+ New fuels transition risks
+Currently, there are no low- or no-carbon fuels available for commercial ships. While LNG is already being used as a shipping fuel, it still produces significant GHG emissions and would not be sufficient, on its own, to meet the IMO’s targets. Ammonia and methanol are both being explored as alternative shipping fuels, but they are not available for commercial use.
+A transition to either of these fuels would require widespread change to the industry: ship design would need to change, port facilities would need to be reconfigured to bunker ammonia/methanol, and crew would need to be trained in new safety protocol for these fuels.
+Insurers should consider how adopting new fuels would change their risk exposure and how they can begin to price the risk of new fuels. Insurers may also need to review policy wordings to consider compliance requirements for seaworthiness and permitted ports, if only some ports have infrastructure to support low-carbon fuels, while others don’t.
+The next year will bring further uncertainty to the shipping industry. If the IMO Net-Zero Framework is adopted, significant changes will need to be made by the entire maritime industry, but if the framework is rejected, it leaves a question mark hanging over the widespread adoption of low-carbon fuels. Regardless, insurers will need to be aware of how to support their insured clients in navigating rapidly changing regulatory landscapes and transition to new fuels.
+
+
+What are the procedural options for the Net-Zero Framework? （LL）
+18 Nov 2025
+IN OCTOBER, members of the International Maritime Organization shocked the world by delaying by one year the adoption of one of the biggest global climate policy breakthroughs in recent years: the IMO Net-Zero Framework (NZF).
+The NZF is historic because it is set to be the world’s first meaningful global carbon price on any industry polluter. This rather complex mechanism consists of gradually increasing carbon intensity targets (a technical element) and penalty fees for non-compliance with these targets (an economic element). Crucially, as an amendment of Annex VI of the existing Marpol Convention, it will be legally-binding for all international ships over 5,000 gt.
+The NZF is the single most important tool the IMO has to achieve its 2023 Revised Strategy goals, which countries agreed requires both economic and technical measures. It would also generate real action and substantial finance, which three decades of COP meetings have failed to deliver.
+While the NZF adoption in October was expected to be a formality, since a clear majority of countries agreed to the text at MEPC83 in April, this all collapsed within a week of negotiations under relentless pressure from the opposition. This was namely delaying tactics by the Kingdom of Saudi Arabia and the US reported threats to IMO member states, especially to the most vulnerable countries in the Caribbean, Africa, and the Pacific.
+Many oil producer countries strongly oppose the NZF since they sell around 300m tonnes of fuel to the shipping industry every year. Whether crude oil serves as a feedstock for energy, plastics, or petrochemical applications, it will produce heavy fuel oil as a toxic byproduct of refineries. If ships stop using this sludge for propulsion, refineries would have to dispose of it at a cost, rather than sell it for profit.
+Crucially, however, the opponents to the NZF failed to achieve their ultimate goal: to garner enough support among countries to reject the agreement in its entirety. Instead, they proposed and won a vote to adjourn the decision by one year (out of 127 countries at the meeting, 57 voted for a delay, 49 voted against, and 21 abstained).
+Despite these pressures, a strong coalition of countries, including Pacific Islands, Brazil, Chile, Namibia, Mexico, Seychelles, DR Congo, the UK, Mexico, Canada, and the European Union remain committed to adopting the NZF as soon as possible.
+What happens in the next 12 months lies solely in the hands of the IMO members, and here are five options of how it could play out.
+Five possible scenarios for 2026
+First, the best possible outcome for the NZF is its survival through a majority vote to adopt next year. On top of being adopted, survival also requires using a “tacit” acceptance procedure. This means that the NZF enters into force automatically, unless 1/3 of MARPOL Annex VI parties (who account for 50% of tonnage) explicitly oppose. This has been common practice for the IMO’s decision-making since the 1970s.
+The second option is to keep the NZF in its current state: in a coma. This would require a majority vote to again adjourn the discussions when they resume. It’s a straightforward and likely scenario that would keep the NZF in the running, but not implemented. However, though with every further delay, the chance of it ever being adopted shrinks. Meanwhile, fragmentation of action for shipping decarbonization, will continue to spread notably beyond the EU Emissions Trading Scheme, creating a patchwork of measures for the shipping industry to comply with.
+The third option is the death of the NZF, through a majority vote against adoption among MARPOL Annex VI parties, which is the outcome the opposition camp was not able to find a majority for in October. However, only a handful of states with little interest in climate action would want to go on the record for having killed the NZF, making this outcome unlikely. Though the NZF’s death would create clarity and momentum to start drafting a new measure.
+The most disastrous option: the NZF could turn into a zombie. This fourth scenario would require a majority vote in favour of adopting the NZF through the uncommon “explicit” acceptance procedure. Explicit procedure means that the NZF would enter into force only if a set threshold of countries (⅔ MARPOL Annex VI parties and flag states representing 50% of global tonnage) explicitly declare their acceptance to the IMO. The NZF would be alive (because “adopted”) but dead (because it would face the high risk of never being “accepted”, which is required for it to enter into force). Such an “empty shell” outcome is a more elegant option for opponents who want to quietly kill the NZF, since countries would need time and political commitment to go through national procedures, this option would make entry into force altogether unlikely.
+Finally, the fifth version of the NZF is a mutant that re-opens political discussion. This would lead to delays that undermine the phase out of fossil fuels and would make a just and equitable transition even more challenging, which is a red line for many least developed countries and small island developing states. Moreover, any substantive changes would trigger a new vote on “agreement”, followed by a vote on “adoption” six months later.
+What will it take?
+The IMO as an organisation is caught in a double bind. On the one hand, it needs to ensure institutional survival in an increasingly challenging geopolitical context. On the other hand, it needs to deliver on its commitments on climate action — including the 2023 GHG Strategy, which its members unanimously adopted. The role of the IMO’s secretary-general and the MEPC chair will be more critical than ever in 2026.
+A zombie NZF would also undermine the IMO well-functioning mechanism of tacit acceptance. Changing the adoption process to explicit also sets a dangerous precedent for any future policies, not only climate regulations, to be adopted “explicitly”, weakening the IMO as a global regulator.
+A mutant NZF without an economic element would kneecap the green transition for shipping, both in terms of phasing out fossil fuels and delivering it in a just and equitable manner.
+Neither death, coma, zombie nor mutant could be seen as a success for climate change.
+The the only credible way forward is to get the NZF adopted in 2026. It’s difficult but possible.
+It will require strong unity of IMO members committed to climate action, further clarity on the guidelines and implementation of the NZF and its fund, as well as procedural fairness (which was missing on so many levels throughout the negotiations) both inside and outside the IMO building.
+While too many politicians falter and forsake in their climate responsibility, the world needs urgent climate action. Delivering this requires unwavering commitment, by everyone at the IMO. The NZF is a hard-fought compromise that deserves survival so it can be strengthened as soon as possible.
+
+Heavyweight shipowners call for decarbonisation pragmatism （seatrade）
+Decarbonisation may take longer than hoped for, but the stakes are high in shipping’s energy transition, panel says.
+November 14, 2025
+A panel of leading shipowners called for the International Maritime Organization (IMO) to take a pragmatic approach to regulating the shipping industry’s greenhouse gas emissions, warning that there would be global economic consequences for getting it wrong.
+Speaking at the Capital Link Maritime Forum in Dubai, Eng. Ahmed Ali Alsubaey, CEO & board member, Bahri Group, said shipping’s own pragmatism was good for the environment and the world as a whole. The IMO should take a similarly practical approach, as global industry would screech to a halt if shipping took a wrong step in its energy transition, he said.
+“The shipping industry, you don't know how powerful you are. When we sneeze, the rest of the industries get a cold. We've seen it,” he said. Alsubaey listed the pandemic, Russia-Ukraine war, and US-China trade war as examples of how disruption to shipping has rippling global effects that reach the man and woman on the street. 
+Lois Zabrocky, CEO, International Seaways Inc., said she believes that the shipping industry is pragmatic, and that it will decarbonise, although the practicalities may take longer than “the dreamers” want. Shipowners face a challenge in making considered investments — close to $150m for a dual-fuel LNG VLCC out of South Korea — on environmental credentials for alternative fuels that can be unclear and are shifting.
+Related:Fortescue' s Forrest says ‘thugs’ and ‘gangsters’ delayed IMO NZF
+George Prokopiou, founder, Dynacom Tankers Management, said that fuel-ready notations for vessels are a marketing tool. “What we do as ship owners, we are ordering the best available ships at the given moment. We don't go and say, ‘give me a model that is 10 years old’.”
+Shipowners have taken risks in ordering more efficient tonnage with less proven technologies such as new engines, said Prokopiou, and that had resulted in modern tonnage with 30-35% lower fuel consumption for the same cargo. Ship efficiency is a rare place where shipowners and green organisations are aligned, he said, as fuel is a major cost in ship operations, and owners want to keep costs low. 
+Alsubaey agreed, saying the industry bears no resemblance to how it was in the 1960s, especially when it comes to fuel and engines. “The two major industries that have done something about the environment are the energy sector and the designers of [engines]. These two groups, over the last 30-40 years, have really transformed what we do,” he said.
+The panel were less optimistic about the transformational potential of the IMO’s Net Zero Framework (NZF), which was recently delayed at a meeting of the Marine Environment Protection Committee (MEPC).
+Related:COP30: NGO’s demand action on shipping emissions
+Prokopiou said he believes there is a fundamental problem with a lack of clarity on the distribution of funds raised under the proposed rules, and that the IMO is set up as a regulator, not a tax collector. He had clear reservations on timescale and ambition too: “When you penalise somebody for not using fuels that don't exist, it's absurd,” he said. 
+Evangelos Marinakis, founder and chairman, Capital Maritime & Trading Corp quipped that paying a levy on fuel to governments in Europe was a roundabout way of tackling the issue at hand. “We don't solve the problem for our environment. It' s like you pay someone and you die happier, it doesn't make sense.” 
+Marinakis compared carbon taxation unfavourably to a more familiar strategy used in shipping.
+“With slow steaming, there is a result. There are less emissions, and the only thing that is increasing is the time of transportation. But at the end of the day, you see a result that helps the environment.”
+Far from cutting costs, suezmaxes cost around $70m - $80m, and for the lifespan of a newly-delivered vessel there is the prospect of paying penalties of up to $240m under NZF, claimed Prokopiou. No shipowner can foot such a bill, he said, and the cost would ultimately fall to consumers and drive up inflation and poverty.
+Related:MAGA, move over for Make American Cranes Again
+Prokopiou suggested that shipowners and operators are the wrong target for regulation. “We are not the engine builder, not the shipyard. We are the taxi drivers. We are the users… We are not the fuel makers, the refineries and the energy companies are.”
+On the challenge of alternative fuel infrastructure, Prokopiou said shipping needs two fuel suppliers in each port, “because if you have one supplier, he'll screw you on the price”. Once that distribution system is in place, shipowners will use it but it is not their job to build it. “We buy whatever is the best available,” he said.
+Alsubaey raised the issue of environmental regulation with unintended consequences, noting one impact of the drive to lower sulphur content in marine fuels. “I never liked those open ended scrubbers. I thought it's a joke. If anybody thinks we're doing this for the environment, I don't know what science they have been reading, to take pollution from the air and put it in the sea and get it into the food cycle.”
+“The reason we're doing it… [is] because it makes economic sense, not because it makes environmental sense. I hope that we don't get [decarbonisation] regulation that, on the face of it, looks environmental, but actually it is more harmful to the environment,” said Alsubaey.
+Considering the next steps for NZF at IMO, Marinakis said he’d like to see compromise and an agreement on measures that have an immediate effect on the environment. “We have a year in front of us, at least, to make some constructive discussion and find the solution.”
+Alsubaey said: “I'm hoping that the next time IMO meets, they will come up with something pragmatic, something possible, something we can do so we can truly, truly show our love for this blue planet.”
+Prokopiou echoed the sentiment: “We are a family company. We try for the best. We care for our children and our grandchildren, to live in a better environment, but we go with the possible, not the desirable.”
+Despite the issues raised with the NZF, the panel were responsible for sizable investments in greener tonnage. Marinakis said a significant premium was paid to order more than 30 vessels as dual-fuel LNG, but the business case made sense, as well as the environmental benefits.
+“When the market on LNG is stabilised, and the new production comes in, the price of LNG will be lower, and of course, it will make sense to consume LNG irrespective of the reduction in emissions,” said Marinakis.
+
+ICS pushes for more frequent enclosed space training (LL)
+Enclosed space training is often only administered at the beginning of a seafarer’s career
+This leaves senior crewmembers underprepared for handling an enclosed space incident
+Chamber seeks to implement so-called “21st century skills” to equip seafarers for future roles on land
+19 Nov 2025
+With training for operating in enclosed spaces only offered at the start of a seafarer’s career, senior ranks can be unprepared when things do go wrong on board 
+ENCLOSED space training should be given at regular intervals throughout a seafarer’s career, according to a submission by the International Chamber of Shipping to the International Maritime Organization’s Sub-Committee on Human Element, Training and Watchkeeping.
+This might seem like a no-brainer, but as author and ICS senior manager Arvind Natrajan explained, it seeks to rectify a crucial gap in the training of thousands of seafarers on vessels around the world.
+Data from InterManager shows more than 300 people, including shore workers, have died in enclosed spaces on board vessels since 1996, with anywhere between 14 and 30 casualties taking place each year.
+Training on how to operate in enclosed spaces is often only given to seafarers at the very beginning of their careers, Natrajan explained, meaning a high number of senior ranked officers lose their lives in enclosed spaces.
+“What typically happens is that a person goes into an enclosed space without the adequate safety requirements and unfortunately loses consciousness in the space,” Natrajan said.
+“And then the senior officers who are overseeing the whole operation would, in a hurry, enter into the space to rescue this person and lose their own lives.”
+Natrajan questioned how much of the enclosed space training given to “18-year-olds who have just completed college” and who have “never seen a ship, never seen an enclosed space” is actually absorbed.
+“And then they never get any other training, never at all. Never in their career, right until they reach the highest level of management on board ships,” he said, apart from on some vessel types, such as tankers, where training is more frequent.
+“So you can imagine that on a bulk carrier or on a containership, probably the only person who knows something about enclosed space is the junior-most person who has just entered into the workforce, who has done some training.”
+The ICS instead has proposed changes to the 1978 International Convention on Standards of Training, Certification and Watchkeeping for Seafarers, which would see enclosed space training repeated every time seafarers achieved a new level of competency and progressed through the ranks.
+If a seafarer remains at the same rank for five years, then the training would also be repeated.
+While critically important, it’s not just improved enclosed space training the chamber is calling for.
+The ICS submission also proposes training “in relation to developing 21st century skills”.
+Existing training, Natrajan explained, does not take into account things like seafarers’ mental health or mentoring on board ships.
+“Seafarers, when they work on ships, are working in an environment quite away from the kind of support that you would get if you were working in a shore-based role,” he explained.
+Things like stress management, effective communication and working in a multicultural environment are all competencies the chamber wants to see introduced into the STCW.
+Natrajan gave the example in his career of a gesture used commonly in the Western world that is in actual fact quite offensive to Filipinos.
+“Having that awareness that when you work with different cultures, what you feel or what a person feels is normal might not be so normal in other cultures” was crucial, he said.
+Power politics erode IMO’s ability to give shipowners certainty, industry leaders warn
+By Cichen Shen18 Nov 2025
+As great power politics spill into maritime rule making, shipowners are being forced to make 20-year bets on the basis of 12-month political deals
+Read the full article here 
+This training is of course designed to make life more pleasant for everyone on board vessels, but Natrajan thinks it could play a role in attracting more people into the industry.
+One reason for the industry’s crewing shortage, he said, was that working on board ships was just not a very attractive prospect anymore.
+“The perception that people have, and I can say that this was my perception when I started this career, was that if I were to work on a ship, I would do that for the rest of my life,” he said.
+But now, the new generation is thinking about things differently and sees working on board vessels as a stepping stone to a better role ashore, Natrajan ventured.
+By developing these so-called 21st century skills, the aim is “to promote this idea that we are not just giving you a job on board a ship, we are giving you the chance for a career in the maritime industry”.
+
+US-China trade spat reshapes ship funding landscape （tradewinds）
+Chinese leasing revival and bond surge reshuffle funding playbook, panel says
+Huaqing Ma
+TradeWindsHong Kong
+Published 20 November 2025, 06:22
+Shipowners and financiers warned that US-China trade uncertainty has chilled ship finance, even as recent delays and counter-penalties revive Chinese leasing opportunities for some borrowers.
+Months of speculation over possible US measures have forced contingency planning across corporate structures and funding line, panellists at the Capital Link Maritime Forum, held in Hong Kong, said this week.
+Cetus Maritime finance chief Emma Cawood said the company chose a wait-and-see stance, while quietly crafting a mitigation plan focused more on its corporate holding structure than Chinese leasing exposure.
+“We definitely came up with a mitigation plan around that, which we did execute rather slowly, which I’m glad we did now,” she said. “We didn’t want to have a knee-jerk reaction.”
+Cawood said only about 5% of Cetus’ fleet is financed via Chinese leasing, calling the greater problem the “very detrimental” uncertainty created by this year’s US Trade Representative process.
+“I think overall the overarching issue with USTR [US trade representative], which we’ve all talked about, was blow in the face this year … is that this uncertainty has been very detrimental to our industry in terms of financing, in terms of S&P [sale and purchase], in terms of opportunity,” she said.
+She added that “with the year-long delay … opportunities are bubbling up to the surface before the end of the year”.
+Fears diminished
+Bangkok-listed Precious Shipping chief financial officer Gautam Khurana said initial worries over US restrictions eased when Beijing announced its own penalties on US owners and operators.
+“China imposing counter penalties on the US owners and operators in my mind changed everything,” he said, highlighting China’s dominant role in shipping demand.
+“I think more than 45% open demand is from China. China is at 32%, the US is maybe at 12%,” he said.
+Khurana told delegates his prediction that “within three months, USTR would go away” proved conservative.
+“I was wrong — it went away in two weeks,” he said, adding that Precious is now “very happily working on restarting our discussions with some of the leasing houses”.
+DNB Carnegie Asia-Pacific head Joachim Jaeger Skorge said: “Chinese leasing is probably here to stay”, but shipowners will increasingly tap a “very diverse hard set of funding opportunities”.
+He cited rising activity by non-Chinese leasing houses, while European banks have trimmed shipping portfolios by roughly one-third over 15 years and now focus on “the most creditworthy and larger clients”.
+“We’ve seen, especially in the Nordic market, a lot of companies … mid to high single digits and that is also emerging as a very attractive funding source,” Skorge said of the booming bond market.
+He stressed bonds should “complement bank financing and also lease financing”, noting shipowners now run “relatively low leverage compared to what we’ve seen historically”.
+Funding values
+On financing choices, Cawood said Cetus wants future deals to be sustainability-linked after a sweeping fleet renewal where it “bought and sold around 50 vessels net”.
+“We want our financing to reflect the same,” Cawood said. “Access to competitive capital is going to be contingent on showing the market that you are a sustainable company.”
+Khurana said the top priority is lender temperament.
+He said: “For us, the most important thing is relationship. The last thing we want is a financier who panics if there’s a downturn.”
+Skorge said clients value predictability around execution and confidentiality on complex deals, alongside diversification: “It’s not only about price, it’s about having more optionality.”
+BW LPG chief financial officer Samantha Xu said flexibility and pricing are now “almost a hygiene factor” in a market where banks have “an abundance of capital”, but long-term partnership still matters.
+“We wanted to work with banks that want to understand our business because at the end of the day, what we look for is a partnership,” she said.
+Xu also defended LPG’s relevance in the energy transition, recalling that some banks once questioned whether “gas [is] bankable”.
+“I think we now recognise that LPG is [an] indispensable factor in our life,” she said, citing its role as a cleaner replacement for biomass in developing economies and as a key feedstock in chemical industries.
+Alternative sources
+Looking ahead, Xu said new products should emerge only when “existing products cannot provide a solution”, while she still “values the traditional market financing” and views JOLCOs (Japanese operating lease with call option) as “a good financing tool” if structured with flexibility.
+Cawood said there is no need for “significantly alternative sources of capital”, while Skorge cautioned that overly aggressive innovation “doesn’t usually end that well”.
+Skorge said: “I would say I think senior debt is boring, but it’s dependable and predictable.
+“Things like bonds and JOLCOs mix it up and lower your overall cost of financing.”
+
+China P&I expands international reach via new Hong Kong entity （LL）
+Hong Kong mutual will boost China P&I’s service capabilities and integrate regional insurance markets
+17 Nov 2025
+The platform also serves as a key step in China P&I’s overseas expansion efforts
+CHINA Shipowners Mutual Assurance Association has launched the Hong Kong Shipowners Mutual Assurance Association, marking a key advancement in its efforts to broaden its international footprint and expand its regional service capabilities.
+Announced at the World Maritime Merchants Forum on Monday, the new Hong Kong-based entity is designed to strengthen China P&I Club’s presence in one of Asia’s most established maritime insurance centres. The initiative also reflects the association’s goal of leveraging Hong Kong as a platform that connects mainland China with global maritime and insurance markets.
+China P&I Club chairman Xu Lirong said that the Hong Kong mutual will leverage Hong Kong’s position as an international hub for trade, shipping and finance to embed itself more firmly in the city’s marine insurance landscape. By offering shipowners comprehensive liability and related products under one roof, it aims to strengthen market connectivity between Hong Kong and the mainland and stimulate greater activity in the local insurance sector.
+“We will take this opportunity to work with partners across shipping, finance and insurance, drawing on Hong Kong’s unique strengths and global maritime resources to enhance collaboration and foster an open, inclusive, resilient and sustainable shipping ecosystem,” Xu said.
+As the only mutual P&I club in China and the largest in Asia, China P&I Club is continuing to expand its scale and international reach. Its insured tonnage now exceeds 100m gt, ranking it eighth globally, according to figures released at the North Bund International Shipping Forum in October 2025. Since its founding in 1984, its P&I membership tonnage has increased from 470,000 gt to current levels, representing an average annual growth of 14%.
+
+German shipowners present six-point plan against “invisible risks” （shippingwatch）
+Spoofing. Jamming, An uninsured shadow fleet. The Baltic Sea is the choke point say German shipowners.
+“Invisible, unpredictable, and potentially devastating” threats have become a new and hidden opponent at sea which masters and crews must deal with today.
+That was how president of the German Shipowners Association (VDR), Gaby Bornheim, described how spoofing, jamming and the shadow fleet have become continuous threats and risks to shipping.
+During a panel discussion at Capital Link’s conference in conjunction with Hong Kong Maritime Week, Gaby Bornheim painted a bleak picture of how the industry is under attack from enemies that were unknown only few years ago.
+“Alongside infrastructure threats, we have GPS spoofing and jamming. For all of you who are not aware of that, the GPS spoofing means that you don’t know where you are. You believe that your ship is in a different space,” she said and added:
+“You have a real fear of collisions and groundings, which is severe. To the reports of our members in Germany, such disturbances are especially seen in the Baltic Sea.”
+With 60,000 ships per year in the waters connecting nations like Sweden, Finland, Russia, Poland and Germany, it may not pose a risk for all vessels. Some can be “well organized” but it is difficult and in some cases even impossible to safeguard a ship if others are manipulated. Or cannot be registered on the screens.
+A company which regularly documents how the shadow fleet globally is transitioning different waters is Windward. Only yesterday the company documented the presence of six sanctioned Russia-trading tankers of Russia’s shadow fleet berthed at Oman’s port of Duqm.
+“Waters off Oman have long been used for covert ship-to-ship transfers of sanctioned oil, typically from Iran, but Russia’s use of the area was first observed in late 2024 and has continued into 2025,” intelligence analyst Michelle Wiese Bockmann writes on LinkedIn.
+To combat the invisible enemy on the waters, Gaby Birnheim from suggested a six-point action plan, even including to navigate how sailors did in the past using a compass.
+“Six measures have to be kept in mind,” the president of the German Shipowners Association said:
+Treat maritime infrastructure as a priority security point and enhance the vigilance
+Strengthen the information systems and the situational awareness. If you are not aware of what is happening, you can’t protect yourself.
+Invest heavily in crew training and exercises, because the crew must know what they deal with.
+Use alternative navigation methods from back in history. If digital systems do not work any longer, then you have to become aware of how to use a compass. See to the sky and to see what is visually.
+Apply new systems. Cyber security is king and the measures have to be understood.
+Regional coordination, communicate with the authorities
+German shipowners coordinate measures with the navy and the two parties are informing each other of any incidents or suspicious events.
+“We must remember that the merchant shipping sector is also contributing to the Navy. We will be the ones when troops, military equipment, and other supplies have to be transported, we will support them because they’re not the only ones who can do all this for Navy vessels,” Bornheim said and concluded:
+“What we have to do is to foster our stability, which we have as an industry, and also to be vital for the global economy and for the Navy, for the security.”
+
+Politicians and organizations demand Turkish scrapyards be removed from EU list （shippingwatch）
+The signatories of an open letter include several Turkish city councils, the Turkish Medical Association, and trade unions.
+In an open letter to EU Commissioner Jessika Roswall, a number of Turkish organizations and politicians across various sectors are demanding that the EU immediately revoke the approval of all Turkish shipbreaking yards.
+In the letter, which ShippingWatch has seen, the signatories call on the European Commission to immediately withdraw EU approval of the shipbreaking facilities in Aliağa, Türkiye, because they do not comply with EU environmental requirements, occupational health and safety standards, and labor rights.
+The demands of the signatories
+That all approvals in Aliağa be revoked.
+That the EU tighten its approval requirements to only include fully enclosed, safe shipbreaking methods (e.g. dry docks).
+That the EU cooperate with Turkish authorities and civil society on necessary reforms, including investments in infrastructure to ensure full control over any leaks.
+”We are concerned that EU certifications legitimize shipbreaking yards in Aliağa that do not comply with the EU Ship Recycling Regulation, as described in the above practices, enabling shipowners – including states – to send ships to these facilities despite continued violations,” they write in the letter.
+In 2018, the EU implemented the Ship Recycling Regulation (SRR), which, like the Basel Convention, meant that ships flying the EU flag could only be scrapped at EU-approved shipyards. The first Turkish scrapyards were added to the list that same year.
+However, the regulation also contains a number of requirements for shipyards that are significantly stricter than those agreed at international level in the Hong Kong Convention.
+But the EU has been criticized several times for turning a blind eye to substandard conditions in Türkiye in order to increase the total shipbreaking capacity in the Union without having to approve the controversial Asian shipyards in, for example, India and Bangladesh.
+Here, the so-called beaching method is used, where instead of being scrapped under controlled conditions, ships end their lives on beaches, with the risk of damaging the surrounding environment.
+At the end of 2022, two Turkish shipyards were removed from the EU list due to “significant challenges in working conditions and a lack of transparency in the shipyards’ activities.”
+Today, 11 out of 22 shipyards in Aliağa are approved by the European Commission.
+“The European Commission has approved practices in Aliağa that would never be accepted at ship recycling facilities located in an EU Member State. What is not allowed in the EU should not be accepted elsewhere as that amounts to deplorable double standards,” the organizations write in the letter.
+Among the nearly 20 signatories to the letter are the Konak District Council in Türkiye, the Turkish Medical Association, the Izmir Port City Council, and the Limter-Is trade union for shipbuilding, maritime transport, warehousing, and cargo handling.
+
+James Bond jetpacks and superhumans: The future of maritime salvage (tradewinds)
+Senior executive at T&T Salvage says industry will harness military developments to safely fight fires
+Published 19 November 2025, 21:06
+Jetpacks for salvage crews and autonomous firefighting vessels are among the tools set to tackle future major casualties, according to a senior executive.
+The technology is already being used by militaries and will be adopted by major salvage companies to help staff tackling the most dangerous fires onboard ships, Elias Psyllos, vice-president of T&T Salvage, told an Oslo conference.
+He said that drones with night-vision and thermal-imaging cameras are already in use for most major ship fires to identify the hotspots.
+And his company is testing out bionic “exoskeletons” that will allow firefighters to haul heavy equipment, including pumps and hoses, around ships, he told TradeWinds.
+A similar system was developed by South Korean shipbuilder Daewoo Shipbuilding & Marine Engineering (now Hanwha Ocean) a decade ago and has been put to use in warehouse operations.
+“It kind of makes our crews superhumans,” he told TradeWinds at the Marine Insurance Nordics event in Oslo.
+The jet packs have been tested by the US military and the British Royal Marines. The system would allow salvage masters to get on board when help is not immediately available.
+The British Royal Marines tested out jet suits for boarding developed by Gravity Industries.Photo: Royal Navy
+“It’s like James Bond kit. We expect that this technology will come into the commercial industry, and we’ll make use of it.
+“We need people to be on board the vessel to connect a tow line — it cannot be connected on its own.
+
+Transpacific container freight rates rocked by sharp 30% drop （tradewinds）
+Rates from Asia to US West Coast plummet while those to the US East Coast spike
+Published 19 November 2025, 20:37
+Container freight rates from Asia to the US East and West Coast are heading in different directions.
+Spot rates from Asia to the US West Coast have plunged by about one-third in the past week, reflecting a drop in demand and ongoing tariff uncertainty.
+Rates from Asia to the US East Coast, in contrast, have suddenly spiked by a similar amount.
+Daily rates to the US West Coast suffered a fall of $1,000 to $1,911 per 40-foot equivalent unit (feu) over the week to 18 November, according to Freightos Baltic Index (FBX).
+That has erased any gains in recent weeks and brings rates back to their mid-October levels, before carriers were able to push through general rate increases.
+
+n contrast, rates from Asia to the US East Coast suddenly spiked to hit $4,061 per feu on Tuesday.
+That reversed a 20% decline in previous days to $3,023 per feu on 17 November, according to FBX figures.
+It is unclear what may have caused the surge in Asia-US East Coast spot rates, or whether the rise is sustainable.
+However, the recovery reverses what had been a narrowing of the spread of rates.
+The spread between the US West Coast and US East Coast on trades from Asia had reached a one-year low at $473 per feu on 5 November, according to Xeneta data.
+That was a result of a severe drop in rates on the US East Coast.
+Xeneta analyst Peter Sand said: “Market sentiment is a powerful force in container shipping and we see this right now in the spread in spot rates between the Far East trades into the US West Coast and US East Coast.
+“The US West Coast trade is more sensitive to market sentiment than the US East Coast when it comes to US-China geopolitics.”
+Carriers have been fighting to resist downward pressure on rates from the seasonal lull in demand and growing capacity on the major East-West trades.
+However, capacity utilisation on the transpacific has fallen due to weakening demand, which will result in lower earnings for liner operators in the fourth quarter, analyst Linerlytica noted.
+Rates on the Asia-Europe trade, meanwhile, have so far resisted declines.
+However, spot rates to Europe remain under pressure, with European port congestion the main factor keeping supply growth in check, Linerlytica added.
+Asia-North Europe and Mediterranean prices remain at $2,457 per feu and $2,993 per feu, respectively, according to FBX.
+But some carriers are seeking to push prices up to between $3,000 and $4,000 per feu in December, according to Freightos analyst Judah Levine.
+
+International Green Fuel Alliance founded in Hong Kong (seatrade)
+Alliance aims to tackle major bottlenecks in the supply chain for alternative fuels
+November 19, 2025
+International Green Fuel Alliance (IGFA) has been jointly established with over 30 industry players in Hong Kong.
+Under the support of the Hong Kong Special Administrative Region Government's Transport and Logistics Bureau, China Merchants Industry Holdings’ unit-Huashang Energy Technology Corp, and the International Clean Fuel Forum (Macao), as the main initiators, have jointly established the International Green Fuel Alliance in collaboration with upstream and downstream enterprises and organizations of the global industrial chain.
+The first batch of alliance members includes over 30 key players from ten countries in the industrial chain such as China Classification Society, Bureau Veritas, the Port of Sines Authority (Portugal), Sinopec (Hong Kong) Limited, The Hong Kong and China Gas Company, China Merchants Energy Shipping, and China Nanshan Development.
+The alliance will leverage the strategic hub roles of Hong Kong and Macao to jointly tackle the three major bottlenecks in the green fuel industry: lack of mutual recognition of standards, mismatch between production and demand, and absence of financial tools.
+An official from Huashang Energy Technology stated that the current demand for marine biodiesel, marine bio-natural gas, and green methanol is approximately 200 million tons, 40 million tons, and 6 million tons, respectively. The scale of global cross-border trade in green fuels is expected to reach hundreds of billions of dollars. Under an accelerated transition scenario, sustainable fuels could meet 35% of the global shipping industry’s fuel demand by 2035.
+In the next step, the alliance plans to establish an information exchange platform for the green fuel industry, research and support the formulation of green fuel industry policies, drive collaboration and innovation in green fuel demonstration projects, participate in the development of green fuel industry standards and regulations, promote innovative linkages between green finance and carbon markets, and support Hong Kong in becoming an international green fuel trade centre.
+
+Hong Kong plans dual registration in push to regain flag competitiveness （LL）
+17 Nov 2025
+Chinese special administrative region is turning to dual-flag registration and overseas outreach as it tries to reinvent its registry model in the wake of a high-profile exodus of ships to Singapore
+HONG KONG is gearing up to introduce a dual registration system for its ship registry in a bid to shore up the competitiveness of its flag, which has been losing ground to main regional rival Singapore amid heightened geopolitical uncertainty.
+Hong Kong transport secretary Mable Chan told Lloyd’s List on the sidelines of the Hong Kong Global Maritime Trade Summit 2025 that the government was moving beyond its current efforts to streamline registration procedures and offer financial incentives.
+“We will soon be introducing a number of legislation amendments,” Chan said. “The most important one is that we will facilitate and allow dual flag registration. So we would like to enhance the attractiveness and the competitiveness of the Hong Kong flag.”
+Her comments come as confidence in the Chinese special administrative region’s maritime credentials has once again been shaken following a significant loss of tonnage from the city’s ship registry in recent months, including the mass reflagging of Seaspan’s fleet to Singapore.
+The exodus has been widely linked to port fees previously implemented by the US Trade Representative targeting Chinalinked vessels. Although the levies were suspended for one year earlier this month, its impact on Hong Kong’s flag and its status as a maritime centre is expected to linger.
+Seaspan, the world’s largest containership tonnage provider, has moved its headquarters and reflagged more than half of the roughly 200 vessels in its fleet from Hong Kong to Singapore. Another major owner long associated with the city, Pacific Basin, announced a similar shift last month.
+According to data from Lloyd’s List Intelligence as of October 1, 2025, Hong Kong’s flag had already been overtaken by Singapore in gross tonnage terms. The figures cover vessels above 500 gt and exclude fishing vessels.
+Hong Kongflagged vessels totalled about 121.1m gt, down more than 8% year on year, compared with 124.6m gt for Singapore, which posted a 20% increase over the same period.
+Sources close to the Hong Kong government said a bill enabling dual registration is expected to be submitted to the Legislative Council in early 2026, with the aim of having it enacted by midyear.
+Under the proposed structure, a vessel would remain on Hong Kong’s underlying register for ownership purposes while simultaneously being bareboatregistered in a charterer’s chosen jurisdiction. During the charter period, the vessel would trade under the secondary flag, with the Hong Kong flag effectively dormant.
+The move is designed to provide owners and charterers greater flexibility on tax and crewing regimes, making the register more attractive to international operators and helping to stabilise — or even expand — the size of the Hong Kong fleet in statistical terms.
+However, the arrangement also means that ships counted on the Hong Kong register might not visibly fly the Hong Kong flag in daily operations, potentially weakening its presence in world trade and limiting direct oversight of safety and compliance.
+Chan said the Hong Kong Marine Department, which oversees the flag, will also open a representative desk in the Middle East as part of a wider growth initiative aimed at diversifying the registry’s customer base.
+“So, we are keeping retaining our loyal customers, while we were extending our reach to find new customers, new clients as well,” she said.
+
+Feeders take centre stage in container ship orders (seatrade)
+The latest new vessel orders tend to be in the smaller sizes, not for the top-10 lines, but rather for non-vessel operators chartering to mainline carriers
+November 20, 2025
+Hapag-Lloyd announced last week that it will soon firm up a 22-ship order with shipyards, for vessels between 1,800 and 4,500 teu, in order to replace its ageing ships of this size.
+In the same discussion CEO Rolf Habben Jansen discussed the growing orderbook, claiming that with 3% annual demand growth the current orderbook would be absorbed, adding that new ships will replace ageing tonnage too, potentially offsetting some of the impact that new vessels will have on the market.
+Statistically speaking the growth in the fleet this year is estimated by shipbroker Braemar to be around 7%, although the researcher Jonathan Roach adds that the Red Sea diversions “Effectively offset the impact of oversupply. As a result, we expect the base-case oversupply in 2025 of around 13% to be reduced to approximately 4%.”
+A round up of vessels ordered recently in this week’s Alphaliner report show two top-10 lines, Evergreen and CMA CGM having announced firm tonnage orders, Evergreen and CMA CGM.
+The Taiwanese carrier is splitting a 14-ship order of 14,000 teu vessels between two yards, one in China and the other in Korea, with the French line ordering 10 ships of 22,000 teu from the northern Chinese yard in Dalian.
+Vessels of this size cannot be considered as fleet replacements because container ship ordering has tended to see each new generation of ships ordered are larger than the previous generation. Hence the smaller the ship, the more likely that it is older. the older.
+In addition, the smaller tonnage is generally used as feeder ships or shuttles in hub and spoke systems, with the smaller vessels distributing cargo delivered to hub ports by large mainline ships.
+Alphaliner also reports that Vietnamese operator Hai An, which operates nine vessels of between 800 and 1,800 teu, has ordered two 7,100 teu ships, with two vessels of 3,000 teu also already on order and with two options on each ships size. Hai An also owns, and charters out a fleet of 18 small and medium sized ships.
+German owners Bunnemann are also adding two 7,100 teu ships to be built at DSIC, adding to six similar vessels, all of the Sealion design by SDARI, that are chartered to CMA CGM.
+The SDARI Sealion 4300 design was also a pick for MPC Container Ships (MPCC), a small vessel operator, which has placed an order for four 4,500 teu vessels with Jiangsu Hantong Ship Heavy Industry.
+“MPCC’s four ship deal could fit in with Hapag-Lloyd’s recent requirement for two series of 4,500 teu and 3,500 teu ships. The German carrier reportedly planned to own these new vessels outright, or opt for a strategic long-term charter, and it is believed to be sitting on slots at the CIMC Raffles and Taizhou Sanfu shipyards,” said Alphaliner.
+Meanwhile, Greek owner Danaos is in the market for six ships of 1,800 teu each, Alphaliner believes these will be Bangkokmax vessels that will be built by CIMC. They lift Danaos’s orderbook to a total of 23 vessels of varying capacity.
+Another Greek owner, Conbulk has placed orders for two 5,000 teu ships from Yangzhou Guoyu Shipyard in China.
+
+Divergence on net zero could reshape global shipping routes （LL）
+17 Nov 2025
+Geopolitics, energy security, economy were key indicators of slowdown in sustainability says GCMD CEO
+Speaking at a briefing at the headquarters of Global Centre for Maritime Decarbonisation in Singapore last week, chief executive Lynn Loo said there was a slowdown in maritime decarbonisation even before the MEPC meeting last month, driven by shifts in geopolitics, energy security, and the global economy.
+The MEPC meeting in October was eventually postponed following a vote in favour of a motion by Saudi Arabia to delay it. The US was also threatening tariffs on nations that supported the NZF.
+“It’s a shame because there is no global framework for shipping as a global industry. The ships can go anywhere, and if and when there was a global framework, it’s just easier for everybody to deal with,” Loo said.
+The difficulties ahead would lie in the emergence of different regional carbon prices, frameworks and requirements which shipowners will need to familiarise themselves with to be compliant.
+Loo called this a “nightmare” for the industry, illustrating it with a hypothetical example of a country charging its own carbon price, and carriers opting to use a combination of sea and land transportation to optimise costs incurred.
+The situation Loo described could have bigger ramifications on global trade, as different modes of deliveries could potentially put a strain on global supply chains and lead to longer lead times for shipments.
+Without a global, unified framework, Loo said that cargo owners would have a bigger influence on shipping’s decarbonisation. Many major global corporations have ambitious net zero pledges and would be looking to reduce Scope 3 emissions.
+These firms will demand that carriers they utilise will reduce emissions, bringing their own brand of decarbonisation to shipping.
+Loo related a tongue-in-cheek conversation she had with a representative from crude oil carrier Hafnia, which built a methanol fuel engine on an oil tanker.
+“I go; you’re carrying oil. Why are you burning methanol to carry oil? And they said, ‘because our cargo owner wanted us to do so’.”
+Such trends could potentially spread beyond tankers to other vessels like container carriers which carry cargoes for major fast moving consumer goods firms like Nike, Ikea and Patagonia.
+These firms will require shipping to decarbonise to reach their net zero goals.
+
+From zombie tankers to fake IMO numbers: the identity frauds now playing out at sea （LL）
+Sanctioned tankers are systematically hijacking ‘dead’ IMO numbers and live vessel IDs, while hiding behind fringe flags to keep trading under the appearance of other ships
+Some vessels have gone further, sailing under completely invented IMO numbers that do not exist in official registers
+Together, these practices are pushing maritime identity fraud beyond the reach of traditional document based compliance and basic AIS screening
+18 Nov 2025
+Cichen Shen cichen.shen@lloydslistintelligence.com
+Bridget Diakun @bridget_diakun Bridget.Diakun@lloydslistintelligence.com
+Sanctioned tankers wanting a second life are actively stealing and inventing identities, abusing the global ship-tracking system itself
+DATA ANALYSIS
+REGULATORS and compliance officers who track identityscrubbing tankers may need to update their manuals yet again.
+A new Lloyd’s List investigation in collaboration with SynMax Intelligence found that the practice of “zombie ships” is becoming increasingly complicated, while other forms of International Maritime Organization number fraud are quickly emerging to satisfy the sanctioned community’s demand for “clean” identities.
+Together, these tactics sketch a stark picture. Under the twin pressures of geopolitical upheaval and evertighter sanctions, the game of maritime identity has moved to a level where traditional document-heavy compliance tools are in danger of being left behind.
+Macho Queen
+Macho Queen (IMO: 9238868) is a very large crude carrier that should have disappeared from mainstream shipping once the US Office of Foreign Assets Control sanctioned it on August 21, 2025.
+Instead, over the following months it emerged under a new identity, stealing the IMO number of a scrapped vessel and taking the MMSI of an active ship, while carrying sanctioned Iranian crude.
+An IMO ship identification number is a permanent and unique identifier assigned to ships for identification purposes. The numbers are issued by S&P Global on behalf of the IMO. IMO numbers do not get reassigned after a ship goes to the recycling yard, and it is meant to stay with a vessel through ownership and flag changes.
+A Maritime Mobile Service Identity number is a unique nine-digit number assigned to a vessel by the flag state for identifying and communicating via radio and AIS systems. The MMSI number is meant to indicate what flag a vessel is flying, but this number can be manipulated manually by those on board the ship.
+AIS still showed Macho Queen under its real IMO number and MMSI just prior to the Ofac designation, when, according to Vortexa, it took on around 2m barrels of Iranian crude from another Ofacdesignated VLCC Tifani (IMO: 9273337) off Malaysia via a ship-to-ship transfer. The vessel continued to broadcast its assigned IMO number only until August 22.
+The next phase was outright identity fraud.
+On September 26, Macho Queen reemerged as Lavin. It used the dead IMO number of Pedrot (IMO: 9177686), a tanker scrapped in 2018 and an anomalous MMSI affiliated with landlocked Mali, according to Lloyd’s List Intelligence data.
+On October 9, Lavin dropped the Mali MMSI and adopted a new one suggesting it reflagged to Comoros.
+That Comoros-affiliated MMSI was already in use by another tanker, Guly (IMO: 9256236), which started transmitting the number just two days prior.
+At the time, tracking data showed Guly lingering at anchorage off Sohar after departing the Iraqi port of Khor al Zubair on September 3.
+On October 10, Lavin, aka Macho Queen, reached waters off China’s refining hub of Shandong province; shortly afterwards its AIS signal disappears entirely.
+Cargoflow analytics helped fill the gap. According to Vortexa, the vessel discharged the Iranian crude it loaded from Tifani at Dongjiakou on October 21, presenting to the port as Lavin rather than Macho Queen.
+Panda and Koen
+The Macho Queen case is not an outlier. Lloyd’s List has recently identified two other tankers using dead IMO numbers to distance themselves from their true identities.
+SynMax has identified the sanctioned ships masking as dead tankers as ex-Panda (IMO: 9284582) and Koen (IMO: 9199127).
+The 105,194 dwt Panda was first designated by Ofac on January 10, 2025. Since April 2025 it has not used its real IMO number and, instead, it has cycled through two dead IMO numbers under the name Birth Young, according to SynMax.
+From April to May 2025, the vessel used the IMO number belonging to Oceania (IMO: 9233313), a tanker broken up in August 2021, while broadcasting a MMSI number linked to the Guyana flag registry.
+The IMO’s Global Integrated Shipping Information System database indicates Birth Young was fraudulently flying the Guyana flag.
+Birth Young dropped Oceania’s IMO number in mid-May, focusing on using another dead IMO, previously belonging to Aframax River (IMO: 9259173), now paired with an MMSI affiliated with Gambia.
+Analysis of AIS data reveals Birth Young started experimenting with this IMO number as early of April.
+Vessel-tracking data shows that since August the ship has remained at anchor off the east coast of Malaysia. However, it previously spent several days between June 24 and 26, in waters off Qingdao and Rizhao in Shandong.
+Long range two tanker Koen (IMO: 9199127), also sanctioned first by Ofac on January 10, follows a similar pattern. It’s assigned IMO was last transmitted in July 2025 with a MMSI affiliated with the fraudulent registry of Benin after several months-long AIS gap.
+Koen is now using the IMO number that belonged to Rada (IMO: 9213301), a shadow fleet* tanker scrapped in November 2024.
+Rada’s IMO number first reappeared in April 2025 on a vessel named Brave M, which was indicating itself as being flagged with Guyana. Brave M then “reflags”, picking up a MMSI affiliated with Comoros.
+IMO’s GISIS indicates Brave M’s flag is unknown.
+Izumo and Tia
+Two further cases — Izumo (IMO: 9249324) and Tia (IMO: 9147447) — show the scope of identity fraud happening among the shadow fleet.
+The 149,995 dwt Izumo was sanctioned by Ofac on October 2, 2024. The last time the suezmax tanker used its own IMO was in February 2025, when it was trading as Glistar and broadcasting an MMSI affiliated with Guyana.
+Then IMO number 1107697 — belonging to a Chinaflagged tug Feng Shou Xiao Niu — suddenly appeared on AIS attached to a tankertype profile under the name Tiko. A Guyana MMSI was used, but this differs to the one associated with Glistar, making it difficult to track the identity back to Izumo.
+By March 2025, this identity morphs into Homya (IMO: 1107697), now under a Tanzania flag, the name under which the vessel currently trades.
+On the other hand, the aframax Tia (IMO: 9147447), sanctioned by Ofac on August 9, 2024, goes a step further: its current identity relies on a completely fabricated IMO number.
+The fake IMO 1095337 does not exist in IMO’s GISIS.
+Tia’s real IMO was last seen in AIS data in October 2024.
+On May 20, 2025, the nonexistent IMO number appeared in AIS transmissions with the name Arcusat, using a Guyanalinked MMSI.
+This is not the same Guyana MMSI previously associated with Tia’s real identity, which the IMO indicates is fraudulent.
+In July 2025, Arcusat switched to a Cameroon MMSI, before renaming to Tavian at the end of that month.
+The vessel left China’s Zhoushan port in May this year.
+It sailed west, eventually disabling its AIS data in the Arabian Sea. It reappeared more than 40 days later in the Gulf of Oman.
+It continued westbound entering the Mediterranean in September, and later calling at Russia’s port of Primorsk on October 15.
+Tavian has recently passed through the Danish straits and is sailing towards Russia’s Baltic ports.
+
+Red Sea conflict enters third year: Return could have unpleasant consequences (shippingwatch)
+Top executives and analysts are beginning to speak more optimistically about a return to the Red Sea. But that decision could prove very costly for some.
+Two years after the Houthi movement’s first attack on the car carrier Galaxy Leader in the Red Sea, the tone among industry leaders has become more optimistic, and several are now cautiously suggesting that a reopening may be on the horizon in the foreseeable future.
+But if shipping companies abandon the longer routes south of Africa, it could have costly consequences for European ports and shipping companies and make freight rates across all segments plummet.
+In a letter to Hamas, the Yemeni Houthi movement recently suggested that it had stopped attacks on ships connected to Israel in the Red Sea.
+“We are closely monitoring developments and declare that if the enemy resumes its aggression against Gaza, we will resume our military operations deep inside the Zionist entity, and we will reimpose the ban on Israeli shipping in the Red Sea and the Arabian Sea,” the group’s chief of staff, Yusuf al-Madani, wrote in the letter.
+On Friday, the CFO of French shipping company CMA CGM, Ramon Fernandez, explained that he saw a possible reopening of the Red Sea in 2026. Maersk has also said that it will consider resuming transport through the Red Sea “once a long-term and sustainable security solution has been established.”
+For now, however, Maersk expects the disruptions in the Red Sea to continue throughout the year.
+Return will put heavy pressure on European ports
+Should traffic through the Red Sea reopen, the two primary consequences for shipping will be a significant release of vessel capacity across segments and a potentially disruptive increase in arrivals to Europe, which could impact ports, assesses Sea-Intelligence, which also breaks down a potential reopening into different timeframes.
+An immediate return would dramatically shorten supply chains and lead to a temporary doubling of arrivals in Europe from Asia for two weeks. According to the analytics firm, this corresponds to an increase of 39% compared to the highest level ever measured.
+Even in the more plausible case of shipping companies gradually returning, in this case over a period of eight weeks, Sea-Intelligence still expects an increase of 10% above the record level for the same period previously.
+The captain of the Galaxy Leader, Lubomir Chanev, arrived in Bulgaria at the beginning of the year after 430 days in captivity. | Photo: Spasiyana Sergieva
+European ports have already been under severe pressure in terms of capacity over the past year. A long series of disruptions, including in the Red Sea, but also strikes, weather conditions, and a global trade war, prompted the port management in Antwerp-Bruges to express concern this summer about the ports’ ability to withstand the pressure.
+“We are concerned about the structural pressure in the longer term. If the buffers disappear and the congestion continues, more serious problems may arise,” a port spokesperson explained to ShippingWatch.
+“That is why it is important that we continue to invest in additional container capacity and a more robust infrastructure so that we can continue to absorb shocks and grow as a global port in the future.”
+Maersk CEO Vincent Clerc raised the same concern earlier this week at Hong Kong Maritime Week.
+“The gap is widening significantly. The container fleet is expected to grow by approximately 5-6% per year. But at the current pace of investment, port capacity is only growing by 2-3% per year. Although each port is adapted to its local context, the challenge of insufficient capacity is global,” he said.
+Can free up two million TEU
+In addition to putting pressure on European ports in particular, a return to the Red Sea will free up significant capacity in the global fleet.
+In the container fleet alone, Sea-Intelligence expects that a return to the route via the Suez Canal will free up approximately 2.1 million TEU [20-foot containers].
+This corresponds to 6.5% of the current global container fleet and will therefore be critical for container shipping companies, which are already facing a historically large order book of just under 10 million TEU.
+By potentially adding over two million TEU to the fleet, the shipping companies’ earnings per vessel are therefore set to plummet unless they take action, for example by scrapping ships or slow steaming.
+At the beginning of the year, there were also positive signs from the Houthis, who briefly halted their attacks on the merchant fleet.
+This prompted the acting CEO of one of the world’s largest port companies, DP World, Yuvraj Narayan, to point out that freight rates could risk “plummeting” if the shipping companies returned.
+According to him, freight rates could face a drop of “at least 20-25%,” which he saw unfolding over two to three months.
+Since his statements in January, global container freight rates have nearly halved. A drop of the same magnitude would therefore hurt container shipping companies even more today.
+From car carrier to nightclub
+Since the hijacking of the Galaxy Leader in November 2023, a total of 97 ships have been attacked by the Houthis.
+The Iran-backed movement’s actions against the global merchant fleet have been condemned by the UN, the EU, NATO, and the ICS. In addition, earlier this year, the US carried out a series of attacks directly targeting the Houthis’ infrastructure to limit their ability to attack commercial ships.
+“In addition to the one hijacked ship, four ships have been sunk, and we came very close to experiencing one of the world’s worst oil spills ever when the tanker ‘Sounion’ was attacked in August 2024,” writes shipping analyst and founder of Vespucci Maritime, Lars Jensen, in a post on LinkedIn.
+(The article continues below the video).
+#Houthi influencers are flooding social media with videos of the captured Galaxy Leader ship in Hudaydah, Yemen. They are interacting with its equipment, dancing, providing Khat/Qat to the crew, despite complaints of it affecting their sleep—a symbolic gesture of their "victory." pic.twitter.com/1jzTLjtMP0
+— Basha باشا (@BashaReport) November 25, 2023
+Today, the Galaxy Leader remains in the custody of the Houthi movement. After 430 days in captivity, the crew was released in January this year.
+Since then, video clips have been shared by Yemeni influencers dancing on the deck of the ship. The ship has also been used as a stage in connection with the celebration of the Islamic prophet’s birthday, known as Mawlid.
+ShippingWatch has reached out to the Houthis’ communications branch, known as HOCC, to ask whether the movement has actually stopped its attacks on the merchant fleet. However, HOCC has not responded.
+
+Maersk's port unit ready for big investment in Bangladesh （shippingwatch）
+APM Terminals will together with local partners invest more than USD 550 million in the project over the next six years, according to a message.
+Maersk’s port company, APM Terminals, together with a group of local partners, will invest over USD 550m in the development of the upcoming Laldia Container Terminal in Chattogram, Bangladesh, announces the company in a press release.
+The agreement, which has just been signed with the Chittagong Port Authority, gives APM Terminals the right to operate the terminal for 30 years.
+“It is with great honour that we enter this agreement with Bangladesh, which underscores the great potential that this important market has. This greenfield project enables us to play an active role in supporting the growth of the local manufacturers, exporters, importers and the broader Bangladeshi economy,” says Keith Svendsen, CEO of APM Terminals, in the announcement.
+”We are strengthening our commitment to the country with an aim of creating a safe and efficient terminal as well as creating skilled jobs for the future prosperity of the region,” the CEO adds.
+The project is part of the Sustainable Green Framework Engagement, which is a collaboration between Denmark and Bangladesh aimed at promoting green investments, job creation and sustainable economic relations.
+That Maersk should be included in this collaboration is obvious, emphasizes Denmark’s Minister of Foreign Affairs, Lars Løkke Rasmussen (M) in the announcement.
+”Maersk has been a long-standing partner for Bangladesh and an important driving force for the strong trade relations between our two countries. Today, the company handles almost 30 percent of all containers entering and leaving Bangladesh,” says the Minister of Foreign Affairs.
+When the terminal is ready for operation in 2030, it will expand Bangladesh’s annual port capacity by over 800,000 teu (20-foot containers, ed.).
+The new deep-sea facility will also eventually enable the port of Chattogram to handle ships of up to 6,000 teu. The current limit is 2,800 teu.
+Big Bangladeshi ambitions
+Bangladesh has made no secret of its plans to expand its maritime sector.
+As ShippingWatch reported, the country’s shipping minister, Mohammad Yusuf, said earlier this year that the government will sign agreements with foreign companies in December to operate the Laldia Terminal, New Mooring Container Terminal and Pangaon Terminal in the major port of Chattogram.
+During a seminar titled ‘Investment Potentials in the Ocean Going Vessel Industry’, the shipping minister also pointed out the need to ease the burden on the national shipbuilding industry.
+“We are working to remove taxes on raw materials and simplify VAT procedures to help revive the shipbuilding sector,” he said, according to Bangladeshi media outlet The Financial Express.
+Dubai-based company DP World has also expressed interest in investing in the New Mooring Container Terminal in Chittagong, according to several Bangladeshi media outlets.
+
+Maersk boss bangs AI drum to build the ‘infrastructure of the future’ （tradewinds）
+Vincent Clerc talks up digital twins, automation and next-generation shipyards
+Published 19 November 2025, 07:26
+AP Moller-Maersk chief executive Vincent Clerc has pushed the case for greater use of AI and other advanced technology to build a better global shipping infrastructure.
+Speaking in Hong Kong, Clerc said modernising ports through digital twins, autonomous assets and AI-based yard optimisation was essential to avoid bottlenecks.
+He noted that the energy transition required investment in shore power and support for emerging fuels, citing China’s first methanol bunkering at Yangshan and Maersk’s methanol supply partnership with a Chinese producer.
+“The future of trade depends on the infrastructure we build today,” he said.
+Clerc argued that container trade remained resilient, growing around 7% last year and expected to rise about 4% this year, outpacing the global economy. But he warned that port infrastructure had not kept up.
+By the end of last year, he said average waiting times reached 6.4 hours in developed economies and 10.9 hours in developing ones, while the container fleet was projected to grow 5% to 6% annually compared with port capacity expansion of only 2% to 3%.
+Clerc pointed to pressure on leading Asian hubs, capacity gaps in Africa, ageing infrastructure in the Americas and renewed congestion across parts of Europe.
+Speaking at the same event, two major industry players voiced concern about the development of patchwork climate legislation following the failure of shipping’s landmark New-Zero Framework.
+Hong Kong Shipowners Association chairman Angad Banga said the combination of International Maritime Organization and European Union carbon rules had created uncertainty that “makes investment decisions harder … at a time when we need momentum”.
+He argued that decarbonisation required “reward mechanisms”, shared costs and clear regulatory frameworks.
+International Chamber of Shipping chairman Emanuele Grimaldi warned that overlapping regional climate measures were weakening policy clarity.
+He said shipping’s global nature meant it “makes little sense to have a patchwork of regional rules and schemes”.
+Grimaldi argued that only a single, predictable global system “under the IMO” could provide reliable investment signals and prevent carbon leakage.
+He stressed that shipping would be critical to the energy transition, transporting alternative fuels and related infrastructure, and called for major investment in ports, bunkering networks and global logistics systems.
+
+CMA CGM expands Abu Dhabi terminal after "spectacular" growth （shippingwatch）
+The expansion is motivated by an earlier-than-expected and surprisingly high activity in Khalifa Port in the United Arab Emirates.
+French shipping group CMA CGM moves ahead with its plans to expand its terminal at Khalifa Port by Abu Dhabi in the United Arab Emirates, UAE.
+The decision to expand the terminal’s capacity comes less than a year after the terminal was inaugurated.
+“The growth of this new facility over the year 2025 has been spectacular,” Christine Cabau Woehrel, EVP for assets and operations at CMA CGM, comments in a press release.
+”After ten months of operations, the terminal has already reached full capacity and has led us to the decision of accelerating phase two deployment to meet with the demand,” she adds.
+The terminal’s capacity is to be increased to handle 2.7 million teu. Its current capacity is 1.8 million teu.
+The terminal is a collaborative effort between subsidiary CMA Terminals and the Abu Dhabi-based port and logistics group, AD Ports Group.
+The parties expect that the expansion will cost USD 115 million.
+Payment will be divided so they match ownership shares, and CMA Terminals owns 70% of the terminal.
+Further, the expansion is expected to be complete at the beginning of 2028.
+The agreement underscores a long-lasting partnership between CMA CGM and AD Ports.
+Earlier this month, they announced that the French group had sold its 20% share in Syria’s most important port to AD Ports for a price of USD 22 million.
+
+CMA CGM lists several reasons for massive order book despite tough outlook （shippingwatch）
+The French container line’s ship purchases are “not just about market share,” explains CFO Ramon Fernandez on earnings call.
+CMA CGM is ordering new ships on a large scale despite the prospect of both overcapacity in the market and subdued earnings for container shipping companies in the coming years.
+According to analysis firm Alphaliner, the French shipping group currently has an order book of 128 ships, corresponding to a capacity of 1.7 million teu.
+We believe that maritime transport will continue to grow
+Ramon Fernandez, CFO, CMA CGM
+This represents 42% of the container shipping companies’ total order book and makes CMA CGM the largest purchaser of container ships at present.
+There are several explanations for the buying spree, and it is not just a matter of overtaking rival A.P. Moller-Maersk and becoming the world’s second-largest container shipping company in terms of fleet size, according to Chief Financial Officer Ramon Fernandez.
+“Of course, it’s not just about market share, but there is growth in this sector, and there needs to be growth,” Fernandez said Friday at a media call following the release of the group’s quarterly financial results.
+With a fleet of 725 owned and chartered ships, Maersk has a slight lead over CMA CGM’s 707 ships, according to data from Alphaliner.
+However, a closer look at the shipping companies’ order books leaves no doubt that the French shipping group is in the fast lane. CMA CGM’s order book of 128 newbuildings towers over Maersk’s of just 62 ships which are due to be delivered in the coming years.
+Long-term optimism
+The prospect of an upcoming downturn in the container market has been attributed in particular to the large number of container ships that have been ordered.
+Global events – such as the coronavirus pandemic and the subsequent high earnings as well as the recent crisis in the Red Sea – have prompted shipping companies to order new ships like never before.
+The global order book for container ships currently stands at around 10 million teu which corresponds to the total number of ships delivered since 2019.
+In addition, due to the good earnings opportunities, container shipping companies have also refrained from scrapping ships that would otherwise have been taken out of service.
+However, Fernandez believes in long-term growth for container freight, even though the market looks set to face tougher times in the coming years.
+“We believe that maritime transport will continue to grow. It is the most efficient way to transport goods from one place to another,” he explained.
+The fleet must be greened
+CMA CGM also has its climate goals in mind in its strategic considerations behind continuing to purchase new ships, says the CFO.
+“The new ships we are ordering are dual-fuel ships. We need to decarbonize shipping as an industry, and that can only be done if we have green ships,” Fernandez emphasized.
+Dual-fuel ships have engines that can run on both conventional and more sustainable fuels.
+By 2029, CMA CGM expects to have 168 ships with dual-fuel engines. They will mainly run on liquefied natural gas, but 24 will be able to run on methanol.
+Counting both owned and chartered ships, the number will be over 200 dual-fuel ships in 2029, Ramon Fernandez said.
+Currently, just under 80 of CMA CGM’s ships are powered by dual-fuel engines, which is just over a tenth of the fleet.
+“We gradually have to replace older ships with decarbonized ships; there is simply no alternative,” the CFO concluded.
+In addition to CMA CGM, Swiss-Italian MSC has a particularly large order book of 122 ships, and in third place is Chinese Cosco with an order book of 82 ships.
+
+Clerc says underdeveloped ports could become the next big disruptor (shippingwatch)
+Maersk boss Vincent Clerc, together with other high-level shipping profiles, calls for a rapid, accelerated expansion of global port capacity.
+While many shipping people are expressing a kind of relief after enduring months or even years of global turmoil fairly well, a new disruptor may already be building up on the horizon.
+During the first events and conferences held in conjunction with Hong Kong Maritime Week, several panelists and key profiles of the international shipping community noted that the sector has responded well to the recent geopolitical crises and trade conflicts with resilience.
+Ports remain one of the most critical pressure points in the world
+Vincent Clerc, chief executive officer, Maersk
+But according to Maersk chief executive Vincent Clerc, the global network of ports is underdeveloped to an extent that causes delays at berth, or which means waiting time to gain access to ports has become a severe challenge.
+“Ports remain one of the most critical pressure points in the world. One blockage, and we’ve seen this during the recent global disruption, is that volume handling is not evolving fast enough,” Clerc said Monday afternoon at the World Maritime Merchants Forum in Hong Kong.
+Average waiting times have reached 6.4 hours in developed countries and 10.9 hours in developing economies by the end of last year, Vincent Clerc said. And with investment forecasts, the imbalance is only going in the wrong direction.
+“The distance accelerates significantly. The container fleet is expected to grow by about 5-6% a year. But at today’s investment pace, port capacity only grows between 2-3% a year. Even though every port is shaped for its own local context, the challenge of insufficient capacity is global.”
+Investments needed on the African continent
+Maersk, through it ports and terminals arm APM Terminals, recently presented a billion-dollar investment plan in India’s fragile ports infrastructure. Its two main competitors, MSC and CMA CGM, have also announced investments.
+But the top executive of the Danish transportation and logistics group calls for global investment plans to avoid bottlenecks.
+“In Africa, port and infrastructure can be expanded. Asia, the world’s most connected shipping region, keeps pace with rapid growth, and new terminals are being built in countries like Vietnam, Malaysia, and India,” Vincent Clerc explained.
+Apart from the disconnection between the two growth rates, many ports, for instance in Latin America, are struggling to accommodate the larger vessels being deployed.
+“In the United States, the large ports are pushing the limits of both space and handling capacity.”
+During the first day of Hong Kong Maritime Week, other shipping profiles also warned of the mismatch between volumes being transported and the ability of the ports to effectively handle ships and freights.
+Andreas Enger, chief exec of car carrier Höegh Autoliners, argued that ports are lagging behind in terms of technology and digitalization which could possibly solve part of the congestions.
+“We are seeing more operating days because of port congestion. And I think it is a major loss of opportunity. I am very envious of air traffic control compared to the equipment of our industry.”
+
+China Merchants chief urges shipping to ‘break barriers’ amid geopolitical turbulence （LL）
+19 Nov 2025
+China Merchants’ chairman used Hong Kong Maritime Week to signal that Beijing’s state shipping champion wants to shape, not just endure, the next phase of geopolitics-driven, green and digital upheaval in global shipping
+CHINA Merchants Group chairman Miao Jianmin has called on the global maritime sector to “break the barriers” of politics, technology and fragmentation, warning that shipping is entering an era of unprecedented turbulence and systemic change.
+Speaking at the opening of Hong Kong Maritime Week this week, Miao said the industry is being buffeted by intensifying geopolitical frictions, supply chain shocks and the disruptive impact of digitalisation and decarbonisation.
+His remarks come as shipping grapples with mounting geopolitical shocks, ranging from US tariffs and timelimited Washington-Beijing port fee arrangements to frustration over setbacks at the International Maritime Organization in agreeing its NetZero Framework.
+Power politics erode IMO’s ability to give shipowners certainty, industry leaders warn
+By Cichen Shen18 Nov 2025
+As great power politics spill into maritime rule making, shipowners are being forced to make 20-year bets on the basis of 12-month political deals
+Read the full article here 
+“The ocean of shipping on which we depend for our survival and development is experiencing unprecedented turmoil and challenges,” he told delegates, citing “the growing shadow of unilateralism” and the rise of trade barriers that are “eroding the foundation of fair competition”.
+The rulesbased multilateral trading system and international economic order now faces “severe challenges”, he warned.
+Persistent regional conflicts and rising risks in key maritime passages are amplifying threats to safe navigation, Miao said.
+Recent black swan events such as the Suez Canal blockage, droughtdriven constraints at the Panama Canal and extreme weather have driven up freight rates and pushed global supply chains into “a state of uncertainty with unpredictable schedules and unmanageable costs”.
+“Disorder, unpredictability and randomness are becoming the new normal that the shipping industry must confront,” he said.
+Yet Miao argued that the same forces are also creating “a vast blue ocean brimming with vitality and opportunity” as a new wave of technological and industrial change sweeps the sector.
+Digital technologies and artificial intelligence are “rapidly reshaping the entire shipping, port and logistics network”, while the green transition is triggering a revolution “from shipbuilding to operational management, from fuel production to storage, transport and bunkering”.
+Business models are shifting away from pure scale and price competition towards integrated endtoend logistics and supply chain solutions, he added, as ports, carriers and logistics providers converge into multimodal ecosystems.
+Against this backdrop, Miao — whose stateowned conglomerate controls one of the world’s largest combined fleet of tankers, dry bulkers, LNG carriers and boxships, and is also a major global player in port operations, ship finance and shipbuilding — set out three proposals for global stakeholders.
+First, he urged the industry to “break the barriers of isolation” and defend open, inclusive governance, arguing that unilateralism “serves only to undermine the very foundations of the shipping industry”.
+China Merchants, he said, is “firmly integrated into economic globalisation” and ready to co-operate to safeguard the efficiency of global shipping networks and build “a more fair and rational global shipping governance system”.
+China P&I expands international reach via new Hong Kong entity
+By Angela Yu17 Nov 2025
+The platform also serves as a key step in China P&I’s overseas expansion efforts
+Read the full article here 
+Second, he called for closing the “technological divide” by accelerating collaboration on digital and green innovation.
+Miao highlighted China Merchants’ own digital intelligence platforms, including smart carbon and safety tools, and advocated fair and sound global carbonreduction rules, international green shipping corridors and “green technology alliances” to support decarbonisation at scale — a pointed contrast to the political deadlock hampering climate rulemaking at the IMO.
+Third, he argued that the sector must overcome “industry fragmentation” by embracing value chain integration.
+Hong Kong, he said, is uniquely positioned as a global hub for finance and shipping and “a perfect valueadder” for the world’s maritime industry.
+Miao closed by citing “Below the Lion Rock”, a classic Hong Kong song that celebrates unity and perseverance “in the same boat”.
+Its message, he said, should inspire shipping to uphold openness, inclusiveness and shared success and to steer “this great ship that carries the dream of human prosperity through stormy seas toward a bright future of sustainable development”.
+
+Will there ever be a peace deal between the Basel and Hong Kong Conventions? （tradewinds）
+Conflict between two bodies seeking to regulate the sale of scrap tonnage set to continue for at least two more years
+Hong Kong
+Published 19 November 2025, 07:10
+The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships that went into force this year is supposed be the legal framework covering everything and anything to do with ship recycling.
+But the Hong Kong Convention is being overshadowed by another international convention, the Basel Convention, whose secretariat asked the International Maritime Organization to develop ship recycling regulations.
+The main difference is that, according to the Basel Convention, a developed nation must notify the recipient developing nation of any shipments of hazardous waste it is sending.
+It is known as the prior informed consent procedure and is aimed at preventing illegal exports of hazardous waste.
+The Hong Kong Convention has a mandatory reporting requirement between the flag state and the recycling state, with enforcement carried out by port state control.
+The key problem is that the Basel Convention does not recognise the concept of a flag state, unlike the United Nations Convention on the Law of the Sea and the IMO conventions.
+This means shipowners and recycling states cannot comply with both conventions simultaneously.
+Speaking at the TradeWinds Ship Recycling Forum held in Hong Kong this week, veteran maritime sustainability expert Simon Bennett summed up the predicament that shipowners and recycling states are facing because of this clash.
+They cannot comply with both conventions simultaneously.
+Bennett lambasted the Basel Convention for failing to address this conflict at its Conference of the Parties (COP) earlier this year.
+“They utterly failed to recognise that they’d asked someone [IMO] to do something. It had done it, and they shamefully and irresponsibly left the sector with conflicting conventions.
+“If you want a business to operate with you, you need to tell them this is the law, and this is not the law,” Bennett said.
+His comments were hotly debated by representatives of both conventions taking part in a lively discussion panel, and it was clear that both sides were digging their heels in.
+Susan Wingfield, the Basel, Stockholm and Rotterdam Convention Secretariat’s programme officer (legal and policy unit), said that while no resolution was reached between the Basel Convention stakeholders at this year’s COP, now that the Hong Kong Convention has entered into force, “parties were made aware of this and also made aware of the provisional guidance that was developed by the IMO”.
+Wingfield explained that while Basel Convention stakeholders were unable to take a decision at the COP, it set out a process that will go forth over the next two years.
+“The first milestone, which has just been passed, was asking for comments from parties or governments that have ratified the Basel Convention. Now my job is to look at what we’ve received so far and to develop a report for our subsidiary body meeting that will happen in June 2026,” she said.
+That June meeting will be specifically for technical discussion, and on the basis of that discussion, the matter will go forward to the Basel Convention’s next COP, which will be held in May 2027, possibly in Panama.
+“Ideally, we would have some sort of a resolution taken by the COP,” Wingfield said.
+But Wingfield was mistaken if she thought her outlining of the two-year process would appease the frustration of Nikos Mikelis, head of the Bimco Ship Recycling Alliance, who is considered by many as the creator of the Hong Kong Convention.
+Mikelis said it is unlikely that the problem will be resolved in three years from now.
+He said: “It is not the speed that worries me. It’s a lack of focus.
+“What is happening now is Basel is looking at the IMO’s guidance. It is not looking to a solution so that two conventions have a place.
+“The guidance is going to be judged by the open-ended working group in 2026. In 2027, the reply will go to the COP, and then further questions will need to be asked, which will require a further COP in 2029.”
+Mikelis noted that when the Hong Kong Convention was designed, it took the Basel Convention into account. The intention was for the Hong Kong Convention to cover the recycling of vessels, while the Basel Convention would cover the handling of the downstream waste.
+“It was never meant to be Basel and Hong Kong both trying to fight over control of transboundary movements. If you do that, then you scrub all the progress and you go back to zero,” Mikelis said.

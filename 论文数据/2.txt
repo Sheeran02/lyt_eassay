@@ -1,0 +1,679 @@
+Global LNG Growth, the Energy Transition and Regulatory Changes in Focus at the ABS Maritime Committee Qatar (ABS)
+Thu, Jan 02, 2025 21:56 
+(DOHA) Strong global growth of LNG and in the orders for vessels needed to carry it, as well as key regulatory changes and critical technologies for the energy transition led the discussion at the ABS Maritime Committee in Qatar.
+Industry leaders from Qatar heard ABS President and COO John McDonald detail how ABS' best-in-class safety performance and superior Port State Control performance, combined with strong fleet safety underline its focus on safety and its mission.
+Members heard ABS continues to hold a leading position in the global orderbook and has grown the fleet to 298 million gross tons, with more than 11,600 assets.
+Updates on the outlook for the offshore sector followed briefings on key sustainability technologies such as carbon capture and the key regulatory developments, including EUETS FuelEU.
+“The growth of LNG and LNG shipping is a key component of energy transport at sea. Ensuring that safety remains the mantra of the industry is critical for a sustainable future and that is the purpose of this committee, which contains significant industry experience and insight into the challenges,” said Samir Bailouni, Nakilat Chief Operating Officer (Fleet) and ABS Maritime Committee Qatar Chairman.
+ABS is one of the leading Classification organizations in Qatar thanks to long-standing relationships with the country’s marine and offshore operators.
+The Committee meetings are a forum for ABS members, including owners, operators, charterers, and industry representatives from flag administrations, owner associations, and the shipbuilding and insurance sectors, to come together with ABS leaders and discuss industry issues and developments.  These forums are an important part of an ongoing dialogue with industry to address technical, operational and regulatory challenges.
+
+IACS Concentrated Inspection Campaign on Emergency Power Supply Testing (BV)
+IACS has decided to launch its own CIC to record results of testing of emergency power supply on individual ships
+With the attached bulletin in subject, the Tokyo MoU has informed ship operators, shipmasters, classification societies, Maritime Administrations, their officers, investigators and technical advisors of the potential risk of testing of automatic start of emergency source of electrical power and connection to the emergency switchboard (SOLAS Ch. II-1 Regulation 42 / 43) using simulated blackout method. Having said that, IACS has decided to launch its own CIC to record results of testing of emergency power supply on individual ships.
+This inspection campaign will be held for 12 months commencing from 1 January 2025 and ending 31 December 2025 and examine the Emergency Power Supply of the ship. A ship will be subject to only one inspection under this CIC during the period of the IACS campaign.
+It is reminded that the controlled blackout test may be accomplished by opening the Main Switch Board (MSB) / MCR bus-tie (aka transfer line) circuit breaker, while the switch is in normal mode and operation switches are in auto such as to be in a sea-going state.
+The attached checklist is issued for the surveyors to collect information and for the responsible crew on board to check preventively the apparent condition of compliance, awareness and preparedness of the ship for a potential, expected or consecutive Port State Control inspection.
+Any “NO” answer to a check point is to be dealt with without any delay by immediate rectification on board OR prior to vessel departure OR at first next opportunity in case of lack of facilities and supplies on board and in present port, by recording action planning by Master & Company in a recommendation endorsed in the relevant certificate by the attending surveyor.
+
+International e-NG alliance expands with nine new members (offshore energy)
+January 8, 2025
+The e-NG Coalition, an international alliance promoting the role of electric natural gas (e-NG or e-methane) in the transition towards a net-zero carbon future, has been joined by nine new members, including shipping and energy heavyweights such as K Line and Shell.
+e-NG, also referred to as e-methane, or synthetic methane, is a carbon-neutral synthetic gas produced on the basis of renewable hydrogen and methanation with CO2. The hydrogen and CO2 are combined through the methanation process, which uses a catalyst to convert the two feedstocks into methane.
+Established in October 2024, the e-NG Coalition seeks to promote e-NG, build a global market with aligned emissions accounting and certification standards, and bolster cooperation between all stakeholders along the e-NG value chain.
+The addition of nine new members is expected to help shape the coalition’s scope accelerating the adoption of e-NG across markets and committing to accelerate the development of e-NG projects globally in a reliable, affordable, and sustainable way.
+Namely, the new members are: IHI Corporation, INPEX Corporation, Kawasaki Kisen Kaisha (K Line), Korea Gas Corporation (Kogas), SAMSUNG E&A, Shell, Standard Carbon, StormFisher Hydrogen, and Terraform Industries.
+Coming from different, yet interconnected, industries and regions, the new members encompass the full value chain of renewable gases, from infrastructure to technology, production, storage, and distribution.
+According to the coalition, their contributions will be pivotal in advocating for a regional regulatory evolution, accelerating ambitious renewable gas integration targets, and strengthening international partnerships.
+“The addition of these nine industry leaders reflects the growing importance of green energy solutions. We are profoundly motivated to work alongside such economic operators to shape the future of the e-NG Coalition. Together, we are committed to accelerating the global adoption of electric Natural Gas as a cornerstone of the energy transition, bridging the gap between ambition and action,” said Yves Vercammen, Chair of the e-NG Coalition.
+
+Cost and regulation holding back hull cleaning （LL）
+Guidance from the IMO should make it easier, BIMCO said
+06 Jan 2025
+BIMCO’s latest survey found shipowners are changing their approaches to hull cleaning to cut fuel cost and stop the spread of invasive species. But cost and port approvals are often challenging
+REGULATION and cost are among the top challenges to more in-water hull cleaning, a BIMCO survey has found.
+Port approvals and regulation were identified as a barrier in 73% of proactive cleaning case studies, while technology readiness and reliability were challenges in 55% of cases and crew training in 45% of cases.
+Preventing or removing biofouling cuts drag, saving fuel costs and emissions. Countries also hope to stop the spread of harmful marine critters by ships.
+BIMCO surveyed 31 shipowners, representing more than 2,300 ships — about 4% of the world fleet — on how they managed biofouling.
+The benefits of in-water cleaning for the shipowner were clear. In 24 of the cases reported it led to a decrease in greenhouse gas emissions.
+“Proactive cleaning appears to become increasingly important with most companies who are not already doing it actively looking into it,” BIMCO said.
+ECOsubsea debuts faster hull cleaning robot
+By Declan Bush08 Nov 2024
+Norwegian tech firm ECOsubsea has launched a next-generation hull cleaning robot, saying it cleans 10 times faster than conventional methods for the same price
+Read the full article here 
+But barriers to reactive hull cleaning included high cost (in 47% of cases), port approvals and regulation (44%), bad weather and visibility (44%), availability of divers (28%), availability of a cleaning company (28%) and port logistics (25%).
+Other challenges included lack of time for cleaning (22%), access to parts of the ship for cleaning (25%), coating being damaged during cleaning (22%), availability of drydock (9%) and remotely operated vehicle breakdown (3%).
+For most shipowners, managing biofouling means choosing an anti-fouling system (AFS) coating. BIMCO said 75% of ships in the survey had applied self-polishing coatings, making this the most common approach.
+But it noted a rise in reports of AFS failures, with 14 companies reporting failures in the past two years compared with “very few” cases in recent surveys.
+In 11 of the 14 cases, this was put down to improper application of the coating, often in combination with environmental conditions such as temperature and humidity.
+BIMCO said 25% of those surveyed lacked biofouling management plans and record books, a similar figure to that observed in its first survey in 2018, suggesting there is still work to be done.
+Use of remotely operated vehicles to replace divers remains limited, with just nine users reported in the case studies.
+The International Maritime Organization adopted guidelines on managing biofouling in July 2023, to minimise the transfer of invasive marine species.
+These appear to be helping, with more than a third of shipowners surveyed telling BIMCO they had changed their management practices to apply the guidelines in the past 24 months.
+“As in previous BIMCO surveys, it is clear that monitoring and self-inspections continue to develop and mature and future guidance on inspections should take this into account,” BIMCO said.
+BIMCO said IMO guidance must remove the barriers to hull cleaning highlighted in its survey.
+It said certification of in-water cleaning using a clear and achievable standard and testing process was needed to assure ports and states seeking to allow cleaning within their waters that the job could be done safely and sustainably.
+“It is also important to provide a quality indication for shipowners that when using certified in-water cleaning companies, steps are taken to avoid the paint being damaged and the cleaning is effective,” BIMCO added.
+Future guidance should not be too prescriptive and should consider the burden on the crew.
+The IMO’s pollution subcommittee is expected to set up a working group to finalise guidance on in-water cleaning when it next meets from January 27.
+
+Nine EU countries warn against stricter CO2 rules for shipping （shippingwatch）
+The EU will tighten climate requirements in the coming years, but major shipping nations like Greece and Cyprus are worried about competitiveness.
+3 January 2025at 09:55
+As the shipping industry has prepared for EU’s climate rules which took January 1, Brussels is warming up for the regulations that will apply between 2030 and 2040.
+Now, all ships calling an EU port must comply with the FuelEU Maritime package, which requires a 2% reduction in carbon intensity. Otherwise, they can expect substantial fines.
+The requirements come right on the heels of the Emissions Trading System (ETS), meaning shipping companies must buy allowances for the amount of CO2 they emit after registering their emissions in 2024.
+The climate rules up to 2040 will ensure that the EU achieves its long-term plan to reach zero emissions by 2050. Either by introducing completely new legislation or by adjusting the current rules.
+But according to the minutes of the latest council meeting of EU transport ministers, nine EU countries are now warning about the consequences of the quota system.
+“The Bulgarian, Croatian, Cypriot, Greek, Italian, Maltese, Portuguese, Romanian and Spanish delegations drew the Council’s attention to the possible negative impact of the extension of the EU Emissions Trading System (ETS) on maritime transport and on the competitiveness of EU ports,” according to the minutes, which do not elaborate on the text.
+Reaction arrives too late
+The industry association Danish Shipping considers this to be untimely interference, especially from Southern and Eastern European countries:
+“Without shaking hands, the direction has been set with clear support for climate-neutral shipping in 2050 – for some shipping companies even earlier. So it’s either bad timing or a lack of action that someone is trying to change the rules at a very late stage, one year after the quota rules have come into force,” says Bjarne Løf Henriksen, head of Danish Shipping’s EU office.
+He explains that this is not the first time that the group of countries have expressed their opposition to the planned and agreed tightening of the requirements for the ETS system over the coming years. 
+Today, the quota requirement only applies to carbon emissions. But already from 2026, methane and nitrogen emissions will also have to be paid for.
+To ensure a smooth phasing-in and to take the industry into account, shipping companies will in September 2025 only have to pay for 40% of the emissions they have measured and registered in 2024. In 2026, the figure rises to 70% and ends at 100% of emissions in 2027, when they have to pay for what was registered the year before.
+Therefore, as the nine countries rightly point out, the ETS will be “expanded” and ultimately become more expensive. Not just for European shipping companies, but for all ships calling at an EU port.
+And from 2026, not only the largest ships will be subject to the rules.
+Wants global regulation
+Since January 2018, all ships over 5,000 gross tons have had to register their emissions, which was already announced at the time as the first step for the sector to become part of the EU ETS.
+However, when the ETS is revised in 2026, it is expected that the figure will be lowered to 400 gross tons, which means another tightening of the rules to include many more and also smaller ships.
+In line with other countries and their shipping organizations, Danish Shipping supported the elements of the EU 2030 plan, Fit For 55, that relate to shipping.
+The discussion over the past ten years has largely been about who should set the climate rules for shipping. Whether it should be the International Maritime Organization alone or whether it makes sense for the EU to get involved.
+At large, the shipping industry sees EU climate initiatives such as the ETS as “regional legislation”. Even though the rules apply to all shipping companies that call at EU ports. The industry therefore hopes – and this also applies to Danish Shipping – that the IMO can adopt global rules this year.
+“Shipping is best regulated globally, and regional climate rules are a long-term challenge to competitiveness. The only cure for this is the member states’ clear support for a concrete solution in the IMO. An agreement on ship emission pricing and green fuel standards is expected in April and October this year,” says Bjarne Lof Henriksen.
+
+US ‘blacklists’ world’s largest shipowner and shipyard group in swipe at China (tradewinds)
+Chinese giants appears on Pentagon list, together with oil major CNOOC
+China Cosco Shipping, the world’s biggest shipowner, has been targeted by the US government for its alleged links to China’s army.
+The move came as Beijing sought to reassure markets after a rocky start to the year, following weak economic data and geopolitical uncertainty ahead of Donald Trump’s return to the White House on 20 January.
+State-owned Cosco appeared on a list of “military companies operating in the US” in a Federal Register filing.
+The classification was determined by the Pentagon.
+Media reports described this as a “blacklisting”, but the designation comes with no specific sanctions.
+Being on the list is, however, aimed at discouraging US firms from having dealings with the companies.
+Cosco shares fell as much as 4.4% in Hong Kong on Tuesday, more than the city’s benchmark stock index.
+Cosco companies were sanctioned by the US in 2019 for carrying Iranian oil, sending VLCC rates soaring, but those sanctions were lifted in 2020.
+UK shipbroker Clarksons lists Cosco with a vast fleet of 1,086 ships, well ahead of MSC Mediterranean Shipping Co in second place on 770.
+Cosco controls vessels in all major sectors, including VLCCs, VLOCs and ultra-large container ships.
+The US move highlights increased scrutiny of shipping and shipbuilding in China.
+Fearnley Securities analysts Fredrik Dybwad and Nils Thommesen said: “As we are sure that markets remember the 2019 sanctions on Cosco and its effects on the tanker market, we believe the effect from this blacklisting will be of lower magnitude for crude and dry bulk.
+“However, it adds to pressure and should contribute positively on the marginal for freight rates.”
+The duo believes the move could have a larger effect on container shipping.
+Cosco’s vessels may not be able to trade in US ports, they said.
+North American imports make up about 20% of global container volumes, with China accounting for 35% to 45% of the total.
+The transpacific trade is Cosco’s largest route measured in teu, the investment bank pointed out.
+It accounts for 28% of total trade volumes for Cosco Shipping Lines.
+“Clearly, [there is] a lot of uncertainty related to the blacklisting, but it highlights scrutiny from the US towards shipping companies which could positively benefit fleets of other companies in the period ahead,” the analysts said.
+Cosco has been contacted for comment.
+China State Shipbuilding Corp and China Shipbuilding Trading Co were also named by the US.
+Oil major China National Offshore Oil Corp (CNOOC) is on the list, as is shipowner Sinotrans & CSC Holdings, which has an extensive tanker and bulker fleet.
+CNOOC has two onshore shale oil and gas projects in the US, two deepwater projects and interests in several other exploration blocks in the US Gulf of Mexico, according to Bloomberg Intelligence.
+Rising tensions with Washington could cause the company to reassess its ownership of those assets, it said in a note late last month.
+The companies can appeal against the Pentagon’s designation.(Copyright)
+
+Cosco and CIMC put on US Defense Department sanctions list (LL)
+Sanctions likely to be seen as yet another escalation in the continued US-China power struggle, only days before Donald Trump is to assume office in the White House
+07 Jan 2025
+Key Chinese state-owned shipping firm Cosco and container manufacturer CIMC have been added to the US Defense Department’s sanctions list along with over 130 other Chinese companies for alleged military links, facing restrictions on US business dealings
+Cosco Shipping Holdings and Cosco Shipping Energy Transportation, dropped 3.3% and 1.6%, respectively in Hong Kong today.
+STATE-owned shipping conglomerate China Cosco Shipping Corp and container manufacturing giant China International Marine Containers (Group) have been placed on the US Department of Defense’s sanctions list for alleged links to the Chinese military.
+The purpose of the list, now containing a total of 134 companies, is to restrict their economic and technological interactions with the US and curb China’s military modernisation efforts.
+The list under Article 1260H of the National Defense Authorization Act 2021 (NDAA) is updated annually.
+Cosco Shipping and two of its subsidiaries, Cosco Shipping (North America) and Cosco Shipping Finance Co, as well as CIMC, were among dozens of other Chinese firms that were the latest batch sanctioned by the Defense Department.
+Other prominent Chinese companies designated this time include oil and gas major China National Offshore Oil Corporation, gaming firm Tencent and world’s number one battery producer CATL.
+They will face restrictions including loss of access to US government markets.
+Additionally, being labelled as “linked to the Chinese military” could potentially damage these companies’ reputations internationally, raising concerns among customers and partners. However, it will not directly impact their commercial operations, including trading with US companies.
+State shipbuilding behemoth China State Shipbuilding Corp, which was already put on the Defense Department’s list from previous sanctions, has not seen its business significantly affected amid a continued ordering boom, for example.
+Share prices of Cosco Shipping’s two most important listed companies, Cosco Shipping Holdings and Cosco Shipping Energy Transportation, dropped 3.3% and 1.6%, respectively in Hong Kong today. Their Shanghai-listed stocks fell relatively narrowly.
+CIMC’s Shenzhen and Hong Kong-listed shares dipped less than 1%.
+In response to being placed on the US Department of Defense’s sanctions list, Cosco Shipping said that it had noted the inclusion adding in a statement that the company and its subsidiaries "have consistently adhered to local laws and regulations, maintaining strict compliance in all international operations".
+"We remain committed to facilitating global trade and providing high-quality commercial shipping and logistics services to clients worldwide, including agricultural producers, manufacturers, energy firms, retailers, and exporters in the US," the statement continued. 
+Cosco Shipping emphasised that the company and none of its subsidiaries are “Chinese military companies”.
+The Chinese group said that it will engage with US authorities to clarify the matter, while reiterating that the designation does not impose sanctions or export controls. Cosco Shipping said its "global operations will continue uninterrupted".
+The development could be seen as yet another escalation in the tug-of-war between the two superpowers, as Donald Trump is about to move into the White House.
+Notably, a Cosco tanker subsidiary and one of its crew management units were sanctioned in 2019 by the US Office of Foreign Assets Control for alleged involvement in transporting Iranian oil during Trump’s first term. The tanker company’s sanctions were later revoked.
+Cosco Shipping is the world’s largest shipping company by fleet size, operating over 1,400 vessels globally. It controls the world’s biggest dry bulk and oil tanker fleets as well as the fourth largest container shipping fleet. The group is also a leading player in port operations and shipbuilding.
+The UK-based think tank, Council on Geostrategy, stated in a research report published last May that although Cosco Shipping operates in the civilian business sector, its extensive network of ports and logistics could potentially be utilised by the Chinese People’s Liberation Army Navy to expand its overseas presence.
+“Even though it does not have a network of military bases, the PLAN can count on replenishment support via Cosco at virtually every major port in the Indo-Pacific,” the report said.
+CIMC is the world’s top container manufacturer. Its business also includes road transportation vehicles, energy and chemical equipment, and marine engineering.
+Cosco Shipping and CIMC have been approached for comments.
+
+Chinese shipping giant Cosco fights its corner after shock US ‘blacklisting’ (tradewinds)
+State shipowner says it remains committed to carrying out global trade, including in the US
+Giant Chinese state shipowner China Cosco Shipping has reacted strongly to being classified as a Chinese military company by the US government.
+The shipowner appeared on a list drawn up by the Defense Department featuring firms with alleged links to the Chinese army.
+This is aimed at discouraging US companies from conducting business with the listed entities but is not a sanction in itself.
+Cosco said in a statement on Tuesday that it noted its inclusion on what has been called a blacklist, as well as those of Cosco Shipping (North America) and Cosco Shipping Finance Co.
+“We emphasise that none of the aforementioned companies are Chinese military companies,” the huge group added.
+“We will engage with US authorities to clarify this matter,” it said.
+Cosco further said: “This designation does not impose sanctions or export controls, and our global operations will continue uninterrupted.”
+The group also stressed it and its subsidiaries have consistently adhered to local laws and regulations, maintaining strict compliance in all international operations.
+“We remain committed to facilitating global trade and providing high-quality commercial shipping and logistics services to clients worldwide, including agricultural producers, manufacturers, energy firms, retailers and exporters in the US,” Cosco concluded.
+Cosco companies were sanctioned by the US in 2019 for carrying Iranian oil, sending VLCC rates soaring, but those sanctions were lifted in 2020.
+UK shipbroker Clarksons lists Cosco with a vast fleet of 1,086 ships, well ahead of MSC Mediterranean Shipping Company in second place on 770.
+Cosco controls vessels in all major sectors, including VLCCs, VLOCs and ultra-large container ships.
+The company’s shares fell as much as 4.4% in Hong Kong on Tuesday, more than the city’s benchmark stock index.
+Fearnley Securities said earlier on Tuesday that Cosco’s container ships may not be able to trade in US ports as a result of the move.
+China State Shipbuilding Corp and China Shipbuilding Trading Co were also named by the US.
+Oil major China National Offshore Oil Corp is on the list, as is shipowner Sinotrans & CSC Holdings, which has an extensive tanker and bulker fleet.(Copyright)
+
+China yet to respond officially to US military ‘blacklistings’ of state-owned shipping giants (tradewinds)
+Strong response expected from China’s Ministry of Foreign Affairs on Wednesday
+As of Wednesday morning, the Chinese government had not yet issued an official response to the US military designation of several state-owned enterprises, including shipping giant Cosco and leading shipbuilder CSSC.
+However, experts on Chinese affairs speculated that Beijing was preparing a robust response, expected to be delivered by Foreign Ministry spokesperson Guo Jiakun during his daily press conference later in the day.
+On Tuesday, Cosco, the world’s largest shipping company, and China State Shipbuilding Corp, one of the largest shipbuilding groups, appeared on a list of “military companies operating in the US” in a Federal Register filing.
+The US Defense Department’s latest blacklistings stretch further into China’s maritime industrial complex to include China International Marine Containers (Group), a government-controlled manufacturer, China Communications Construction Co, which regards itself as the world’s biggest builder of ports, and Aviation Industry Corp of China (AVIC), though its AVIC Leasing subsidiary was spared.
+The classification, issued by the Pentagon, does not equate to sanctions. Its purpose is to dissuade US companies from engaging with the designated entities, though it does not impose any requirement to cease business dealings with them.
+A swift response was immediately issued by Cosco, which said in a statement on Tuesday that it noted its inclusion on what has been called a blacklist, as well as those of Cosco Shipping (North America) and Cosco Shipping Finance Co.
+“We emphasise that none of the aforementioned companies are Chinese military companies,” Cosco added, noting that it remained “committed to facilitating global trade and providing high-quality commercial shipping and logistics services to clients worldwide”.
+Other exchange-listed Chinese companies on the Pentagon’s list kept silent on Wednesday morning, perhaps waiting for the Chinese government to first issue its response.
+When China’s foreign ministry responds, it is likely to take a strong stance. Under President Xi Jinping, China has embraced what is known as “Wolf Warrior” diplomacy — a strategy where top diplomats speak bluntly and assertively, unafraid to defend the nation’s interests when they believe it has been wronged.(Copyright)
+
+Pentagon’s label of Cosco as military firm signals geopolitics will keep rattling shipping (LL)
+Designation of Cosco as a ‘Chinese military company’ underscores escalating US-China tensions, raising concerns over potential disruptions to global shipping markets
+08 Jan 2025
+Cosco accounts for one-sixth of total US container imports from Asia, and the Ofac sanction during Trump’s first term on just part of its tanker fleet has once pushed VLCC rates to over $200,000 per day. Pentagon’s recent move signals geopolitical tensions will continue rattling the shipping sector
+THE US Department of Defense’s decision to put the world’s biggest shipowner Cosco Shipping on its “Chinese military companies” list has sent a shockwave across the industry. But the designation does not stop the state-owned giant from continuing its normal operations, for now.
+The main purpose of the list is to tag enterprises related to China’s military, providing a basis for potential sanctions by Washington further down the line.
+Clearly, there is still a long way to go before Cosco Shipping could be actually forced to exit the US, let alone the international market, a scenario that may never materialise.
+However, anxiety persists over potential future restrictions, as US-China competition heats up. With Donald Trump soon taking office, the president-elect known for his unpredictability adds further uncertainty even before the potential for a reciprocal Chinese response is considered. 
+China’s Foreign Ministry has condemned the US sanctions and vowed to defend its companies’ rights, but what that means in practice is not yet clear. 
+The US Defense Department’s move at the start of the new year is clearly not a good sign for Cosco Shipping and the dozens of other Chinese companies included on the list.
+Cosco Shipping operates over 1,400 vessels globally. It controls the world’s largest dry bulk and tanker fleets, as well as the fourth biggest container shipping fleet. The group is also a leading player in port operations and shipbuilding.
+Any constraints or bans on its business would invariably send big ripples across the global maritime industry.
+Freight market impact
+Mostly knee-jerk for now, concerns have already emerged over the company’s ability to call at US ports or carry American cargo, should the Trump government opt to escalate restrictions in future.
+Cosco Shipping currently accounts for 16.5% of total US container imports from Asia, according to Hua Joo Tan, co-founder of liner shipping research firm Linerlytica.
+“Restricting Cosco’s access to the US will create a substantial capacity shortage in the market and lead to significantly higher freight prices in the short run until this capacity can be replaced,” he told Lloyd’s List.
+Even just the Defense Department designation itself is enough to raise eyebrows among customers and partners, prompting them to at least exercise more caution regarding future dealings.
+Negotiations between transpacific shippers and carriers over freight contracts have already begun and will continue through May. “Whether the designation will have an impact is worth watching,” said one Chinese analyst who requested anonymity.
+In the tanker market, Cosco Shipping owns and controls 156 vessels including over 50 very large crude carriers.
+It is hard to forget how VLCC rates skyrocketed past $200,000 per day in 2019, after Cosco Shipping Tanker (Dalian) was placed on the US Office of Foreign Assets Control’s SDN list and forced to stop operations, although this sanction only lasted a few months.
+The subsidiary, which owned 43 tankers including 26 VLCCs, was accused of shipping Iranian oil during Trump’s first term.
+“Therefore, potential activation of sanctions against Cosco in the imminent future will likely affect freight markets positively, and not only in the tanker market, as Cosco is a shipping giant active in every shipping industry and market,” said Xclusiv Shipbrokers analyst Dimitris Roumeliotis.
+Investor reactions
+For now though, investors do not seem overly worried about Cosco Shipping’s prospects.
+Share prices of its key listed firms have steadied today after dipping on Tuesday. Shanghai and Hong Kong-listed oil and gas shipping unit Cosco Shipping Energy Transport (CSET) has even surged 9% and 11% respectively in the two markets.
+The rise follows its US-listed tanker peers also jumping, amid news that the port group in China’s important refining hub Shandong province issued a ban on serving US-sanctioned vessels.
+“This week, the response from China seems positive, with the main import-hub Shandong seemingly looking to ban OFAC listed ships from entering their port,” Pareto Securities said in a January 8 research note.
+“Should Russia-related ships also end up on that list and face the same response from Beijing — we could see demand for 2-3mmbd of ‘clean’ crude imports to China — possibly triggering an instant demand for 60 — 90x ‘legit’ VLCC equivalents; a 5%-8%-point boost to fleet utilization.”
+Earlier this week, media reports said the Biden administration was planning to sanction 100 more tankers involved in smuggling Russian oil.
+The CSET jump reflects investor hopes of sanctioned fleets exiting mainstream markets, as well as their seeming lack of concern over the Defense Department designation itself, the Chinese analyst said. “Investors are not sensitive to this partly because Cosco had been on the SDN list before.”
+In any case, these sudden events make predicting markets increasingly difficult, said Roumeliotis.
+“2025 began with many new ‘wildcards,’ and if we add Trump’s latest statements targeting Canada, Panama, and Greenland, we understand that any attempt to predict the markets is completely meaningless.”
+
+Blacklisting of giant Chinese shipyards may backfire on US shipping (tradewinds)
+New shipyards may emerge and rival shipbuilders are set to benefit from CSSC blacklisting
+The blacklisting of the world’s largest yard group, China State Shipbuilding Corp (CSSC), and some of its rivals has surprised the shipbuilding community and raised concerns that it could raise costs for US shipping.
+CSSC, China Shipbuilding Trading Co (CSTC) and Guangzhou Wenchong Shipyard were singled out by the US Department of Defense for alleged links to the Chinese military, along with giant Chinese shipowner Cosco.
+The companies have not been sanctioned, with the initiative designed to discourage US companies from conducting business with the listed entities.
+Multiple shipbuilding players told TradeWinds they believe there will be little impact on CSSC’s commercial shipbuilding activity, although there could be wider consequences for the wider shipping industry over time.
+One source interpreted that even if CSSC, CSTC and Wenchong were sanctioned, the only impact would be to block the purchase of “critical” equipment from any US company.
+“But shipbuilding companies in China including shipyards under the control of CSSC do not buy equipment from the US,” he said.
+Shipbuilding players are baffled why Guangzhou Wenchong has been singled out when there are more than 10 shipyards that come under the control of CSSC.
+Several of them are also engaged in building military and navy vessels.
+One shipowning company with newbuildings on order at CSSC’s shipyards said it was not too worried for now.
+It said legally the moves did not affect shipbuilding contracts but added that it was monitoring the impact of the actions, especially the ripple effects, with corporates taking preemptive actions.
+The US action on CSSC sparked a spike in the share price of South Korean shipbuilders and China’s privately owned Yangzijiang Shipbuilding.
+HD Hyundai Heavy Industries saw its share price shoot up by more than 5% to KRW 304,000 ($208), while Singapore-listed Yangzijiang rose more than 3% and reached an all-time high of SGD 3.07 ($2.24).
+Banchero Costa analyst Ralph Leszczynski said restrictions of this kind tend to end up being bullish for freight rates and ship values and create inefficiencies.
+He said if soybeans from the US can only be carried by Japanese or South Korean-built bulk carriers, freight rates would skyrocket to $100,000 or $200,000 per day.
+“I find it hard to believe that they would end up targeting all vessels ‘built by CSSC yards’, as the majority of currently trading vessels of any type are built by them,” said Leszczynski.
+He added that such a move would result in a huge increase in the price spread between South Korean and Chinese-built vessels.
+He said: “Some small family-owned shipowners would be happy to continue ordering at CSSC shipyards and have lower breakevens, while US owners will be forced to bid for scarce slots in South Korea.”
+Leszczynski thinks if shipping companies shun building ships at CSSC shipyards, it would create another two-tiered market in the shipping industry akin to the shadow fleet that is serving Russian trades.
+The Dubai-based shipping analyst thinks the US action may easily backfire on US shipowners and exporters if it drives them to higher costs than the rest of the market. This is especially true when compared to Brazilian soybeans, which could still be easily carried on Chinese ships.
+“This would drive up inflation in the US if only selected container ships are allowed to import containerised goods into the USA,” he added.
+“With the changes in the playing field, suddenly an order at a CSSC shipyard could be a hot potato while those holding orders at South Korean yards are winners as those slots are now suddenly worth more.
+“If this plays out like that, it also opens a window of opportunity for ‘something new’ like Vietnamese yards or Turkish yards or Indian yards, given the limited scope for South Korea and Japan to expand their shipbuilding capacity.”(Copyright)
+
+Cosco ‘blacklisting’ in US fuels fever for tanker market rally (tradewinds)
+In 2019, US sanctions saw VLCC rates top $200,000 per day
+Tanker markets are bracing themselves for what could be a huge jump in rates following the White House’s broadside against China on Monday.
+The anticipation comes after the US Department of Defense designated the world’s largest shipowner, Cosco, as a Chinese military company.
+While Cosco has not been sanctioned, the move evokes fond memories for tanker players of a previous US sanctioning of the Chinese group’s main crude tanker businesses.
+That action was accompanied by a rapid explosion in the VLCC market, analysts recalled today.
+Omar Nokta, a veteran analyst at investment bank Jefferies, said: “Cosco is a major VLCC player, ranking as the second-largest owner in the sector with 45 VLCCs on the water, equal to 5% of the current fleet.
+“Should market participants shun these ships, as they did in 2019 when the US formally sanctioned Cosco for several months, tanker rates would likely see significant strength.”
+Clarksons on Tuesday placed fleet weighted average VLCC rates at $24,800 per day on Tuesday, a rise of 1% from Monday.
+But the broker’s assessment for the US Gulf to China route fell 7.6% day on day to $22,600 per day, the only drop in the three routes Clarksons assesses.
+“The year has begun on the same subdued note as last year ended,” analyst Frode Morkedal said.
+The US designation is not the same as the economic sanctions levied by the Treasury but is simply aimed at discouraging US businesses from working with the company.
+Morkedal pointed out that Cosco came under fire in September 2019, when two Cosco Shipping Energy Transportation subsidiaries were hit with sanctions for alleged dealings with Iran.
+The move sent rates skyward, with the Baltic Exchange’s VLCC time-charter equivalent assessment jumping nearly $10,000 the next day to $27,028 per day, before a massive climb in early October saw rates hit $240,735 per day.
+The sanctions pushed charterers to begin shunning all Cosco-linked vessels for fear of being exposed to legal ramifications in the US.
+Rates would fall back below $100,000 per day in late October and find more stable footing in the $60,000 per day to $80,000 per day range through the rest of the year, according to Baltic Exchange figures.
+Jumps were also seen in the suezmax segment following the sanctions when rates hit highs of $138,806 per day in 2019.
+But, like VLCCs, the market did not move massively on Tuesday.
+Clarksons’ suezmax fleet weighted average fell 2.8% to $26,200 per day on Monday, with the West Africa to Europe route falling by nearly 5% to $21,600 per day.(Copyright)
+
+The week in newbuildings: Vietnam’s Asia Pacific Shipping adds LRs to orderbook （LL）
+Asia Pacific Shipping has ordered 10 long range two tankers and a pair of chemical tankers from Chinese shipyards
+06 Jan 2025
+Newbuilding contracts for one containership, two bulk carriers, a pair of general cargoships, five gas carriers and 12 tankers arranged in past two weeks
+PRIVATELY owned Vietnamese shipowner Asia Pacific Shipping is reported by brokers to have ordered a series of long range two tankers and chemical tankers at three Chinese shipyards.
+The Hanoi-headquartered company, which was founded in 2021 as primarily a dry cargo vessel operator, has contracted Shanghai Waigaoqiao Shipbuilding and Dalian Shipbuilding Industry to build two LR2s and eight LR2s respectively.
+The scrubber-fitted, 115,000 dwt, ships are set to be delivered in 2027 and 2028 and have an estimated price tag of $66m per ship.
+Meanwhile, the same shipowner has added two IMO 2-class chemical tankers at Wuhu Shipyard. The 25,900 dwt vessels are due for delivery in 2028.
+The orders add to three vessels of the same type ordered by Asia Pacific Shipping at Wuhu Shipyard last year. All five vessels will feature stainless steel cargo tanks.
+According to Lloyd’s List Intelligence data, Asia Pacific Shipping operates three liquefied petroleum gas carriers, 15 tankers and 17 dry cargo carriers. All ships were purchased secondhand.
+The company ordered four medium-range tanker newbuildings in 2024, with South Korea’s K Shipbuilding and China’s Guangzhou Shipyard International building two ships each with delivery booked for 2026 and 2027.
+Other significant orders recorded in the past two weeks included three very large ethane carriers that were contracted by an undisclosed shipowner at South Korea’s Samsung Heavy Industries.
+The order is valued at a combined Won742bn ($502m), according to the shipyard with delivery booked for 2028
+
+The world’s largest pile-driving vessel delivered by ZPMC (seatrade)
+A Chinese developed pile-driving vessel, the largest of its kind, has been delivered in Jiangsu province.
+January 7, 2025
+The delivery of the world’s largest pile driving vessel is seen as marking a milestone for China’s marine engineering equipment manufacturing industry.
+The vessel Erhang Changqing features the world's highest derrick at the stern, with the largest piling capacity and strongest resistance to wind and waves, which is also designed to be more environmentally friendly and intelligent comparing with the traditional piling vessels.
+The vessel, built by Shanghai Zhenhua Heavy Industries (ZPMC), measures 130.5 metres in length, 40.8 metres beam, and 8.4 metres in depth, equipped with a 150-meter-high derrick, capable of handling massive pile foundations weighing up to 700 tonnes with a diameter of seven meters.
+According to ZPMC a technological breakthrough on board the vessel is the critical component of an oil cylinder, which is fully self-developed and weighs 385 tonnes, with a nearly two-meter diameter and a world record-breaking length of 28 metres. The oil cylinder is the heaviest and tallest in the world, as tall as a 10-story building.
+The vessel's advanced position system can also ensures incredible precision during the operation.
+
+Shanghai Waigaoqiao Shipbuilding ushers in 2025 with first ship delivery (offshore energy)
+January 6, 2025
+Chinese shipbuilder Shanghai Waigaoqiao Shipbuilding, part of China State Shipbuilding Corporation (CSSC), has delivered Seascout, a 114,000 dwt tanker newbuilding, to Greek shipping company Thenamaris.
+Courtesy of Shanghai Waigaoqiao Shipbuilding
+The Seascout has been described as the latest generation of Aframax product tankers independently developed and designed by Waigaoqiao Shipbuilding.
+The long-range 2 (LR2) tanker is equipped with hydrodynamic energy-saving ducts, vortex-eliminating fins, and a green power system which significantly improves the comprehensive hydrodynamic performance and energy efficiency level.
+In particular, the vessel has been verified to meet the third stage of the Energy Efficiency Design Index (EEDI) standard, the Tier III emission requirements of the International Maritime Organization (IMO), as well as the latest sulfur oxide emission requirements, which makes the vessel a green ship combining environmental protection, energy saving, safety, and economy.
+Flying the flag of Malta, the Thenamaris-controlled vessel features a length of 250 meters and a width of 44 meters.
+With the delivery of the Seascout, Waigaoqiao Shipbuilding ushered in the busy January 2025, when many new vessels were completed and delivered one after another.
+Shanghai Waigaoqiao Shipbuilding
+Courtesy of Shanghai Waigaoqiao Shipbuilding
+According to statistics, Waigaoqiao Shipbuilding has so far delivered a total of nearly 60 Aframax product tankers, with more than 20 orders in hand.
+This year, the company has more diverse ship types under construction. According to the annual plan, the company is to deliver 20+ vessels in bathes throughout the year. These include 8,600 CEU LNG dual-fuel pure car, truck carriers (PCTCs), 7,000 TEU medium-sized containerships, and 114,000 dwt Aframax product tankers.
+In addition, the construction has begun on a sixth 2.3 million barrel floating production storage and offloading (FPSO) unit, a 10,800 CEU dual-fuel PCTC and 158,000-ton Suezmax tankers.
+What is more, the second locally made large cruise ship will celebrate key construction milestones this year. To remind, the first large cruise ship built in China was floated out at Shanghai Waigaoqiao Shipbuilding shipyard in late 2021.
+
+Kexim pledges $8.2bn to strengthen South Korean shipbuilding (LL)
+South Korean policy bank has raised its 2025 ship financing budget by Won1trn with a focus on greener and higher-value-added ships
+07 Jan 2025
+Budget increase driven by expectations of potential co-operation with the US and India, because both countries aim to enhance their maritime competitiveness using South Korea’s advanced shipbuilding technology
+Yoon: Amid fierce competition among South Korean, Chinese and Japanese shipbuilders, it is crucial to maintain a technological edge.
+THE chairman of the Export-Import Bank of Korea, Yoon Hee-Sung, has announced plans to increase ship financing to Won12trn ($8.2bn) in 2025 to solidify South Korea’s leadership in global shipbuilding amid rising demand for its vessels.
+The budget for this year is Won1trn higher than in 2024.
+In a statement, Kexim said, “With growing interest in South Korea’s shipbuilding industry from the US and India, we will actively support ship financing to help domestic builders secure orders and expand their maintenance, repair and operation (MRO) businesses.”
+US President-elect Donald Trump has reportedly called for South Korea’s assistance in revitalising the US shipbuilding industry.
+Similarly, India’s Modi government is exploring partnerships with South Korea, unveiling a road map to build 1,000 new vessels. A high-level Indian delegation visited HD Hyundai Heavy Industries, Samsung Heavy Industries and Hanwha Ocean in late 2024 to discuss potential collaborations.
+Speaking at the naming ceremony of two new dual-fuel LPG carriers for Belgium’s Exmar at HD Hyundai Mipo in Ulsan on January 6, Yoon emphasised the importance of innovation.
+“By focusing on greener ships and high-value vessels, we will do our best to solidify South Korea’s status as the global leader in shipbuilding and overcome the competition,” he said.
+Yoon’s visit also highlighted strengthening ties with Exmar, which has ordered the world's first ammonia dual-fuel ships from a South Korean shipyard.
+Exmar’s six-vessel order includes two dual-fuel LPG carriers, Champagny and Courchevel, set for delivery in January and April this year, and four ammonia dual-fuel vessels scheduled for 2026-2027. The total cost of the six ships is $4.7bn, with Kexim providing $1.7bn in financial support.
+The chairman stressed the need for continuous innovation. “Amid fierce competition among South Korean, Chinese, and Japanese shipbuilders, it is crucial to maintain a technological edge, develop new technologies, and dominate the market with high-value and green solutions,” Yoon said.
+Kexim plans to continue promoting South Korea’s shipbuilding capabilities to important global shipowners while offering strategic financial support for green fuel and high-value-added vessels. This strategy is expected to enhance the competitiveness of domestic shipbuilders and secure their position in the global market.
+In 2024, Kexim provided about Won7.2trn in refund guarantees to local shipyards, helping them secure newbuilding orders. Additionally, Won3.1trn in shipbuilding financing was issued during the same period, playing a key role in supporting the financial turnaround of domestic players.
+
+Containership newbuilding orderbook reaches record high （LL）
+More than 90% of orderbook box capacity is provided by ships of above 8,000 teu
+08 Jan 2025
+Containership newbuildings with a combined capacity of 4.4m teu were contracted in 2024 to bring the total orderbook for boxships to a record 8.3m teu
+Containership orders placed in 2024 were dominated by larger tonnage.
+THE orderbook for containership newbuildings has reached an all-time record following the contracting of the second-highest volume of new ships during 2024.
+“At the end of 2024, the containership orderbook was 8.3m teu, a new record compared with the previous high of 7.8m teu in early 2023,” said Niels Rasmussen, chief shipping analyst at BIMCO.
+A combined 4.4m teu of boxship capacity was ordered in 2024, second only to the record 4.5m teu of slot capacity contracted during 2021, according to Clarksons data.   
+The orderbook represents almost 27% of the combined 31m teu capacity of the existing fleet in service.          
+Rasmussen said the orderbook today reached its highest-ever level on record despite the delivery of 2.9m teu of fleet capacity during 2024.
+Some 92% of orderbook capacity is provided by vessels of 8,000 teu and above with the largest segment being for neo-panamax units of between 12,000 teu and 17,000 teu. This segment makes up 46% of orderbook capacity, according to Rasmussen’s analysis.
+“Shipyards in China have benefited the most from the past four years’ contracting boom and hold 72% of the orderbook’s 8.3m teu, while South Korean and Japanese shipyards hold 22% and 5% respectively,” ssid the analyst who added that container line operators control 79% of orderbook capacity, significantly higher than the 61% that they control of the existing fleet. 
+“Having already increased from 56% at the beginning of 2019, liner operators’ share of fleet capacity is therefore set to continue growing in the coming years,” argues Rasmussen.
+Further containership orders are understood to be in the pipeline.
+Taiwan-based Yang Ming disclosed in December it had imminent plans to order 13 containerships in the 8,000 teu and 13,000 teu segments to replace its oldest vessels. 
+An average of 1.9m teu of newbuilding capacity is set to be delivered each year between 2025-2028 with deliveries expected to peak in 2027, when some 2.2m teu will enter service.
+
+Container shipping market outlook for 2025 (seatrade)
+Houthi attacks on ships in the Red Sea and diversions via the Cape of Good Hope resulted in a much stronger container shipping market than expected last year, but will this be sustained in 2025?
+January 7, 2025
+In the second part of our 2025 shipping market outlook series, we are focusing on the container sector with Maritime Strategies International (MSI) analyst Daniel Richards.
+Speaking to the Seatrade Maritime Podcast Richards sees a market this is being sustained by disruptions at least through the first half of the year.
+You can listen to the full interview as a podcast in the player above
+Is the market starting to normalise as we move into 2025?
+Richards says 2024 was a surprising year and far different from what was expected 12 months earlier. However, there is a sense that markets have calmed down compared to start of 2024, and freight markets have also cooled since the summer of last year but remain much higher than they were 12 months earlier. Rates for a vessel going round the Cape of Good Hope from Asia to North Europe are $4,000 -  $5,000 per forty foot box compared to $1,500 - $2,000 prior to the Houthi attacks.
+“So, it does remain a much more profitable environment, the line of operators than was the case 12 months ago,” Richards says.
+There are also a number of risks and uncertainties in 2025. MSI does not expect Houthi attacks on shipping to end this year or that liner companies will be confident of returning to the Suez Canal. There is also the possibility of US East Coast ports strike in January, and the Trump factor. “There are definitely new forms of disruption on the horizon and it isn't a market that's yet fully back to normal.”
+Can Cape of Good Hope diversions soak up new capacity set to be delivered in 2025?
+“It will certainly help and without the diversions, the industry would clearly be in a very different situation today,” Richards says.
+MSI expects the rate of fleet growth to slow in 2025 with 6% capacity growth this year compared to 10.5% in 2024, and this will slow further to 3% in 2026. “That's still a lot of tonnage to absorb, and a lot of big ships to absorb in particular.” Given the volume of new tonnage coming into the market Cape of Good Hope diversions will not sustain the market indefinitely. However, Richards believes that diversions will put a floor on the market that is higher than it was 12 months earlier.
+Trump tariff plans, US port strike threat, changes in alliance structures – how does this all play out in 2025?
+“I think for the moment, this combination of factors is supporting the market,” says Richards. A move up in spot rates that started in Q4 2024 is expected to continue through to Chinese New Year at the end of January.
+“What we have seen is that volumes moving into the US have been notably strong for quite some time now.” This has in part been related to shippers moving cargo ahead of possible port strike in January, and now ahead of increased tariffs from the incoming Trump administration, and for the time being volumes remain relatively healthy.
+“We think that on a trade basis, the level of trade growth we've seen in 2024, which is like to be around 6% year over year in total, that's unlikely to be maintained next year or in 2025, but overall trade growth should remain relatively healthy. So, I think these disruptions for the moment are going to keep freight rates relatively elevated,” Richards says.
+New alliances with both the Gemini Cooperation and the Premier Alliance set to go into operation could lead to some softening of freight rates if members are keen to retain customers and are concerned over market share. “As these new alliances are launch, they're a bit more differentiated in terms of the structure and the service offerings they're providing with customers,” Richards notes.
+The Gemini Cooperation is focused on a hub and spoke network and schedule reliability, while the Premier Alliance, Ocean Alliance, and MSC on its own a more focused on point-to-point offerings. “That's probably a level of differentiation that hasn't been seen for quite some time.”
+So, a strong start of the year and then the latter half will depend on how certain other things play out?
+“Yes, definitely. and we don't know for instance what Trump will actually do with tariffs - this is a huge level of uncertainty. What he said he might do on the campaign trail is not what he's initially promised to do via social media,” Richards comments.
+A stated 25% tariff on Canadian and Mexican goods would not be too relevant for container shipping while a 10% uplift in tariffs on Chinese goods may not be as consequential as some expect.
+“Assuming, of course, Trump goes ahead with this, he may change his mind. He might be using these threatened tariffs as a way to extract concessions from trading partners”
+It also remains unclear over what timeframe tariffs will be introduced, Trump has claimed he will do it from day one of the Presidency via an Executive Order, however, this is an untested route.
+
+Dry bulk shipping market outlook for 2025 (seatrade)
+Dry bulk shipping overall enjoyed a better year than expected in 2024, however Q4 saw a sharp dip in market fortunes, so where are we headed in 2025?
+January 8, 2025
+In the third part of our shipping market outlook series, we are focusing on the dry bulk sector with Will Fray, a Director of Maritime Strategies International (MSI).  
+Speaking to the Seatrade Maritime Podcast Fray says 2024 was actually a very positive year for dry bulk shipping despite the dip in fortunes in the final months, and there were two factors supporting the market.
+You can listen to the full interview as a podcast in the player above
+The two factors supporting the market were China’s stockpiling of iron ore and coal, and inefficiencies which included both diversions from the Suez Canal and the Red Sea, and in the earlier part of the year restrictions on the Panama Canal due to drought conditions experienced in 2023.
+“So, these factors really helped the dry bulk market during a period where actually the underlying economic fundamentals of trade and in particular for China, which is the key support for dry bulk, were really quite weak,” Fray explains.
+While China was underperforming, particularly in the construction sector, stockpiling drove much of the growth in dry bulk demand. “There was growth of 165 million tonnes of cargo in 2024 estimated by MSI, whereas China's stocks of coal increased by 100 million tonnes and iron ore by 30 million tonnes. So, these significant imports then by China are partly used to build up those stockpiles in the face of very weak underlying consumption.”
+However, while Chinese stockpiling had driven demand towards the end of 2024 significant deliveries of ships – some 33 million dwt across the year – saw supply absorbing the demand growth.
+Dry bulk shipping demand and supply in 2025
+“Looking through to 2025 then, is this kind of supply growth then going to start to impact the market through 2025? This is where we are getting slightly more cautious,” Fray says.
+He says there is little suggest an overall recovery of the Chinese economy and inefficiencies such as Cape of Good Hope rerouting are already baked into the market. “The market's going to struggle to absorb the 36 million deadweight of new ships that are scheduled to be delivered in 2025.”
+MSI’s modelling shows that 240 million tonnes of incremental cargo demand would be needed in 2025 to absorb all the new ships delivered. “I think that’s a really tall order for the dry bulk sector,” he states.
+Will Chinese economic stimulus measures help fill the gap?
+Fray does see the possibility of major stimulus measures by China in 2025 that could help underlying steel demand but also points to changes in the overall Chinese economy. MSI makes the point that the structure of Chinese trade and economy is changing and with an urbanisation rate increasing towards 70 – 80%, on a par with developed economies, they are not expecting stimulus with a broad-brush stroke effect but instead a more targeted approach.
+The impact of tariffs from the new Trump administration
+“The US Is not a big driver of dry bulk imports, it's really about the potential retaliatory tariffs by its trading partners,” says Fray.
+The market most impacted previously was China pulled back on imports soybeans from the US and this was seen in 2018. “But the fact is that this time around we don't think China will take such dramatic measures against US soybeans exports into China because they don't have the same conditions they had before.”
+Will owners continue ordering new ships in 2025?
+Fray notes that 2024’s dry bulk newbuild ordering was characterised by a small number of larger owners ordering large amounts of tonnage. If 2025 sees a softening dry bulk market it’s going to be difficult to justify ordering more new tonnage.
+With an orderbook that is less than 10% of the total fleet in terms of tonnage that would have traditionally made the sector attractive to newbuilding investment. But with falling demand growth Fray would not describe the orderbook as low.
+“Overall, it certainly is relatively positive to the market to have an order book of that size, it's not a big threat,” Fray says. “If there is low ordering in 2025 then perhaps it sets the foundations for some market recovery or prevents a long-term collapse in dry bulk market.”
+
+China’s first domestic ammonia bunkering operation completed (offshore energy)
+January 3, 2025
+China Shipping & Sinopec Suppliers, a bunker trading company backed by Sinopec and COSCO Shipping, has completed China’s first-ever ammonia bunkering operation.
+The bunkering operation involved refueling ammonia-powered tugboat Yuantuo 1 which was developed as part of COSCO Shipping Heavy Industry’s project “R&D and Demonstration Application of Ammonia-powered Dual-fuel Engine and Supply System”.
+The milestone truck-to-ship operation was conducted on December 24, 2024, at Dalian COSCO Shipping Heavy Industry which has built the demonstration tugboat.
+“The successful bunkering has effectively tested the integrity and efficiency of the company’s bunkering equipment system, gathered valuable knowledge and experience for the deployment of ammonia fuel in large vessels,” COSCO Shipping said in a brief social media update.
+On December 24, China Shipping & Sinopec Suppliers refueled the marine ammonia-powered tugboat “Yuantuo 1”with a power output of 5500HP, the first time marine ammonia fuel has ever been bunkered in China. pic.twitter.com/PoVQicVAHD
+— COSCO SHIPPING (@COSCOSHIPPING) January 3, 2025
+Yunatuo 1 is China’s first ammonia/diesel dual-fuel-powered azimuth-stern drive (ASD) tug with a power output of 5500HP.
+The 39-meter-long vessel is equipped with two C-type liquid ammonia storage tanks, an ammonia-diesel dual-fuel engine developed by Dalian CRRC Diesel Engine Co., and an ammonia fuel supply system by COSCO Shipping Heavy Industry Technology (Weihai) Co.
+The ammonia-fueled vessel and ammonia supply system designs were awarded approvals in principle (AiPs) from classification societies ABS  and CCS.
+As the shipping industry continues exploring ammonia as a marine fuel, several bunkering developments and milestones were reached last year.
+In March 2024, Australia’s green energy firm Fortescue conducted what was described as the world’s first ammonia bunkering using Fortescue Green Pioneer in the Port of Singapore.
+During the summer of 2024, Japanese companies JERA and NYK Line fueled the tugboat which was converted from LNG to an ammonia-powered engine in the “world’s first” truck-to-ship bunkering of ammonia and classification society American Bureau of Shipping (ABS) issued the maritime industry’s first guidance focused on ammonia bunkering.
+Approval for the construction of the world’s first ammonia bunkering facility at Fjord Base in Florø, planned by Yara Clean Ammonia, Azane, and Fjord Base was also granted last year.
+
+Scrubber savings have reached USD 15.7bn (shippingwatch)
+The five-year anniversary of the scrubber requirement is a reminder that environmental measures can provide financial benefits while lowering the impact on the environment, Sea-Intelligence says. 
+7 January 2025at 11:08
+The proportion of container ships equipped with scrubbers has now exceeded 40%, reports Sea-Intelligence in its latest report, which examines the impact of the five-year scrubber requirement.
+The IMO requirements came into force in early 2020 and marked a turning point in shipping. 
+The rules, which require either the use of low-sulfur fuel or the installation of scrubbers to clean ships’ exhaust gases of sulfur, have had a significant impact on fuel savings over the years.
+Since the requirement was introduced in 2020, shipping companies have saved a total of USD 15.7bn by using scrubbers, according to Sea-Intelligence.
+In 2024 alone, the savings have amounted to USD 3.3bn, with the second half of the year in particular yielding daily savings ranging between USD 1.2 and USD 1.4m. 
+The reason why shipping companies can save large sums of money on bunker consumption is that scrubber technology makes it possible to fill the cheap heavy fuel with a higher sulphur content into the ship’s tanks instead of the more expensive low-sulphur fuel.
+However, the development must be compared to the freight volumes over the past year. 
+Data from Container Trade Statistics shows that from 2020 to 2024, container ships have transported a total of 877 million teu – assuming that freight in November and December 2024 continues the pattern observed in the first ten months of the year. 
+If the projection holds true, the cumulative savings would be equivalent to almost USD 18 per teu over a five-year period.
+Although USD 15.7bn is a significant sum, its impact on the overall freight rate level is marginal, as the savings per teu are relatively modest. 
+It shows that while scrubber technology has contributed to cost savings for shipping companies, it has not dramatically altered overall freight rates during the turbulent period marked by COVID-19, the Red Sea crisis and war in Ukraine. 
+According to the analysis, the figures remind us that effective environmental measures such as scrubbers can provide economic benefits while ensuring compliance with strict environmental regulations. 
+This emphasizes the importance of innovation and investment in technology that can drive both economic and sustainable progress in the shipping industry, Sea-Intelligence writes.
+
+Rising sea levels threaten 13 of world’s most important tanker ports (tradewinds)
+Increase of just a metre will seriously damage major terminals, scientists claim
+Rising sea levels threaten to overwhelm 13 of the world’s most important tanker ports, a new report has warned.
+An increase of just one metre would cause serious damage to terminals, according to the International Cryosphere Climate Initiative (ICCI).
+Its research noted the “irony” of climate change impinging on a sector responsible for a huge carbon output from burning fossil fuels.
+The major Saudi Arabian ports of Ras Tanura and Yanbu are particularly vulnerable in their low-lying positions, analysis showed.
+The Saudi Aramco-owned terminals account for 98% of the producer’s exports.
+Data from Climate Central and Google Maps was used to demonstrate that jetties, oil storage facilities, refineries and other infrastructure would be damaged.
+The ICCI said these terminals shipped out $214bn of oil in 2023.
+Also on the list are Houston and Galveston in the US, the world’s biggest oil producer.
+Singapore, the United Arab Emirates and China also feature on the list.
+Rotterdam in the Netherlands and Ust-Luga in Russia are also at risk, the research suggests.
+The 13 ports handled about 20% of global exports in 2023.
+The Guardian newspaper reported that a rise of one metre could come as early as 2070 if ice sheet collapses continue at their current rate.
+ICCI director Pam Pearson told the newspaper: “It’s ironic these oil tanker ports are below one metre of sea level rise and need to have their eyes on these potentially higher rates of sea level rise, which themselves come from continued fossil fuel use.”
+She argued government and corporate short-term interests meant the issue was being overlooked.
+“Basic information” does not seem to have permeated the consciousness of governments, she said.
+The ICCI said moving to renewable energy is vital to halt global warming.(Copyright)
+
+Scrubber water pollution ‘orders of magnitude’ below regulatory limits (LL)
+Study emphasises need for holistic assessment of decarbonisation options
+07 Jan 2025
+Pollution in scrubber washwater was found to be far below US and EU limits, a study by Georgia Tech, MIT and Oldendorff has found
+View of the Grimaldi Lines funnel and scrubber on the cargoship Eurocargo Bari in  July 2022
+Source: Maritime Photographic / Alamy Stock Photo
+The scrubber pollution study challenges the assumption that ‘end-of-pipe’ [approaches] are always inferior to ‘start-of-pipe’ ones.
+A FIRST-of-its-kind study on scrubber pollution has cast the technology in a better light, ahead of International Maritime Organization talks on scrubbers’ environmental footprint.
+The Georgia Institute of Technology, Massachusetts Institute of Technology and shipowner Oldendorff Carriers measured pollutants from heavy fuel oil (containing 3% sulphur) with a scrubber against marine gasoil (0.1% sulphur) and very low sulphur fuel oil (0.5% sulphur).
+“All the analysed parameters in scrubber washwater were significantly below the IMO thresholds,” Liberia said in an IMO submission presenting the study, which is being peer reviewed and due to be published within the next few months. 
+Scrubbers, also called exhaust gas cleaning systems, wash sulphur from HFO, letting shipowners use the cheaper fuel. Most choose this option, with more than 4,800 ships fitted with scrubbers in 2023, from under 800 in 2018.
+The IMO has heard concerns that acidic washwater containing heavy metals and other pollutants could threaten marine ecosystems. But there is no conclusive scientific evidence of this yet in realistic seawater conditions and concentrations, the study said.
+It found no difference in CO2 emissions before and after the scrubber, with minimal variation between the three fuels.
+Carbon monoxide (CO) emissions were reduced by about 50% after use of a scrubber, being 30% lower than those of VLSFO and MGO. Sulphur dioxide (SO2) emissions were down 97%, being close to those of MGO and 80% lower than those of VLSFO. Nitrogen oxide (NOx) was reduced by 20%, almost equal to MGO and 12% lower than VLSFO.
+The scrubber cut emissions of particulate matter (PM) by 30%, but these were still almost twice as high compared with VLSFO and over three times higher than MGO.
+“It can be concluded that, if PM abatement options are adopted, HFO with a scrubber can be considered equal to the use of MGO, while outperforming VLSFO in several instances from a well-to-wake perspective,” Liberia’s submission said.
+“Overall, the presented study challenges the assumption that ‘end-of-pipe’ [approaches] are always inferior to ‘start-of-pipe’ ones, emphasising the need for holistic lifecycle assessment approaches to properly assess alternative marine fuel options and emission abatement technologies, avoiding perverse incentives and expediting maritime decarbonisation.”
+The study found washwater emissions of nitrogen and phosphorus were far below even the strictest EU and US discharge limits for urban wastewater treatment plants. It said scrubbers posed no risk of eutrophication, the nutrient build-up in water that causes algal blooms.
+Levels of other pollutants were found to be “orders of magnitude” below the relevant US and EU limits on industrial effluent plants, even when diluted 1,000-fold, “suggesting no likely adverse impacts on receiving water bodies and ecosystems”.
+But more data was needed on scrubber discharges over longer periods and under various conditions to assess their long-term effluent toxicity, the study said.
+
+APAC gas and LNG contracting to stay high in 2025 (LL)
+Trump tariffs could prompt Chinese gas buyers to look for other sellers
+08 Jan 2025
+Middle Eastern sellers will offer strong competition with the US, where new tariffs on China could mean unintended consequences, energy consultancy Wood Mackenzie says
+Trump’s 60%-100% tariffs on Chinese goods and likely LNG would, if enacted, ‘undoubtedly ignite a tariff retaliation from the Chinese government’.
+ASIA-PACIFIC gas and LNG contracting will stay high in 2025 driven by US and Chinese policies and emerging LNG importers, according to energy consultancy Wood Mackenzie.
+The region’s LNG demand grew by 19m tonnes, or 7% year on year in 2024, driven by growing economies, structural production declines, new buyers in the market and delayed nuclear power plants.
+WoodMac predicted the potential rise in US tariffs, China’s stimulus package and coal policy, higher global coal prices and potential hotter La Nina weather would complicate regional markets.
+President-elect Trump following through with 60%-100% tariffs on Chinese goods would, if enacted, “undoubtedly ignite a tariff retaliation from the Chinese government” and this would likely include LNG.
+Last year roughly 4m tonnes of US LNG was unloaded in China, and Chinese companies have close to 8m tonnes of US contracted volumes this year, excluding volumes contracted with portfolio players.
+They could trade or swap those volumes in retaliation for tariffs, or look to non-US sources for future contracts in response, WoodMac said.
+With the US soon to lift its export pause, WoodMac expected Japanese and South Korean buyers to sign long-term sale and purchase deals with US projects that have not yet received final investment decisions, to move the projects forward.
+“We also expect buyers in South and Southeast Asian countries to seize this opportunity to bargain for favourable terms,” WoodMac said.
+Indian buyers contracted 11m tonnes per annum in 2024, helped by lower prices, while Thailand led contracting in Southeast Asia. “We predict buyers from both countries will remain active in the contracting market to reduce their exposures to the volatile spot market.”
+Middle Eastern LNG, particularly from Qatar, would compete strongly with the US; expansion of Qatar’s North Field project could tempt Asian buyers with more diverse supplies and more flexible contract terms.
+APAC prices could fall in the short term if Trump manages to end the Russia-Ukraine war and lifts sanctions on Russian LNG, though sanctions could also escalate in his second term.
+China’s recent stimulus and relaxed monetary policy would lift its 2025 GDP and gas consumption, but sustained recoveries of industrial output and consumer confidence were needed for this to continue.
+WoodMac expected China’s pledge to start cutting coal consumption in the next five years would also benefit gas demand, if it meant cleaner energy policies included in the country’s next five-year plan.
+Australia and New Zealand are also emerging as potential new LNG importers for their winter peak demand due to declining domestic production. Cambodia could join them, with its first gas-fired power plant coming online in 2027.
+Indonesia, one of the region’s largest gas producers, will continue to ramp up production under its new president, Prabowo Subianto.
+
+Ten nations join forces to step up surveillance efforts in the Baltic Sea (shippingwatch)
+The Joint Expeditionary Force, led by the UK, has now activated a response system to detect potential threats to underwater infrastructure.
+8 January 2025at 14:10
+Ten nations spanning the UK, the Nordic countries and the Baltics have joined forces to strengthen surveillance in the Baltic Sea following recent cable breaks on the seabed, the British Ministry of Foreign and Commonwealth Affairs with Prime Minister Keir Starmer and British Defense Secretary John Healey state in a joint press release.
+”I am pleased we are launching this cutting-edge technology so soon after the JEF Summit to enhance European security and deliver on our Plan for Change,” explains UK Prime Minister Keir Starmer in the release.
+The Joint Expeditionary Force, JEF, is a coalition of ten Northern European countries working together to increase security in the Baltic Sea region, the North Atlantic and the area north of the Arctic Circle.
+Specifically, this is a response system to detect potential threats to underwater infrastructure and monitor the Russian shadow fleet.
+It will do this by using artificial intelligence to assess data from various sources, including the Automatic Identification System (AIS) “to calculate the risk posed by each vessel entering areas of interest.”
+The coalition’s enhanced surveillance operation, which was already activated last week and has been named Nordic Warden, will assist NATO’s increased military presence in the Baltic Sea, it said.
+Shortly after the latest cable breakage in the Baltic Sea at the end of December, NATO Secretary General Mark Rutte, following a meeting with Finnish President Alexander Stubb, announced on social media X that the defense alliance would no longer sit by idly when it came to underwater sabotage.
+“I expressed my full solidarity and support. NATO will increase its military presence in the Baltic Sea,” the NATO Secretary General explained in the post.
+“Nordic Warden will help protect against both deliberate acts of sabotage and cases of extreme negligence that we have seen cause damage to submarine cables,” underlines UK Defense Secretary John Healey.
+The operation will have 22 areas of interest – including parts of the English Channel, North Sea, Kattegat and Baltic Sea.
+
+Major Chinese port group bans US-sanctioned tankers from its terminals (tradewinds)
+Move is expected to slow imports of oil to independent refiners
+A major Chinese terminals group has banned US-sanctioned vessels from calling at its ports.
+Notices obtained by traders and seen by Reuters forbid Shandong Port Group (SPG) staff from berthing, unloading or providing services to ships on the US sanctions list.
+Clarksons Securities said SPG oversees key ports on China’s east coast, including Qingdao, Rizhao and Yantai, “which are critical terminals for importing sanctioned oil”.
+The move comes weeks after Washington imposed further measures on companies and tankers that deal with Iranian oil.
+The ban is expected to slow imports to China and drive up shipping costs for independent refiners in Shandong, which are the main buyers of discounted sanctioned crude from Iran, Russia and Venezuela.
+It could also boost demand for mainstream cargoes and tankers.
+In a second notice on Tuesday, SPG said it expects the decision to have a limited impact on independent refiners, as most of the sanctioned oil is being carried on non-sanctioned tankers.
+The ban came after the 318,000-dwt sanctioned VLCC Eliza II (built 2009) unloaded at Yantai Port this month, the notice added.
+In December, eight VLCCs discharged mostly Iranian oil at Shandong, estimates from tanker consultancy Vortexa showed.
+At least four of these are on a US sanctions list.
+Clarksons Research Services data shows that the sanctions list includes 46.2m dwt of tankers still in operation.
+Of this total, VLCCs comprise 28m dwt, representing 10% of the current fleet.
+SPG has been contacted for comment. It did not respond to Reuters’ calls or an email.
+The price of Iranian crude sold to China hit the highest level in years last month as fresh US sanctions tightened shipping capacity and drove up logistics costs, Reuters said.
+Shipowners were already digesting the news earlier on Tuesday that giant Chinese state shipowner Cosco has been placed on a US government list of companies deemed to be “military”, to discourage American companies from doing business with them.
+SPG said at the end of 2024 that it handled more than 1.8bn tonnes of cargo last year, “maintaining its continuous trend of increasing 100m tons annually”.
+US president-elect Donald Trump is widely expected to tighten sanctions on Iran when he takes office this month.(Copyright)
+Trump refuses to rule out military action to take back Panama Canal (tradewinds)
+President-elect ratchets up rhetoric over claims of unfair treatment in waterway’s tolls
+Donald Trump said he wouldn’t rule out military force to take back control of the Panama Canal.
+The statement ratcheted up rhetoric over the US-built waterway, which has seen the US president-elect complain of high tolls and favouritism towards China.
+The comment came during a press conference in which a reporter asked Trump whether he could assure the world that he would not use military or economic coercion against Panama or Greenland, which he wants to acquire.
+“I can’t assure you on either of those two, but I can say this: we need them for economic security,” he said, noting that the Panama Canal was built for the US military.
+“I’m not going to commit to that now. It might be that you’ll have to do something. Look, the Panama Canal is vital to our country. It’s being operated by China, and we gave the Panama Canal to Panama. We didn’t give it to China.”
+The waterway is not operated by China but by the Panama Canal Authority, an independent government authority. But Panama City and Beijing do have a warm relationship, and the Central American country enjoys China’s most favoured nation status.
+Panamanian President Jose Raul Mulino has dismissed Trump’s claims as “nonsense” and said there is no possibility that the government would discuss handing over the canal.
+“The canal is Panamanian, period,” he said.
+Trump described former President Jimmy Carter’s 1977 agreement to end US control of the waterway as a “disgrace”.
+“Jimmy Carter gave it to them for one dollar and they were supposed to treat us well. I thought it was a terrible thing to do,” he said in the wide-ranging press conference.
+The comment came as Carter’s body was being transported to Washington DC to lie in state. He died on 29 December at the age of 100.
+The US handed over the Panama Canal, in addition to returning a strip of territory that divided the country in two, at the end of 1999.
+Trump claimed that Panama has violated the agreement, and he said China is running the canal.
+“They don’t treat us fairly. They charge more for our ships than they charge other countries,” he said.
+“They laugh at us because they think we are stupid, but we’re not stupid any more.”
+Mulino has rejected claims of outside influence on the canal.
+“There are no other hands on our canal than Panamanian ones, and it will remain in our hands forever,” he said on X at the end of the year.
+“We made the canal ours. Then we expanded it and turned it into a key and profitable service for the world.”(Copyright)
+
+Biden bans new oil development along most US coasts (shippingwatch)
+The areas are unnecessary to secure the US energy supply, says Joe Biden.
+7 January 2025at 09:51
+US President Joe Biden bans new offshore oil and gas exploration projects along the majority of US coasts. A decision that Donald Trump will find difficult to reverse when he enters the White House later this month, news agency Reuters reports.
+The ban, which comes under the Outer Continental Shelf Lands Act, will cover 253 million acres of the oceans surrounding the US and will extend across the waters off the east and west coasts, the eastern Gulf of Mexico and parts of the northern Bering Sea around Alaska.
+”My decision reflects what coastal communities, businesses, and beachgoers have known for a long time: that drilling off these coasts could cause irreversible damage to places we hold dear and is unnecessary to meet our nation’s energy needs,” Biden says in a statement according to Reuters.
+The move has certainly not gone down well in the Trump camp, with political spokeswoman Karoline Leavitt calling the ban “outrageous” and saying, according to DPA, that the ban is aimed at getting back at the voters who gave Trump a mandate to expand oil production and lower gas prices.
+However, the law, which allows presidents to exclude areas from leasing and drilling, does not allow for subsequent overturning of previous bans.
+This was ruled by a court in 2019 when Donald Trump tried to overturn a similar ban in the Arctic and Atlantic that his predecessor Barack Obama had made at the end of his presidency.
+Biden has already banned new drilling projects on large swathes of what are known as “federal lands” during his time as president.
+
+US temporarily eases sanctions on Syria (LL)
+General licence temporarily authorises otherwise banned transactions, including in relation to oil and gas sales, until July 7
+07 Jan 2025
+The US has announced limited exemptions to prohibitions on transactions with Syria’s new governing institutions, and on sales of crude, products, and natural gas to or within Syria
+The US Treasury Department announced a temporary easing of its Syria sanctions on Monday.
+THE US is temporarily easing some sanctions on Syria to increase humanitarian aid flows following the flash collapse of dictator Bashar al-Assad’s regime last month.
+The Treasury Department announced the move on Monday, issuing a general licence authorising certain transactions that are otherwise prohibited for a period of six months.
+The licence authorises “transactions in support of the sale, supply, storage, or donation of energy, including petroleum, petroleum products, natural gas, and electricity, to or within Syria”, as well as transactions with Syria’s new governing institutions.
+However, the licence does not allow transactions with “military or intelligence entities, or any persons acting for or on behalf of such entities”.
+The Islamist Hayat Tahrir al-Sham group, which led the rebel offensive that toppled the regime, remains designated by the US, and no entities were removed from the US’ sanctions list.
+“The end of Bashar al-Assad’s brutal and repressive rule, backed by Russia and Iran, provides a unique opportunity for Syria and its people to rebuild,” said deputy secretary of the treasury Wally Adeyemo.
+“During this period of transition, Treasury will continue to support humanitarian assistance and responsible governance in Syria.”
+Syria has two refineries, Homs with a capacity of 107,100 barrels per day and Banias, at 120,000 barrels per day. The majority of that import demand was met until recently by Iran.
+Syria’s crude imports from Iran, which supplied its Banias refinery, stood at around 90,000 barrels per day in 2023 and fell to about 60,000-70,000 bpd in 2024 through November, according to Vortexa data. Advocacy group United Against Nuclear Iran said Tehran’s exports fell to less than 9,000 bpd in December. 
+US-sanctioned, Iran-flagged suezmax tanker Lotus (IMO: 9203784) famously made a U-turn in the Gulf of Suez while on its way to Syria in early December as the extent of the rebel victory became clear. 
+Formerly the eastern Mediterranean’s leading oil and natural gas producer, Syria used to produce over 380,000 bpd of oil and 300m cu ft of natural gas before the civil war that began in the spring of 2011. Since then, Syria has seen its production fall to a fraction of pre-conflict levels and the country is no longer able to export oil.
+The US Office of Foreign Assets Control, which issued the licence, clarified that it does not authorise transactions for or on behalf of the Russian and Iranian governments, or “related to the transfer or provision of Iranian-origin or Russian-origin goods, technology, software, funds, financing, or services”.
+
+Control of the Panama Canal is non-negotiable, says foreign minister (shippingwatch)
+Panama’s foreign minister rejects the possibility of negotiating control of the Panama Canal after statements from Trump.
+8 January 2025at 09:50
+Panama’s sovereignty and control over the important Panama Canal is non-negotiable, says the country’s foreign minister, Javier Martinez-Acha, according to the AFP news agency.
+This comes after US president-elect Donald Trump stated at a press conference on Tuesday that he will not rule out the use of economic or military force to gain control of the Panama Canal.
+“Our sovereignty over our canal is non-negotiable, and it is part of our historic struggle,” Martinez-Acha says.
+It’s not just the Panama Canal that Trump has his eyes on.
+The Republican wants control of Greenland, and he will not refuse to use military or economic power to achieve his goal.
+At Tuesday’s press conference, Trump said he is considering imposing a special tariff on Danish goods if Denmark does not agree to sell Greenland to the US.
+“I think we should stick to trading with each other and do it in a proper way,” Danish prime minister Mette Frederiksen (S) subsequently told the Danish news media TV 2.
+Panama’s foreign minister emphasized in his statement that the country’s president, Jose Raul Mulino, has also made it clear where he stands in relation to the Panama Canal.
+The president said in December that every square meter of the canal and the surrounding area belongs to Panama. And that it will remain so.
+The Panama Canal allows ships to cross through Central America from the Atlantic to the Pacific and vice versa. If the canal didn’t exist, ships would be forced to sail around the tip of South America.
+The US largely built the passage in the early 1900s, and the Americans managed the area around the canal for decades.
+But in 1977, the US and Panama signed an agreement that paved the way for control of the canal to pass completely to Panama.
+After a period of joint operation between the two countries, Panama gained full control of the canal in 1999.
+
+Trump says tariff plan won’t be pared back — except for Canada if it merges with the US (tradewinds)
+President-elect says ‘there would be no tariffs’ if Canada was folded into US
+US president-elect Donald Trump rejected reports that his transition team was working to limit his proposals for across-the-board tariffs.
+But he did suggest tariff relief for Canada — if it merges with the US.
+The Republican’s doubling down on sweeping tariff policies, coupled with the direct suggestion that the US wants to annex its neighbour to the north, came 14 days before his swearing-in, providing a preview of what could be volatile and sometimes bizarre policy positions of Trump’s second administration.
+Earlier on Monday, the Washington Post reported that top Trump aides were discussing a narrower package of universal tariffs than the president-elect had proposed on the campaign trail.
+The tariffs would cover only critical imports, sources told the newspaper.
+Trump shot the story down on his Truth Social platform.
+“The story in the Washington Post, quoting so-called anonymous sources, which don’t exist, incorrectly states that my tariff policy will be pared back,” Trump said on his Truth Social social media platform. “That is wrong. The Washington Post knows it’s wrong. It’s just another example of fake news.”
+Key Trump aides, including Cantor Fitzgerald chief executive and commerce secretary designee Howard Lutnick, have previously said they favoured more targeted tariffs.
+But Trump has called for across-the-board levies of up to 20% on all imports to the US.
+The threat is already having an impact, pushing importers to ship early to avoid higher costs.
+Trump has proposed even higher tariffs on Canada and Mexico, despite their free trade agreements with America.
+After Canadian Prime Minister Justin Trudeau announced his resignation on Monday, Trump suggested the neighbour to the north could avert the tariff through annexation.
+“The United States can no longer suffer the massive trade deficits and subsidies that Canada needs to stay afloat. Justin Trudeau knew this, and resigned,” Trump said on Truth Social.
+“If Canada merged with the US, there would be no tariffs, taxes would go way down, and they would be TOTALLY SECURE from the threat of the Russian and Chinese ships that are constantly surrounding them. Together, what a great nation it would be!!!”
+He said people in Canada love being America’s 51st state, as he has previously referred to Canada.(Copyright)
+
+New Donald Trump administration bodes well for coal, says Drewry (tradewinds)
+Outlook not so good for soybean and grain exports to China
+The upcoming Trump administration could boost US domestic coal production leading to more exports and rising demand for dry bulk shipping, according to Drewry.
+Demand is currently rising due to falling coal prices, data from the US Energy Information Administration (EIA) shows.
+Last year, coal exports rose by almost 11% year on year, from 24.6m tonnes in the third quarter of 2023 to 27.3m tonnes in the third quarter of 2024, the EIA data showed.
+On the other hand, prices fell 7.9% as metallurgical coal was $163.73 per tonne in the fourth quarter of 2024 versus $177.8 per tonne in the third quarter of 2023.
+Yet US coal production in the third quarter of 2024 was 6.6% lower compared with the same period a year earlier.
+With domestic production increasing and leading to rising exports, demand for bulkers to ship coal from the US to Asian locations such as India, Morocco or Egypt is likely to follow.
+However, the upcoming Trump administration will have “the most pronounced impact on major trade partners such as China”, Drewry noted.
+“China, the largest market for US agricultural goods, registered a plunge in soybean imports, which tumbled to rock bottom in 2018 due to escalated trade tensions,” Drewry said.
+US traders are bracing themselves for fresh tariffs and have frontloaded their soybean exports, although those cargoes are contracted to unknown destinations, the analyst said.
+There is speculation that China is stocking up soybeans from the US and looking to diversify its supply sources when the Trump administration kicks in.
+The one agricultural product China has effectively diversified its supply away from the US is sorghum.
+Drewry did not pinpoint the exact changes in trade flows but noted that 94% of the US exports of sorghum were to China.
+China ratified Brazil’s sorghum in late 2024 so imports will begin increasing this year, but the exact shortfall to the US is not known as Brazil’s exports are typically minimal.
+Drewry concluded that “the diversification of Chinese imports would continue even though dependency on US grain and soybeans would not be completely removed”.
+It also noted that on the whole, “heightened volatility in trade relations is projected with the new presidency of Trump which will expedite stockpiling of certain commodities, such as soybean and corn in Mexico and China, in the short term”.(Copyright)
+
+Speculators step back after offshore newbuilding orders surge to 10-year high, Clarksons says (tradewinds)
+Resurgent sector taking a pause from rapid growth, research boss explains
+Prospects are more uncertain this year in a resurgent offshore support vessel market, according to Clarksons.
+Stephen Gordon, managing director of Clarksons Research, said the sector faced seasonal pressures in the latter half of 2024, following record markets earlier in the year.
+The number of active anchor-handling tug supply and platform supply vessels rose to 2,570 by the start of July, before slipping to 2,437 by the end of 2024.
+This is still 500 units above 2020 levels.
+OSV utilisation was slightly higher across the year.
+Clarksons’ OSV rate index hit a record level of 201 points at the end of July, though has since dropped 4%.
+“Generally strong markets drove an uptick in ordering last year, particularly in the large PSV sector,” Gordon added.
+The brokerage noted 37 vessels contracted at shipyards, the most since 2014.
+“However, speculative contracting seems to have slowed in recent months,” Gordon said.
+Subsea enjoyed a strong year overall.
+The broker’s multipurpose vessel rate index rose to a peak of 122 points in 2024, representing a new high.
+As with OSV, rates have since softened due to typical seasonal trends, Gordon explained.
+“Given the strong demand prospects, MSV newbuild orders picked up last year,” he added.
+Clarksons logged 20 orders placed last year.
+The exploration and production backlog of leading contractors is today at record highs of $48bn, the research chief said.
+The overall Clarksons offshore index tracking rig, OSV and subsea day rates rose to a record level of 122 points in July.
+This then fell back 5% from this level by year-end.
+“This trend may continue into the early months of 2025, and the short and medium-term outlook has become more uncertain,” Gordon said.
+He noted slightly reduced project investment in 2024, following three stronger years, with $81bn of capital expenditure for offshore oil and gas projects reaching final investment decisions last year.
+“We are projecting an uptick to $123bn for 2025,” the managing director said.
+Activity remains robust in Brazil and West Africa, with the Middle East still a supportive area overall, he believes.(Copyright)
+
+Sanctions driving up costs for marine insurers, Roberts warns (LL)
+Upholding safety standards is job for flag states, LMA marine head argues
+07 Jan 2025
+Multiple political challenges expected in 2025
+MARINE insurers will be faced with multiple political challenges in the year ahead, Neil Roberts of the Lloyd’s Market Association has warned.
+The comments from the­­ head of marine and aviation at the influential trade association come as underwriters this week return to work after the Christmas and New Year season, with January 1 hull & machinery renewals due for around 40% of the world fleet now complete.
+The tone this year is thought to have been the softest for some time, with widespread reports of double-digit discounting from incumbent insurers keen to hang on to market share in the face of stiff competition from newcomers.
+Roberts points out that Red Sea transits are down by around 50% in the wake of the Houthi onslaught on merchant tonnage that commenced in November 2023.
+Many ships are choosing the longer route round South Africa instead, with a number of containers lost overboard in heavy weather. There have also been obvious economic consequences to the Egyptian economy and the Mediterranean ports.
+Panama Canal capacity was also dramatically decreased throughout much of 2024, thanks to the impact of drought on water levels in its locks.
+These two issues added to chartering costs and led to widespread fears that the rerouting would feed through as higher prices to the consumer.
+“The ongoing vessel diversions are causing operators to reassess the just-in-time network in favour of just-in-case and near-shoring,” Roberts noted.
+“It is increasingly recognised that the exceptional efficiency introduced by years of fine adjustments now needs to be backed up by redundancy in the form of spare capacity and stocks in order to better manage short- and medium-term interruptions.”
+Roberts also emphasised the role played by the world’s 1.8m seafarers, who work in conditions that are sometimes sub-standard or even life-threatening.
+There are reports that the average age of crews in the Asia Pacific region is 60 or more, and with that profile, accident frequency is likely to increase.
+On the sustainability side, there is strong pressure on shipping to reduce carbon emissions. But options for doing so are mostly at the experimental stage and there is little in the way of the necessary infrastructure.
+Very few of the proposed alternative fuels have so far been used commercially and underwriters will be anxious to understand the handling and volatility characteristics of any new fuel selected.
+Sanctions have been the US policy of choice for over a decade. In the case of the Russia oil price cap, where they are supported by the EU and UK, they are quite clearly lacking international support outside the G7.
+The continuing pressure from the western regulators as they push for asymmetric control of trade, charging insurers with the policing function, is driving up costs and pushing business away from dollar-linked entities and out of western influence.
+One result has been the growth of the alternative ageing tanker fleet carrying Russian oil which is no longer insured in the west.
+The LMA has been involved in policy meetings with civil servants in the UK and elsewhere and has explained the commercial perspective and the unintended consequences of this approach, including the prospect of uninsured pollution incidents. 
+There is also concern about sanctions clashing with international convention obligations. Ultimately, the responsibility to uphold safety standards or otherwise is in the hands of the flag states, not insurers.
+The world has enjoyed the long peace dividend after 1945 and this has been facilitated by containerisation in the 1960s and the evolution of the maritime supply chain based on a general acceptance of free trade.
+That rules-based order is now under strain from several directions and it seems clear that traders depending on the status quo may no longer be a valid assumption. The prospect of widespread tariffs adds to these global uncertainties.
+
+Marine and energy, and war risk rates to ease further in 2025, Howden predicts （LL）
+Baltimore bridge payouts sufficiently diversified to avoid market challenge
+03 Jan 2025
+PREMIUMS for marine & energy classes, including marine war risk, will continue to soften in 2025 on the back of increased capacity in specialty lines, according to a report from Howden.
+Markets began to harden with the Russian invasion of Ukraine, which will see its third anniversary in February, the broker argues.
+This has had the textbook economic effect of attracting new entrants — mostly in the shape of follow capacity rather than lead capacity — which has in turn meant that conditions have eased off.
+“The high-risk macro environment has nevertheless had a lasting impact on risk perceptions and reinforced views around price (in)adequacy,” Howden added.
+Continued uncertainty around war-related losses, coupled with potentially substantial claims arising in 2024, including the Baltimore bridge collapse and a refinery fire in Greece have had little impact on deployment appetite.
+This issue of oversupply prevailed into the 1/1 renewals on January 1, the date on which around 40% of the world fleet renews its hull & machinery cover.
+New capacity, often with ambitious growth plans, was competing for the same business as incumbents, many of whom have also been seeking growth given the historical profitability of the classes.
+This competitive marketplace led to downward pricing pressure overall, with most programmes renewing in a risk-adjusted price range of flat to down 10%.
+Differentiation was evident during renewals, with some larger, loss-affected programmes achieving reductions if backed by a record of strong historical and legacy performance.
+Terms were broadly stable, although cedents successfully pushed back against the applicability of escalation clauses, which failed to be triggered despite ongoing tensions and events in the Middle East.
+Although the eventual payout on Baltimore remains uncertain, with predictions ranging from $1.5bn to $3bn, claims were sufficiently diversified across markets to avoid more challenged renewals.
+
+Houthi attacks on shipping fall in second half of 2024, data shows (tradewinds)
+Rebel group has launched assaults on Israel as shipping reroutes around Africa
+6 January 2025 17:02 GMT
+Houthi attacks on shipping fell by 44% over the second half of 2024 as vessels rerouted via the Cape of Good Hope.
+The first half of the year saw 57 attacks on merchant vessels that left four seafarers dead and two badly injured, according to data compiled from Western naval sources.
+The second half of the year saw 32 attacks with no deaths, according to the Joint Maritime Information Center. The last seafarer killed was in June following a missile and sea drone attack on the 82,400-dwt Tutor (built 2022).
+The level of Houthi attacks has fluctuated since the beginning of the campaign in November, but there has been a consistent decline of traffic passing through the Red Sea with shipowners with links to the US, UK and Israel largely avoiding the region.
+An average of more than 70 ships a day were passing through the Suez Canal at the start of the campaign, but that has declined to fewer than 30 since December, according to IMF PortWatch data.
+The head of the European Union naval mission Aspides, Rear Admiral Vasileios Gryparis, told TradeWinds last month that shipowners had been overly cautious in sending ships back through the Red Sea.
+The Houthis last launched two attacks on a convoy of five US ships in early December. They included three US-flagged and owned commercial vessels and two warships, but none were hit.
+The rebel group has continued to attack targets inside Israel as part of its campaign in support of Palestinians in Gaza.
+Israeli warplanes have struck back in response, including targeting the capital Sanaa — controlled by the Houthis — and ports and power stations on the Red Sea coast, killing at least four people.
+“We are committed to continuing our military operation in support of Gaza,” Mohammed al-Bukhaiti, a member of the Houthis’ political bureau, told the BBC last month.
+“We are going to escalate our military targeting of Israel," he said.(Copyright)

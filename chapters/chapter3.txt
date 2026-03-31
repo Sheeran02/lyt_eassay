@@ -1,0 +1,188 @@
+Chapter 3 Research Methods
+
+This chapter presents the research methodology employed to investigate the application of large language models in the translation of Maritime English news texts. The methodological design integrates qualitative and quantitative approaches to address the two research questions articulated in Chapter 1. Section 3.1 describes the research design and data sources, including the compilation and characteristics of the Maritime English corpus. Section 3.2 introduces the research tools, encompassing the LLM platforms, terminology databases, and retrieval-augmented generation infrastructure. Section 3.3 elaborates the research procedures, detailing both the qualitative approach for corpus-based feature analysis and error mechanism interpretation, and the quantitative approach for multi-scenario A/B testing with metric-based evaluation. The chapter concludes with a discussion of reliability and validity considerations.
+
+
+## 3.1 Research Design and Data Sources
+
+The research adopts a mixed-methods design that combines corpus-based qualitative analysis with controlled experimental evaluation. This design enables both diagnostic investigation of error-prone linguistic features and prescriptive assessment of intervention strategies. The following subsections detail the corpus construction process and the stratification procedures applied to the data.
+
+### 3.1.1 Maritime News English Corpus
+
+The corpus for this study comprises authentic Maritime English texts collected from authoritative international sources within the maritime industry. The selection of sources was guided by three criteria: (i) representativeness of contemporary maritime discourse, (ii) authority and reliability of the publishing organizations, and (iii) diversity of text types and thematic coverage.
+
+The corpus draws upon publications from major international classification societies and maritime organizations. Classification societies represented include the American Bureau of Shipping (ABS), Det Norske Veritas (DNV), Lloyd's Register (LR), Bureau Veritas (BV), and ClassNK, organizations that establish technical standards for vessel construction and operation and serve as recognized authorities in maritime safety. Publications from the International Maritime Organization (IMO), the United Nations agency responsible for maritime regulatory frameworks, provide additional authoritative content. Maritime news sources including Lloyd's List, Offshore Energy, TradeWinds, and ShippingWatch contribute journalistic coverage of industry developments, policy changes, and technological innovations.
+
+The compiled corpus comprises six text files containing approximately 3,700 lines of Maritime English text. This corpus size enables systematic analysis of linguistic features while maintaining practical feasibility for detailed annotation and evaluation. The texts represent publications from the period 2024-2025, ensuring currency and relevance to contemporary maritime discourse and LLM capabilities.
+
+Thematic analysis of the corpus reveals coverage across five major topical domains that reflect current priorities in the maritime industry:
+
+(i) Fuels and emissions reduction: Texts addressing LNG as marine fuel, alternative fuels including methanol, ammonia, and hydrogen, greenhouse gas (GHG) reduction initiatives, net-zero emissions frameworks, and carbon pricing mechanisms. Example content includes discussions of the e-NG Coalition promoting electric natural gas, FuelEU regulatory developments, and carbon capture technologies.
+
+(ii) Nuclear energy and safety: Texts concerning small modular reactor (SMR) applications for maritime propulsion, supercritical CO₂-based power generation systems, nuclear safety regulations under SOLAS Chapter VIII, and emerging frameworks for nuclear-powered commercial vessels. The corpus includes technical announcements regarding SMR-powered container vessel designs and guidance documents on nuclear propulsion at sea.
+
+(iii) Smart ships and digitalization: Texts addressing digital twin technology for asset lifecycle management, intelligent shipyard operations, product lifecycle management (PLM) systems, Open Class Exchange (OCX) data standards, and maritime automation initiatives. Content includes announcements of digital twin platforms such as ABS EagleTwin and discussions of computerized maintenance management system (CMMS) integration.
+
+(iv) Classification audit and certification: Texts concerning Approval in Principle (AiP) procedures, Technical Qualification (TQ) assessments, conformity assessment processes, Port State Control inspections, and concentrated inspection campaigns. The corpus documents certification milestones for novel vessel designs and inspection protocols for emergency power supply testing.
+
+(v) Finance and policy: Texts addressing financing feasibility for maritime decarbonization projects, carbon pricing mechanisms including EU ETS, regulatory developments at IMO, and strategic partnerships between industry stakeholders.
+
+This thematic diversity ensures that the corpus captures the range of linguistic features characteristic of Maritime English while providing sufficient examples of each feature type for systematic analysis.
+
+### 3.1.2 Corpus Stratification and Genre Tagging
+
+To enable systematic analysis of linguistic features and translation challenges, the corpus was stratified according to genre categories and annotated with linguistic feature indicators.
+
+Genre stratification divides the corpus into three primary categories:
+
+(i) Technical bulletins and guidelines: Formal technical documents issued by classification societies providing guidance on compliance procedures, technical standards, and inspection protocols. These texts exhibit high terminological density, extensive use of modal verbs expressing obligation, and complex conditional structures. Example texts include IACS concentrated inspection campaign announcements and classification society technical advisories.
+
+(ii) News reports: Journalistic coverage of maritime industry developments published by trade media outlets. These texts combine technical content with accessible exposition, featuring headline structures, quotations from industry figures, and contextualizing background information. Example texts include coverage of corporate partnerships, technology announcements, and regulatory developments.
+
+(iii) Policy documents: Official statements of regulatory intent, strategic frameworks, and governance initiatives from international organizations and industry coalitions. These texts emphasize institutional authority, employ hedged formulations, and articulate objectives and commitments. Example texts include coalition announcements and organizational policy statements.
+
+Linguistic feature annotation identifies the presence and density of features relevant to translation challenges:
+
+(i) Terminology density: Assessment of specialized term frequency, including abbreviations, compound nouns, and domain-specific vocabulary. High-density passages are flagged for particular attention in translation evaluation.
+
+(ii) Syntactic complexity: Identification of multi-clause sentences, embedded structures, nominalizations, and long-distance dependencies. Complex passages require careful attention to structural preservation in translation.
+
+(iii) Modal expressions: Annotation of deontic markers (shall, should, may, must) and related obligation/permission structures. Passages with modal concentration demand precise rendering of regulatory force.
+
+(iv) Numerical content: Identification of passages containing numerical values, units of measurement, threshold expressions, and inequality statements. Numerical passages require verification of transcription accuracy.
+
+(v) Polysemous terms: Flagging of terms with multiple possible interpretations, particularly those with maritime-specific meanings that differ from general usage.
+
+This stratification and annotation scheme enables targeted analysis of translation performance across genre types and linguistic feature categories, facilitating systematic response to the research questions.
+
+The corpus construction and annotation procedures provide a robust foundation for the empirical investigation. The following section introduces the technological infrastructure employed for translation generation and evaluation.
+
+
+## 3.2 Research Tools
+
+The research employs a suite of technological tools for translation generation, terminology management, and retrieval-augmented processing. This section describes the LLM platforms, terminology resources, and RAG infrastructure that constitute the experimental apparatus.
+
+### 3.2.1 Large Language Models
+
+Translation generation employs models from the Qwen series accessed through the Alibaba Cloud DashScope platform. The selection of Qwen models is motivated by several considerations relevant to Maritime English translation:
+
+(i) Multilingual capability: Qwen models demonstrate strong performance on English-Chinese translation tasks, the language pair relevant to this study. Their training on diverse multilingual data provides a foundation for cross-lingual transfer.
+
+(ii) Instruction-following capacity: The models exhibit robust instruction-following behavior, enabling implementation of structured prompting strategies that guide translation toward domain-appropriate outputs.
+
+(iii) API accessibility: The DashScope platform provides OpenAI-compatible API interfaces that enable efficient batch processing of translation requests, facilitating systematic experimental evaluation across multiple conditions.
+
+(iv) Reproducibility: Access through commercial API services with version control enables reproducible experimental conditions, supporting the validity of comparative analyses.
+
+The experimental design employs consistent model configurations across conditions to isolate the effects of intervention strategies. Temperature and other generation parameters are held constant, with variations limited to the prompt content and augmentation resources provided to the model.
+
+### 3.2.2 Terminology Database and RAG Pipeline
+
+The terminology management system comprises a curated database of maritime terms and a retrieval-augmented generation pipeline that supplies contextual information to guide translation.
+
+The maritime terminology database was constructed through systematic extraction from the corpus texts, supplemented by authoritative sources including IMO glossaries, classification society terminology guides, and technical standards documentation. The database encompasses:
+
+(i) Technical terms: Specialized vocabulary for vessel systems, maritime operations, and industry processes, with standardized translations and definitional information.
+
+(ii) Abbreviations and initialisms: Expanded forms and explanations for maritime abbreviations (e.g., AiP - Approval in Principle; SMR - Small Modular Reactor; FPSO - Floating Production Storage and Offloading; PSC - Port State Control; SOLAS - Safety of Life at Sea).
+
+(iii) Proper names: Organizational names, regulatory instruments, and technical standards with established translation conventions.
+
+(iv) Polysemous terms: Maritime-specific meanings for terms that have different interpretations in general usage, with domain-appropriate translations.
+
+Terms are categorized according to the thematic domains identified in corpus analysis:
+
+- Fuels and emissions: LNG, e-NG, methanol, ammonia, hydrogen, GHG, net-zero, carbon capture, EU ETS, FuelEU
+- Nuclear and safety: SMR, supercritical CO₂, SOLAS Chapter VIII, nuclear propulsion, reactor safety
+- Smart ships: digital twin, PLM, OCX, CMMS, intelligent shipyard, asset management
+- Classification and certification: AiP, TQ, conformity assessment, CIC, Port State Control
+- Finance and policy: carbon pricing, financing feasibility, regulatory framework, coalition
+
+The retrieval-augmented generation pipeline extends model capabilities by providing relevant authoritative content during translation. The RAG system operates as follows:
+
+(i) Query formulation: Source text segments are analyzed to identify key terms and concepts requiring contextual support.
+
+(ii) Retrieval: Relevant entries are retrieved from the terminology database and, where applicable, from authoritative source documents including IMO conventions, classification society definitions, and technical specifications.
+
+(iii) Context injection: Retrieved information is incorporated into the translation prompt, providing the model with domain-specific definitions, usage examples, and translation precedents.
+
+(iv) Constrained generation: The model generates translation with attention to the provided contextual resources, reducing reliance on general-purpose training data for domain-specific decisions.
+
+This infrastructure enables systematic comparison of translation performance with and without terminological and contextual support.
+
+The research tools described in this section provide the technological foundation for the experimental investigation. The following section elaborates the procedural steps through which these tools are deployed to address the research questions.
+
+
+## 3.3 Research Procedures
+
+The research procedures comprise two complementary approaches: a qualitative approach addressing RQ1 through corpus-based analysis and error mechanism interpretation, and a quantitative approach addressing RQ2 through controlled experimental evaluation. This section details the analytical frameworks, experimental conditions, and evaluation metrics employed.
+
+### 3.3.1 Qualitative Approach: Corpus-Based Feature Analysis and Error Mechanism Interpretation
+
+The qualitative approach systematically examines the linguistic features of Maritime English that induce translation errors in LLMs and interprets the mechanisms underlying these errors. This approach directly addresses RQ1 and provides the diagnostic foundation for intervention design.
+
+The linguistic feature analysis framework examines five categories of features identified through preliminary analysis and theoretical consideration:
+
+(i) Terminology and nomenclature: Analysis focuses on term variation and synonymy, abbreviation handling, and compound noun string translation. Error patterns examined include terminology drift (inconsistent translation of the same term), incorrect abbreviation expansion, and generic rendering of proper names. The hypothesized mechanism is that LLMs prioritize semantic plausibility over stable term-to-term mapping, leading to variant renderings when terminological constraints are absent.
+
+(ii) Modality and deontic force: Analysis examines the translation of modal verbs (shall, should, may) and conditional/exception structures (unless, provided that, subject to). Error patterns include misrendered obligation strength, negation scope errors, and conditional logic reversal. The hypothesized mechanism is that regulatory precision is lost when LLMs treat technical/legal prose as general discourse and apply softening or paraphrastic strategies.
+
+(iii) Syntactic complexity and embedding: Analysis addresses multi-clause sentences, nominalizations, and long-distance dependencies. Error patterns include attachment errors, omission of modifying information, and agent misassignment in passive-to-active transformations. The hypothesized mechanism is that LLMs adopt compressive translation strategies that sacrifice structurally embedded but semantically critical information.
+
+(iv) Numbers, units, and limit expressions: Analysis examines numerical transcription, unit translation, and inequality direction preservation. Error patterns include decimal point errors, unit inconsistency, and direction reversal in comparative expressions. The hypothesized mechanism is that the probabilistic generation process is ill-suited to symbol-level fidelity requirements.
+
+(v) Polysemy and domain-specific sense disambiguation: Analysis examines terms with multiple potential meanings across general and maritime contexts. Error patterns include selection of general-language meanings over domain-specific technical meanings. The hypothesized mechanism is that without domain context or retrieval support, LLMs default to high-frequency general senses.
+
+Error classification employs a framework adapted from the Multidimensional Quality Metrics (MQM) taxonomy, supplemented with maritime-specific error categories. Errors are classified along dimensions including accuracy, terminology, fluency, and style, with attention to maritime-specific concerns such as regulatory compliance implications and safety relevance.
+
+Severity grading assigns errors to three levels:
+
+- Fatal: Errors that would lead to safety risks, regulatory non-compliance, or fundamental misunderstanding of technical requirements
+- Major: Errors that significantly impact comprehension or professional quality but do not directly threaten safety or compliance
+- Minor: Errors that affect stylistic quality or minor details without substantial impact on meaning or function
+
+The qualitative analysis produces a feature-error-mechanism mapping that links linguistic feature categories to characteristic error patterns and hypothesized causal mechanisms. This mapping informs the design of intervention strategies evaluated in the quantitative phase.
+
+### 3.3.2 Quantitative Approach: Multi-Scenario A/B Testing and Metric-Based Evaluation
+
+The quantitative approach evaluates intervention strategies through controlled experimental comparison across four scenarios representing progressively enhanced translation workflows. This approach directly addresses RQ2 by measuring the effectiveness of terminology constraints, retrieval-augmented generation, and structured prompting.
+
+The four experimental scenarios are:
+
+Scenario A (Baseline): Direct LLM translation without domain-specific interventions. The model receives source text with minimal prompting, establishing baseline performance against which interventions are evaluated.
+
+Scenario B (Terminology Constraints): LLM translation with terminology database integration. The model receives the terminology list and instructions to maintain consistent translations for specified terms. This scenario evaluates the isolated effect of terminological control on translation quality.
+
+Scenario C (Terminology + RAG): LLM translation with terminology constraints and retrieval-augmented generation. The model receives both terminological resources and contextually retrieved authoritative content. This scenario evaluates the incremental benefit of contextual grounding beyond terminology control.
+
+Scenario D (Full Workflow): LLM translation with terminology constraints, RAG, and structured prompting. The model receives comprehensive guidance including explicit instructions for handling modal expressions, numerical content, and complex syntactic structures. This scenario evaluates the complete intervention workflow.
+
+Each scenario processes the same corpus segments, enabling direct comparison of outputs across conditions. Segment selection ensures representation of all linguistic feature categories and genre types identified in corpus stratification.
+
+Evaluation employs multiple metrics addressing different dimensions of translation quality:
+
+(i) Terminology consistency rate: Measures the proportion of designated terms translated according to database specifications, calculated both at the document level (within-document consistency) and corpus level (cross-document standardization).
+
+(ii) Deontic force preservation rate: Assesses accurate rendering of obligation, recommendation, and permission expressions, with attention to the shall/should/may distinction and conditional structure integrity.
+
+(iii) Numerical and unit accuracy rate: Verifies correct transcription of numerical values, appropriate unit handling, and preservation of inequality direction in threshold expressions.
+
+(iv) Overall quality assessment: Integrates automated metrics with human evaluation to provide holistic quality assessment. Human evaluators assess translation adequacy, fluency, and professional appropriateness using standardized rating protocols.
+
+Cross-scenario comparison analyzes performance differences to determine which interventions most effectively address each error type. Statistical analysis identifies significant differences and quantifies effect sizes, enabling evidence-based recommendations for intervention deployment.
+
+### 3.3.3 Reliability and Validity Procedures
+
+The research design incorporates multiple procedures to ensure reliability and validity of findings.
+
+Corpus representativeness is supported by systematic sampling across authoritative sources, genre types, and thematic domains. The inclusion of texts from multiple classification societies and maritime organizations ensures that findings reflect general patterns rather than source-specific idiosyncrasies.
+
+Annotation consistency is maintained through detailed coding guidelines and, where multiple annotators are involved, inter-rater reliability assessment. Disagreements are resolved through discussion and consensus, with documentation of decision rationales.
+
+Evaluation standardization employs consistent rating scales, anchor examples, and evaluator training to minimize subjective variation in quality assessment. Automated metrics complement human evaluation to provide objective measurement baselines.
+
+Experimental control isolates intervention effects by maintaining constant conditions across scenarios except for the specific variables under investigation. Model configurations, corpus segments, and evaluation procedures remain consistent across conditions.
+
+Multi-dimensional validation triangulates findings across quantitative metrics, qualitative analysis, and theoretical interpretation. Convergence across methodological approaches strengthens confidence in conclusions, while divergence prompts investigation and refinement.
+
+The methodological framework presented in this chapter provides a rigorous foundation for investigating LLM applications in Maritime English translation. The integration of qualitative feature analysis with quantitative experimental evaluation enables comprehensive response to the research questions while maintaining scientific rigor. The following chapter presents the results of this investigation and discusses their implications for theory and practice.

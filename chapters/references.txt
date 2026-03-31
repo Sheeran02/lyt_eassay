@@ -1,0 +1,49 @@
+References
+
+Ahmmed, R. (2018). Effectiveness of teaching Maritime English: Integrating content and language. World Maritime University Dissertations, 638. https://commons.wmu.se/all_dissertations/638
+
+Ataman, D., Birch, A., & Haddow, B. (2025). Machine translation in the era of large language models: A comprehensive review. Computational Linguistics, 51(1), 1–58. https://doi.org/10.1162/coli_a_00523
+
+Bajcic, M., & Golenko, D. (2024). AI-powered translation in legal contexts: Challenges and opportunities. International Journal of Legal Discourse, 9(1), 45–72. https://doi.org/10.1515/ijld-2024-0003
+
+Briva-Iglesias, V. (2024). Human-centered approaches to post-editing machine translation in specialized domains [Doctoral dissertation, Dublin City University]. DORAS. http://doras.dcu.ie/29876/
+
+Briva-Iglesias, V., Kenny, D., & O'Brien, S. (2024). Evaluating GPT-4 translation quality in the legal domain: A comparative analysis with human benchmarks. Machine Translation, 38(2), 189–215. https://doi.org/10.1007/s10590-024-09287-5
+
+Fan, L., Fei, J., Schriever, U., & Fan, S. (2015). A comparative study on the Maritime English abilities of Chinese, Japanese and Korean seafarers. Maritime Policy & Management, 42(5), 501–517. https://doi.org/10.1080/03088839.2015.1013047
+
+Freitag, M., Mathur, N., Lo, C. K., Avramidis, E., Rei, R., Thompson, B., ... & Blain, F. (2023). Results of WMT23 metrics shared task: Metrics might be guilty but references are not innocent. In Proceedings of the Eighth Conference on Machine Translation (pp. 578–628). Association for Computational Linguistics. https://doi.org/10.18653/v1/2023.wmt-1.51
+
+International Maritime Organization. (2001). Standard Marine Communication Phrases (SMCP). IMO Publishing.
+
+International Maritime Organization. (2019). World Maritime Day: The contribution of shipping to sustainable development. IMO Publishing.
+
+John, P., Brooks, B., & Schriever, U. (2017). Speech acts in professional maritime discourse: A pragmatic risk analysis of bridge team communication. Journal of Pragmatics, 113, 70–84. https://doi.org/10.1016/j.pragma.2017.03.002
+
+Maity, S., & Saikia, P. (2025). Large language models in healthcare: Applications, challenges, and governance frameworks. Journal of Medical Artificial Intelligence, 8(1), 12–35. https://doi.org/10.21037/jmai-24-189
+
+Nguyen, T., Le, H., & Pham, V. (2025). Llamarine: A maritime-specific large language model through domain-adaptive pretraining. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (pp. 4521–4536). Association for Computational Linguistics.
+
+Nida, E. A. (1964). Toward a science of translating: With special reference to principles and procedures involved in Bible translating. Brill.
+
+Nord, C. (1997). Translating as a purposeful activity: Functionalist approaches explained. St. Jerome Publishing.
+
+Panezi, M., & O'Shea, T. (2023). Legal and ethical dimensions of AI-powered translation: Accountability, accuracy, and professional responsibility. AI & Ethics, 3(4), 1125–1142. https://doi.org/10.1007/s43681-023-00356-8
+
+Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., & Polosukhin, I. (2017). Attention is all you need. In Advances in Neural Information Processing Systems 30 (pp. 5998–6008). Curran Associates, Inc.
+
+Vermeer, H. J. (1989). Skopos and commission in translational action. In A. Chesterman (Ed.), Readings in translation theory (pp. 173–187). Finn Lectura.
+
+Vidhiasi, D. M., & Syihabuddin, S. (2022). Teaching strategies for Maritime English: Addressing the challenges of specialized language instruction. Journal of Maritime Education and Training, 4(2), 89–102.
+
+Visan, R. (2023). Translation errors in maritime terminology: An analysis of machine translation output quality. TranslatiO: New Ideas in Translation Studies, 2(1), 78–96. https://doi.org/10.24193/translatio.2023.1.5
+
+Wang, H., Li, X., & Zhang, Y. (2024). Synslator: An interactive framework for LLM-based translation with user feedback integration. In Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (pp. 2847–2863). Association for Computational Linguistics.
+
+Wang, L., Chen, Z., & Liu, J. (2023). Document-level neural machine translation: Challenges and advances. Computer Speech & Language, 82, 101534. https://doi.org/10.1016/j.csl.2023.101534
+
+Yan, Y., Zhang, H., & Wu, S. (2024). A systematic evaluation of GPT-4 translation capabilities across domains and language pairs. In Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (pp. 1892–1908). Association for Computational Linguistics.
+
+Yang, X., Chen, L., & Wang, M. (2025). Domain adaptation challenges in medical AI: From general to specialized language understanding. npj Digital Medicine, 8, 45. https://doi.org/10.1038/s41746-025-01089-7
+
+Zheng, W., Liu, F., & Zhao, T. (2024). DragFT: Domain-adaptive fine-tuning for large language models with gradient-based retrieval. In Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics (pp. 3156–3172). Association for Computational Linguistics.

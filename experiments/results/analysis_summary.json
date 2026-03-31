@@ -1,0 +1,251 @@
+{
+  "total_passages": 55,
+  "scenarios": {
+    "scenario_a": {
+      "total_evaluated": 55,
+      "average_score": 4.62,
+      "score_distribution": {
+        "5_excellent": 42,
+        "4_good": 6,
+        "3_acceptable": 6,
+        "2_poor": 1,
+        "1_unacceptable": 0
+      },
+      "error_rates": {
+        "terminology_error": {
+          "count": 10,
+          "rate_percent": 18.2,
+          "by_severity": {
+            "fatal": 0,
+            "major": 10,
+            "minor": 0
+          }
+        },
+        "deontic_error": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "by_severity": {
+            "fatal": 0,
+            "major": 0,
+            "minor": 0
+          }
+        },
+        "syntactic_error": {
+          "count": 5,
+          "rate_percent": 9.1,
+          "by_severity": {
+            "fatal": 0,
+            "major": 2,
+            "minor": 3
+          }
+        },
+        "numerical_error": {
+          "count": 2,
+          "rate_percent": 3.6,
+          "by_severity": {
+            "fatal": 0,
+            "major": 2,
+            "minor": 0
+          }
+        },
+        "polysemy_error": {
+          "count": 1,
+          "rate_percent": 1.8,
+          "by_severity": {
+            "fatal": 0,
+            "major": 0,
+            "minor": 1
+          }
+        }
+      }
+    },
+    "scenario_b": {
+      "total_evaluated": 55,
+      "average_score": 4.4,
+      "score_distribution": {
+        "5_excellent": 34,
+        "4_good": 10,
+        "3_acceptable": 10,
+        "2_poor": 1,
+        "1_unacceptable": 0
+      },
+      "error_rates": {
+        "terminology_error": {
+          "count": 20,
+          "rate_percent": 36.4,
+          "by_severity": {
+            "fatal": 0,
+            "major": 20,
+            "minor": 0
+          }
+        },
+        "deontic_error": {
+          "count": 1,
+          "rate_percent": 1.8,
+          "by_severity": {
+            "fatal": 0,
+            "major": 1,
+            "minor": 0
+          }
+        },
+        "syntactic_error": {
+          "count": 11,
+          "rate_percent": 20.0,
+          "by_severity": {
+            "fatal": 0,
+            "major": 2,
+            "minor": 9
+          }
+        },
+        "numerical_error": {
+          "count": 2,
+          "rate_percent": 3.6,
+          "by_severity": {
+            "fatal": 1,
+            "major": 1,
+            "minor": 0
+          }
+        },
+        "polysemy_error": {
+          "count": 1,
+          "rate_percent": 1.8,
+          "by_severity": {
+            "fatal": 0,
+            "major": 0,
+            "minor": 1
+          }
+        }
+      }
+    },
+    "scenario_c": {
+      "total_evaluated": 55,
+      "average_score": 4.51,
+      "score_distribution": {
+        "5_excellent": 40,
+        "4_good": 5,
+        "3_acceptable": 8,
+        "2_poor": 2,
+        "1_unacceptable": 0
+      },
+      "error_rates": {
+        "terminology_error": {
+          "count": 14,
+          "rate_percent": 25.5,
+          "by_severity": {
+            "fatal": 0,
+            "major": 12,
+            "minor": 2
+          }
+        },
+        "deontic_error": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "by_severity": {
+            "fatal": 0,
+            "major": 0,
+            "minor": 0
+          }
+        },
+        "syntactic_error": {
+          "count": 7,
+          "rate_percent": 12.7,
+          "by_severity": {
+            "fatal": 0,
+            "major": 2,
+            "minor": 5
+          }
+        },
+        "numerical_error": {
+          "count": 1,
+          "rate_percent": 1.8,
+          "by_severity": {
+            "fatal": 0,
+            "major": 1,
+            "minor": 0
+          }
+        },
+        "polysemy_error": {
+          "count": 0,
+          "rate_percent": 0.0,
+          "by_severity": {
+            "fatal": 0,
+            "major": 0,
+            "minor": 0
+          }
+        }
+      }
+    },
+    "scenario_d": {
+      "total_evaluated": 55,
+      "average_score": 4.2,
+      "score_distribution": {
+        "5_excellent": 30,
+        "4_good": 11,
+        "3_acceptable": 9,
+        "2_poor": 5,
+        "1_unacceptable": 0
+      },
+      "error_rates": {
+        "terminology_error": {
+          "count": 25,
+          "rate_percent": 45.5,
+          "by_severity": {
+            "fatal": 0,
+            "major": 24,
+            "minor": 1
+          }
+        },
+        "deontic_error": {
+          "count": 2,
+          "rate_percent": 3.6,
+          "by_severity": {
+            "fatal": 0,
+            "major": 1,
+            "minor": 1
+          }
+        },
+        "syntactic_error": {
+          "count": 15,
+          "rate_percent": 27.3,
+          "by_severity": {
+            "fatal": 0,
+            "major": 2,
+            "minor": 13
+          }
+        },
+        "numerical_error": {
+          "count": 1,
+          "rate_percent": 1.8,
+          "by_severity": {
+            "fatal": 1,
+            "major": 0,
+            "minor": 0
+          }
+        },
+        "polysemy_error": {
+          "count": 3,
+          "rate_percent": 5.5,
+          "by_severity": {
+            "fatal": 1,
+            "major": 0,
+            "minor": 2
+          }
+        }
+      }
+    }
+  },
+  "improvements": {
+    "scenario_b_vs_baseline": {
+      "score_improvement": -0.22,
+      "percent_improvement": -4.8
+    },
+    "scenario_c_vs_baseline": {
+      "score_improvement": -0.11,
+      "percent_improvement": -2.4
+    },
+    "scenario_d_vs_baseline": {
+      "score_improvement": -0.42,
+      "percent_improvement": -9.1
+    }
+  }
+}

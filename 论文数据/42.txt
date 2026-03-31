@@ -1,0 +1,595 @@
+Challenges and Opportunities in the Revitalization of US Shipbuilding in Focus at the ABS North America Regional Committee Meeting (ABS)
+(HOUSTON) Maritime industry leaders explored the opportunities and critical challenges in the revitalization of U.S. shipbuilding and maritime infrastructure at the ABS North America Regional Committee Meeting.
+The committee heard from ABS specialists on key regulatory, technology and market factors driving a wave of change for the global industry, making training to upskill seafarers in dynamic fuels, digital systems and energy efficiency technologies more important than ever.
+Christopher J. Wiernicki, ABS Chairman and CEO, said: “We are entering a brave new world defined by rapid change, where artificial intelligence, digital twins, autonomy, advanced fuels, and digital ecosystems will impact global shipping and shipbuilding. In this new era, change and technology will dominate our conversations, our strategies, and our decisions. ABS is well placed to support shipyards and owners capitalize on the opportunities.”     
+The committee also heard about the advanced, immersive training techniques, such as the cutting-edge MetaSHIPs, that ABS is deploying to help train its surveyors and engineers along with the next generation of seafarers. Effective training is essential to enabling safer operations as evolving regulations and new technologies, especially carbon capture, electrification, and digital technologies, continue to transform the industry.
+Committee chair Captain Christopher Bulera, General Manager of Global Marine for ConocoPhillips and President of Polar Tankers, Inc., applauded ABS, led by Wiernicki, on its commitment to safety.
+“I appreciate ABS’ steadfast focus on safety excellence and their genuine commitment to collaboration. These meetings offer us all an invaluable opportunity to build meaningful connections with peers, share industry insights, solutions and strategies that keep pace with our rapidly changing maritime landscape,” said Bulera.
+Special guests, James Sagar, Senior Vice President and Managing Director of Hanwha Ocean Americas, and David Kim, CEO of Hanwha Philly Shipyard, also provided an update on Hanwha’s latest projects and recent investments.
+
+ABS与韩国技术标准院合作推动智能船舶技术及设备认证发展
+ABS与韩国技术标准院（KATS）在釜山签署谅解备忘录（MOU），核心合作方向为推动造船及船舶维保领域智能船舶、造船厂技术的国际标准化。根据合作内容，双方将通过联合研讨会开展信息交流，一方面强化国际标准化能力，另一方面简化韩国设备制造商的认证流程。同时，双方还将共同制定合格评定框架，确保相关设备符合国际法规要求。
+ABS Joins Korean Agency for Technology and Standards to Advance Smart Ship Technologies and Equipment Certification (ABS)
+(BUSAN) ABS and Korean Agency for Technology and Standards (KATS) signed a memorandum of understanding (MOU) to explore the international standardization of smart ship and shipyard technologies related to shipbuilding and ship maintenance, repair and overhaul.
+Through a series of joint workshops and seminars, the organizations will exchange information to strengthen international standardization capabilities and streamline certification procedures for Korean equipment manufacturers. The MOU also allows ABS and KATS to develop a conformity assessment framework to verify equipment compliance with various international regulations.
+“It’s important to have an open dialogue with valued colleagues to address technical, operational and regulatory topics. We are delighted to have this opportunity to work with KATS and are looking forward to finding efficiencies related to smart technologies and equipment compliance,” said John McDonald, ABS President and COO.
+ABS is a leading global provider of classification and technical advisory services for the marine and offshore industries. Learn more here.
+
+ABS与西门子携手推动造船业数字化发展
+ABS与西门子数字工业软件（DISW）在釜山签署谅解备忘录，核心目标是加速船舶设计与建造阶段船级社检验流程的数字化转型，同时推动PLM技术升级以提升船舶全生命周期的效率、数据完整性及合规性。双方合作将围绕多个关键项目展开，包括3D设计中船级规范应用、数字孪生集成、设计师与船级社的安全数据交换，以及联合研究与研讨会。合作将依托ABS 的ABS Freedom™平台与西门子的 Xcelerator 平台，重点强化适配海事法规的数字孪生及仿真能力。
+ABS and Siemens to Advance Digitalization in Shipbuilding (ABS)
+(BUSAN) ABS and Siemens Digital Industries Software (DISW) have signed a memorandum of understanding to accelerate the digital transformation of maritime classification processes across ship design and construction. The collaboration will also advance product lifecycle management (PLM) technology to enhance efficiency, data integrity and regulatory compliance throughout the vessel life cycle.
+The MOU establishes a framework for both organizations to collaborate on projects such as Class Rule application during 3D design, model-based verification and digital twin integration, secure data exchange between ship designers and Class along with joint research projects and workshops.
+The agreement will leverage the ABS PLM platform, ABS Freedom™, and Siemens DISW’s Xcelerator platform to align with maritime regulations, specifically targeting its digital twin and simulation capabilities for compliance and classification in the marine sector.
+“As a global leader in maritime classification services, ABS is proud to join forces with Siemens, a world leader in AI-powered PLM software, to develop collaborative interfaces that use enhanced data-driven tools for design decision making and digitally streamline our Class operations,” said Patrick Ryan, ABS Senior Vice President and Chief Technology Officer.
+“As the classification process is an integral part of ship design and building workflow, we understand the high importance of it. That is why we are delighted to sign an MOU with ABS to explore and establish a strategic collaboration aimed at accelerating and adapting the digital transformation of maritime classification processes,” said Joe Bohman, Executive Vice President, PLM Products, Siemens Digital Industries Software.
+To learn more about ABS’s industry-leading technology advancements support digital transformation across the maritime life cycle here.
+
+ABS首席执行官表示，在海事5.0时代，果断领导力是成功的关键
+ABS董事长兼首席执行官克里斯托弗・J・维尔尼基在北美海洋环境保护协会（NAMEPA）颁奖典礼上指出，航运业已进入海运5.0时代，其核心特征为快速变革、人工智能、先进燃料及数字生态系统，果断且以安全为核心的领导力成为行业成功的关键。他强调，新时代的领导力不仅要管理运营，更要掌控转型，需通过指导原则实现雄心与执行、创新与安全、战略与韧性的协同。维尔尼基为行业领导者提供了成功指南：一是持续聚焦绩效，全方位推动从船舶效率到战略决策的提升；二是识别并采用契合自身风险状况的转型技术，将其转化为竞争优势。他特别指出，人工智能、核能、绿色氢能、碳捕获和电池储能是塑造行业未来的五大关键技术，领导者需明确其应用定位并果断开展明智投资。
+Decisive Leadership Key to Success in a Maritime 5.0 World Says ABS Chairman and CEO (ABS)
+(NEW YORK) Shipping has entered a Maritime 5.0 world defined by rapid change, artificial intelligence, advanced fuels, and digital ecosystems, where decisive leadership is critical for success.
+That was the message to the industry from ABS Chairman and Chief Executive Christopher J. Wiernicki in a keynote address at the North American Marine Environment Protection (NAMEPA) Awards at SUNY Maritime College.
+“In this new era, change and technology will dominate our conversations, our strategies, and our decisions. The pace is accelerating, the stakes are rising, and the complexity is deepening. And that’s why leadership - decisive, clear, and safety-first leadership - is more critical than ever,” said Wiernicki.
+“It’s not just about managing operations; it’s about mastering transformation. It’s about having a set of guiding principles and key behaviors that align ambition with execution, innovation with safety and strategy with resilience.”
+He offered guidance for leaders operating in this environment.
+“So, what does our playbook for success look like? It begins with a relentless focus on performance. We must drive improvement across every dimension - from vessel efficiency to strategic decision-making. At the same time, we need to identify and adopt transformational technologies that align with our unique risk profiles. These aren’t just tools; they’re enablers of competitive advantage.
+“The five key transformational technologies that will shape our future are AI, nuclear, green hydrogen, carbon capture and battery storage. Leaders need to identify and understand where these key transformational technologies fit into their business and their risk profile and then act decisively with well-informed investment.”
+He also received a Lifetime Achievement Award recognizing his ‘distinguished career advancing maritime innovation, safety, and modernization’.
+Accepting his award, Wiernicki said ABS and NAMEPA ‘shared a common DNA’ as mission-driven organizations and hailed the impact of their work together.
+“This award is especially meaningful because it is ultimately about people. Our work touches the lives of seafarers, the communities that depend on the sea, and the future generations who will inherit the legacy we leave behind. It’s not just about achievements, it’s about impact. And that’s what makes this recognition so special.”
+
+DNV借鉴石油和天然气行业的最佳实践，为英国海上可再生能源行业提议修订风险管理框架
+DNV发布研究，比较英国海上石油和天然气与海上可再生能源行业的重大事故风险及管理实践。指出海上可再生能源行业虽未发生重大事故，但事故率上升，且未充分吸取石油和天然气行业事故教训。随着海上风电装机容量增加，浮式设施占比上升，重大事故风险管理需求迫切。石油和天然气行业有严格安全法规，而海上可再生能源行业法规未针对性管理重大事故危害。DNV提议为海上可再生能源行业量身定制安全案例方法，涵盖危害识别、风险评估和管理，以加强安全文化，预防重大事故，该方法虽聚焦英国，但有望在全球不同行业应用。
+DNV proposes revised risk management framework for UK offshore renewables industry, built on oil and gas best practice 
+DNV has released a comprehensive study comparing major accident risks and risk management practices in the UK between the offshore oil and gas and the offshore renewables industries. The study highlights the need for a revised approach to managing major accident hazards in offshore renewables as the UK advances toward net-zero emissions.
+The study Offshore renewables risk management - A pragmatic safety case reveals that while the offshore renewables industry has not yet experienced a defining major accident, incident rates are on the rise. This trend underscores the need for improved risk management strategies, particularly as historical oil and gas accidents provide valuable insights and lessons that have not been fully integrated into the renewables sector.
+As incidents become more frequent and their potential severity increases, the offshore renewables sector must adopt a more proactive and structured approach to safety. DNV has long been at the forefront of offshore safety, and while the safety case framework is well-established in oil and gas, its tailored application to renewables marks a meaningful shift. Offshore renewables risks mirror many of those in oil and gas, but are managed differently. The proposed framework offers a pragmatic path for the sector to strengthen its safety culture and better prevent future major accidents.
+According to DNV’s Energy Transition Outlook Report UK 2025 offshore wind capacity will significantly increase from around 14 GW today to 90 GW in 2050 (including 10 GW of off-grid capacity for hydrogen production). This will increasingly include floating offshore wind facilities, which will be 24% of total offshore wind capacity by 2050. This forecast confirms the growing need to address major accident risk management for offshore renewables over the coming years. 
+DNV’s study highlights that the regulatory framework for offshore oil and gas is defined by stringent safety case regulations, developed in response to catastrophic events such as Piper Alpha and Deepwater Horizon. In contrast, offshore renewables is currently governed by broader legislation, the Construction (Design and Management) Regulations, which do not specifically address major accident hazards.
+The study also reveals that existing guidance in the renewables industry tends to focus on occupational safety, often without addressing the risks associated with major accidents. Nonetheless, established risk management practices from the oil and gas industry offer a strong foundation that can be adapted to suit the unique challenges of offshore renewables. 
+Finally, to address these gaps, DNV has proposed a tailored safety case approach for offshore renewables. This framework incorporates hazard identification, risk assessment, and risk management, aiming to provide a clear and comprehensive method to communicate risk strategies to both the workforce and stakeholders.
+Hari Vamadevan, Senior Vice President and Regional Director for the UK and Ireland, Energy Systems at DNV
+Hari Vamadevan, Senior Vice President and Regional Director for the UK and Ireland, Energy Systems at DNV, emphasized the importance of this initiative: "As offshore renewables projects increase in number, scale, and complexity, research shows that accident and injury rates are also increasing. The interaction of complex systems is another source of potential new risks. 
+“Regulation in the oil and gas industry requires identification and management of major accident risk, but there is no mandated need for this in offshore renewables. This study compares major accident risk and risk management in the two industries and proposes a common risk management approach.”
+David Dimelow, Principal Engineer and Lead Author, Energy Systems at DNV
+David Dimelow, Principal Engineer and Lead Author, Energy Systems at DNV concluded that “This study compares, and differentiates between, offshore renewables and offshore oil and gas in terms of the major accident potential, guiding legislation, and risk management guidance available in each industry. Our proposal is the adoption of a fit-for-purpose safety case approach for offshore renewables, so that operators can better understand and manage their major accident risk. While currently focused on the UK, a robust risk management approach can readily be applied across different industries and globally.”
+
+DNV收购Amplitude顾问公司加速能源转型
+DNV宣布收购澳大利亚的Amplitude顾问公司，以增强其在亚太地区的电网服务能力。Amplitude成立十多年，总部在布里斯班，在交流输配电、高压直流输电等多个领域有丰富咨询经验。DNV集团总裁兼首席执行官雷米・埃里克森表示，能源行业变革下，电网是核心，收购 Amplitude 能加深DNV电网专业知识，为能源利益相关者带来更大价值。DNV亚太地区能源系统副总裁兼区域总监布莱斯・勒加洛表示，收购标志着DNV在亚太地区的扩张，反映了其支持能源转型的雄心。
+DNV acquires Amplitude Consultants to strengthen power grids expertise in Asia Pacific and accelerate the energy transition (DNV)
+Dr Matthew Rowe, Director Power Grids, Asia Pacific, Energy Systems at DNV, Merrin Brand, Chief Operating Officer, Amplitude Consultants, Brice Le Gallo, Vice President and Regional Director, APAC, Energy Systems, DNV, Les Brand, Managing Director, Amplitude Consultants, Kristine Hauge, Regional Finance & Performance Director, Asia Pacific, Energy Systems at DNV
+DNV is pleased to announce the acquisition of Australia based Amplitude Consultants Pty Ltd (Amplitude), an engineering advisory that provides transmission and distribution power grid services, to enhance its integrated service portfolio in the Asia Pacific (APAC) region.
+This strategic move reinforces DNV’s commitment to supporting customers in building resilient, efficient, and future-ready power grids, while accelerating the industry’s journey towards a sustainable and safe energy transition.
+Founded over ten years ago and headquartered in Brisbane, Australia, Amplitude has successfully delivered outcomes for a broad range of consulting engagements associated with AC power transmission and distribution, high voltage direct current (HVDC) power transmission, renewable energy project grid connections, high voltage land and submarine cables, power electronics and flexible AC transmission systems (FACTS). 
+Remi Eriksen, Group President and CEO, DNV
+Remi Eriksen, Group President and CEO, DNV, said, “As the energy sector undergoes profound transformations, the power grid is at the heart. To realize a decarbonized energy system, it is essential to scale, upgrade, and reinforce grid infrastructure.
+“The acquisition of Amplitude deepens DNV’s grid expertise and broadens our end-to-end service capabilities, enabling greater value and impact for energy stakeholders navigating the complexities of grid transformation.”
+This expanded capability significantly enhances DNV’s transmission and distribution advisory, power systems planning, and grid connection services. A key element of the acquisition is the formation of APAC’s largest HVDC advisory team with customers gaining access to exclusive technical expertise in HVDC and FACTS, backed by decades of operational experience across APAC. The strengthened offering empowers grid operators with deeper insights, broader service coverage, and regionally attuned support for grid expansion, resilience, and digitalization.
+Ditlev Engel, CEO, Energy Systems, DNV
+Ditlev Engel, CEO, Energy Systems, DNV said, “I am extremely pleased to welcome over fifty new Amplitude colleagues to Energy Systems and DNV. We are all looking forward to building strong relationships and start working together. The grid is the backbone of electrification and key to new power systems as part of the future clean energy system. At the same time, it is the single most important barrier to rapid electrification. 
+“The integration of Amplitude positions DNV as one of the APAC region’s largest international independent power grids consultancies. By combining Amplitude’s highly experienced technical experts with DNV’s global energy systems advisory, customers will benefit from robust, unbiased consultancy services tailored to address local market needs and benchmarked against global excellence.”
+Brice Le Gallo, Vice President and Regional Director, APAC, Energy Systems, DNVBrice Le Gallo, Vice President and Regional Director, APAC, Energy Systems, DNV said, “
+The acquisition marks DNV’s expansion into new geographies within APAC, with Brisbane (Australia) and Wellington (New Zealand) now part of our operational footprint. With over 45 offices across the region, DNV continues to deliver regionally tailored solutions backed by global expertise. This strategic investment reflects DNV’s ambition to support the energy transition at scale and reinforces our role as a trusted partner in building secure, sustainable, and future-ready power systems.”
+Les Brand, Managing Director, Amplitude Consultants
+Les Brand, Managing Director, Amplitude Consultants said “Amplitude’s integration into the DNV Group reflects a strong alignment of shared values and a joint commitment to delivering trusted expertise in the energy sector. By combining our complementary strengths in power systems, HVDC, and FACTS, and leveraging our distinct geographic footprints, we are positioned to offer clients across the Asia Pacific region an unmatched level of service and technical depth.”
+This acquisition of Amplitude is timely as DNV sees global electricity demand doubling by 2050 and will constitute 37% of global final energy use, a substantial rise from 20% in 2023. APAC is outpacing the rest of the world in growth but facing infrastructure challenges that must be addressed to fully realise its energy transition potential.
+Globally high voltage direct current (HVDC) lines, which are only 1% of global transmission length today, will reach 5% by 2050.
+
+LR与行业学术界联合成立新的海事创新中心
+LR与中远海运集团、上海交通大学和南安普顿大学合作成立了国际海事未来技术创新中心。该虚拟中心旨在推进低碳和零碳海事技术、智能船舶系统及数字创新的研发。它将作为行业与学术界合作的全球平台，致力于把研究成果转化为可在全球船队部署的实用解决方案，支持海事行业向更智能、可持续的未来转型。该中心由中远海运集团牵头，将借助各合作伙伴在技术标准、替代燃料等方面的专业优势，利用中远海运的运营数据和船队网络，测试和验证新的脱碳技术。
+Industry and academia launch new maritime innovation center (offshore energy)
+November 4, 2025, by Ajsa Habibic
+Lloyd’s Register (LR), in collaboration with COSCO Shipping Group, Shanghai Jiao Tong University, and the University of Southampton, has launched a new center for developing and testing zero-carbon and intelligent-ship technologies.
+Named the International Maritime Future Technologies Innovation Centre, this virtual center aims to advance research and development in low- and zero-carbon maritime technologies, intelligent ship systems, and digital innovation.
+According to the partners, the Centre will serve as a global platform for collaboration between industry and academia, supporting the sector’s transition towards a smarter and more sustainable future by focusing on translating research into practical, scalable solutions for deployment across global fleets.
+Led by COSCO Shipping Group, the innovation center will draw on each partner’s specialist strengths in technical standards, alternative fuels, vessel performance, intelligent navigation, and digital modelling.
+Using COSCO Shipping’s operational data and fleet network, it seeks to test and validate new technologies that can deliver practical, real-world decarbonization solutions.
+The founding partners have also established a Technical Committee to oversee research direction, ensure the continuity of innovation, and align the Centre’s work with the maritime industry’s evolving technical and regulatory needs.
+Prior to the center’s establishment, LR worked alongside the Shanghai Shipping and Science Research Institute, a branch of COSCO Shipping Group, and Shanghai Jiao Tong University to develop a techno-economic model for fleet energy transition.
+Nick Brown, LR’s Chief Executive Officer, said: “This partnership is about turning ambition into action. Together with our partners, we are investing in the ideas, data and technologies that will help the maritime industry meet the challenges of the energy transition head-on and drive change that benefits both business and society.”
+Professor Fraser Sturt, Director of Southampton Marine and Maritime Institute (SMMI) at the University of Southampton, added: “It is exciting for the University of Southampton to be a partner in this Global Centre. We have worked alongside LR for many years and this is a great opportunity to work with other leading organisations in the maritime sector.
+“The challenges the maritime industry faces in decarbonisation are global and can only be tackled through global collaboration. We look forward to building on our research with other leading ship operators through this new partnership to really impact the shipping industry.”
+
+Bureau Veritas supports Australia’s Defence Seaworthiness Project (BV)
+Oct. 31 2025
+Bureau Veritas Marine & Offshore (BV) has been engaged by the Australian Naval Seaworthiness Authority (ANSA) under a partnership with the Defence Seaworthiness Program.
+The Defence Seaworthiness Program is a visionary undertaking by the Australian Department of Defence (Defence) to modernize its maritime regulatory system, designed to ensure that all maritime capabilities — ships, systems, and personnel — are safe, fit for purpose, and capable of operating effectively in all conditions. It provides an integrated system of frameworks that guide how seaworthiness is achieved, maintained, and assured across all Defence maritime activities.
+The program’s magnitude lies in its role as the foundation of Defence’s maritime governance. It brings together naval flag obligations, classification rules, technical standards, and safety management systems into a single, coherent regulatory structure. This unified approach enables Defence to apply consistent risk management and assurance principles across acquisition, operation, and sustainment — ensuring that naval vessels, systems, and people meet defined requirements for safety, effectiveness, and environmental stewardship.
+This partnership reflects BV’s ongoing commitment to strengthening Australia’s sovereign capability and supporting Defence in maintaining a safe, capable, and sustainable fleet. Building on its partnership with the Australian Naval Classification Authority (ANCA), BV will provide specialist technical and regulatory support to assist ANSA in delivering the Defence Seaworthiness Program. Leveraging its nearly 200-year pedigree in maritime regulation and certification, BV’s involvement will focus on providing independent technical assurance, engineering input, and international best-practice insights to help Defence refine and implement its seaworthiness governance model. 
+As the classification partner of choice for more than 30 navies worldwide, BV has been delivering comprehensive guidance across the entire vessel lifecycle — from concept and design to operation and maintenance — supported by deep technical expertise, strong relationships with global shipyards, and ongoing investment in digital and remote capabilities.
+
+Bureau Veritas signs declaration of cooperation to accelerate nuclear for maritime applications with New Energies Coalition (BV)
+11月 5 2025
+Signed by a global alliance of industry stakeholders, this declaration promotes a European initiative to advance nuclear technologies for a safe, sustainable, and decarbonized maritime future
+With more than 30 European companies from the French and international nuclear and maritime sectors, Bureau Veritas (BV), a world leader in testing, inspection, and certification, formally signed the Declaration of Cooperation for Accelerating Nuclear for Maritime Applications to meet Climate Ambitions during the World Nuclear Exhibition in Paris. The signing represents a landmark initiative uniting international stakeholders across the nuclear, maritime, research, financial and regulatory communities in a shared commitment to promote a European initiative to advance the safe and sustainable use of nuclear technologies for maritime decarbonization.
+The declaration recognizes the critical role of the maritime sector in achieving global climate goals and the need to transition to low-carbon energy systems. It highlights the potential of Small Modular Reactors (SMRs) to become a safe, reliable, and sustainable solution for maritime and port energy systems. Together, the signatories reaffirmed their commitment to advancing innovation in line with the France 2030 Investment Plan, which allocates €1 billion to the development of innovative nuclear technologies, including SMRs. 
+The signatories have committed to an ongoing collaborative effort – across industries – to address technological, regulatory, and societal challenges, and to identify pilot projects to test and validate nuclear-powered solutions. The declaration also emphasizes transparent communication on nuclear safety to build public understanding and trust.
+In addition, the participants encourage Administrations to develop a robust European ecosystem that will facilitate the development of nuclear technologies in maritime operations; to strengthen international collaboration with the International Atomic Energy Agency (IAEA) and the International Maritime Organization (IMO); and to call on governments and institutions to provide regulatory clarity, equitable access to climate finance, and harmonized safety standards. Progress will be reviewed annually to ensure transparency and alignment with global climate and energy transition targets.
+
+MEPC decision a small blow in global energy transition progress (LL)
+03 Nov 2025
+IMO postponement ‘disappointing versus what could have been’, says InterContinental Energy chief executive Alex Tancock
+DELAYING the Maritime Environment Protection Committee’s vote to adopt the Net-Zero Framework came as a surprise to many maritime players last month who were certain that it would be adopted.
+Green fuel investments that were made in anticipation of the NZF adoption by the International Maritime Organization will be challenged by the delay.
+But green energy firms with a broader industry scope beyond the maritime space will be able to weather this road bump according to green hydrogen producer InterContinental Energy. 
+The firm is trying to break into the maritime sector, having already been involved in other heavy industries.
+Its chief executive Alexander Tancock sees another year of uncertainty ahead in the maritime sector. But with ICE’s focus on green hydrogen, he expects the impact of the delay to be minimal to his firm.
+“The large volumes of green fuels based on hydrogen are not really going to come online until the mid-2030s. So, a year delay [in the NZF adoption] for a company like us is not the end of the world,” Tancock said in an interview with Lloyd’s List on the sidelines of the Financial Times Energy Transition Summit in London.
+Investors who have been betting on the NZF can find consolation in the EU’s FuelEU maritime regulations, which should keep demand for green energy somewhat buoyed despite IMO' s postponement.
+Nonetheless, Tancock perceived the MEPC postponement as “disappointing versus what could have been happening with the IMO”. Another delay next year could cause more uncertainty.
+In addition to FuelEU, green energy firms can also find refuge in advancements in adoption of green standards in other industries to soften this blow. Tancock credited China’s emission reduction ambitions for driving big changes across global industries. 
+Tancock specifically highlighted China’s ability to innovate on the producer’s end to drive down costs. Cost has been the biggest barrier to alternative energy adoption en masse. 
+But today, it is almost impossible not to mention China and geopolitics in the same breath with ongoing tit-for-tat tariffs and port fees between the US and China.
+Threats of tariffs from the US took centre stage at last month’s NZF vote. The US threatened tariffs on countries that voted in favour of its adoption, deterring positive votes.
+Tancock sees geopolitics as an issue that will not go away in the next few years, transcending both the shipping industry and the green fuels sector.
+“If you think of the last 20, 30 years, it’s been a relatively benign environment in which the market drove many decisions in a way. I think we’re transitioning to a period in time where the geopolitics matters more.”
+But in the long term, Tancock believes that the industry will return to relative normalcy where markets drive decisions by 2040, when he expects green hydrogen production to be balanced with the industry’s requirements.
+
+IBIA and INTERCARGO bolster collaboration on marine fuels and decarbonization (offshore energy)
+November 4, 2025, by Ajsa Habibic
+The International Bunker Industry Association (IBIA) and the International Association of Dry Cargo Shipowners (INTERCARGO) have formed a partnership to reinforce collaboration between the dry bulk shipping and marine fuels communities, with a focus on decarbonization, safety, and quality.
+The two organizations entered into a reciprocal membership agreement to formalize their working relationship, underscoring the shared commitment to advancing safe, efficient, and sustainable maritime operations.
+Through reciprocal membership, IBIA and INTERCARGO expect to gain greater access to each other’s expertise, activities, and working groups.
+The agreement will encourage the exchange of knowledge and best practices, strengthen coordination in international forums such as the International Maritime Organization (IMO), and enhance engagement on issues of mutual interest, IBIA said.
+By supporting dialogue between shipowners and the fuel supply chain, the collaboration intends to promote the development of safe and reliable bunkering practices and contribute to the industry’s transition towards low and zero-carbon fuels.
+Alexander Prokopakis, Executive Director of IBIA, said: “We are delighted to welcome INTERCARGO as an IBIA member. Collaboration is vital as the industry moves towards new fuels and technologies, and this collaboration ensures our associations work hand in hand to promote safe, sustainable, and practical solutions for the future.”
+Dimitris Monioudis, Chairman of INTERCARGO’s Technical Committee, added: “INTERCARGO strives to engage and collaborate with all industry stakeholders for the sake of a genuinely sustainable dry bulk sector. IBIA’s joining the INTERCARGO wider membership will provide us with expert knowledge and experience in relation to fuels available both today as well as in the future, always focusing on safe and pragmatic roadmaps available to our members.”
+Last year, IBIA signed a memorandum of understanding (MoU) with BIMCO, the world’s largest international shipping association, to collaborate on challenges and opportunities within the areas of bunker, marine energy and maritime sectors and help facilitate shipping’s decarbonization efforts.
+
+EU moves to scale up production of sustainable maritime fuels as global race heats up (offshore energy)
+November 5, 2025, by Naida Hakirevic Prevljak
+The European Commission has adopted the Sustainable Transport Investment Plan (STIP) which sets out a common approach to boost investments in renewable and low-carbon fuels focusing on waterborne and aviation transport.
+The plan responds to the urgent need of Europe’s transport and fuels industry to unlock investments and scale up production of renewable and low-carbon fuels and is part of a comprehensive transport package introduced on November 5, 2025.
+What is more, the plan is seen as a key component of the EU Clean Industrial Deal and the EU Competitiveness Compass.
+To meet the FuelEU Maritime and RefuelEU Aviation targets, around 20 million tonnes of sustainable fuels (biofuels and e-fuels) will be needed by 2035. Achieving this will require an estimated €100 billion in investment.
+The STIP sends a clear signal to investors that Europe’s targets remain in place and that the commission will support the transition to a climate-neutral economy. By accelerating domestic production of biological and non-biological fuels, Europe can reduce its dependence on imported fossil fuels, enhance the competitiveness of its industries and lead the clean-energy transition globally, as per the commission.
+Key investment measures aiming to mobilize at least €2.9 billion through EU instruments by 2027 include:
+At least €2 billion for sustainable alternative fuels under InvestEU.
+€300 million through the European Hydrogen Bank to support hydrogen-based fuels for shipping and aviation.
+€293 million for maritime fuel projects under the Innovation Fund.
+€133.5 million in fuels-related research and innovation under Horizon Europe.
+In the medium term, the commission intends to work towards establishing a mechanism to connect fuel producers and buyers, providing revenue certainty and reducing investment risk. The plan will also strengthen international partnerships to expand global fuel production and attract imports that meet the EU sustainability criteria while ensuring fair competition for EU producers and users.
+In addition, the plan aims to reduce administrative burdens on shipping operators, freeing up resources for growth.
+“Our Sustainable Transport Investment Plan is a decisive step towards a sustainable future. It’s not just about cutting emissions – it’s about building a stronger, more competitive and resilient Europe that leads in sustainable transport. This ambitious plan shows the Commission’s firm commitment to scaling up renewable and low-carbon fuels in aviation and waterborne transport. Success will depend on close cooperation among Member States, industry, financiers and civil society to turn this challenge into a strategic opportunity for Europe,” Apostolos Tzitzikostas, Commissioner for Sustainable Transport and Tourism, commented.
+Danish Shipping: STIP includes many ‘promising’ elements
+The European Commission’s investment plan for sustainable transport includes many promising elements and highlights the need to increase the production of green fuels, including for the shipping industry, Danish Shipping said.
+At the heart of the plan lies the recognition that the EU’s ability to produce and supply more sustainable fuels is currently very limited — fuels that are essential for the green transition of both the shipping and aviation sectors. This must be addressed — and urgently, the trade and employer organization has warned.
+“The EU is in imminent danger of being overtaken by China and other ambitious players when it comes to the production of the green fuels we need to power our ships. It is therefore very positive that the Commission has focused on this issue in the STIP. The Commission proposes several sensible action points and investments, and we look forward to seeing these move from strategy to reality,” Anna Vejlby Ib, Head of Danish Shipping’s EU Representation, said.
+“The EU must focus on ensuring supply, price stability, and competitiveness when it comes to green fuels. The EU should, among other things, set common European targets for the production of green fuels. At Danish Shipping, we view positively the Commission’s proposal on de-risking long-term contracts and introducing two-sided auction mechanisms to reduce the price gap between fossil and green fuels. This is simply a prerequisite for implementing the EU’s own initiatives such as FuelEU Maritime and ReFuelEU Aviation, which aim to reduce greenhouse gas emissions,” Vejlby Ib added.
+SEA Europe: STIP is a welcome step for sustainable maritime fuels
+Shipyards’ & Maritime Equipment Association of Europe (SEA Europe) has also welcomed the ‘coherent’ initiative but highlighted the insufficient resources to drive the energy transition in maritime transport effectively.
+“The STIP allocates only EUR 2.9 billion in public support for short- and medium term measures — far from enough to trigger private investments at scale. More coordinated investment from Member States is urgently needed,” Christophe Tytgat, Secretary-General of SEA Europe, stated.
+“The maritime sector contributes to the EU Emission Trading System (ETS), yet receives little in return to support its energy transition. Decisions on revenue use are left to individual Member States, rather than being mandated. We urge the European Commission to ensure that a fair share of ETS revenues is reinvested in the maritime sector. This includes shipyards and maritime equipment manufacturers, who play a crucial role in the sector’s decarbonisation. The STIP misses this opportunity, and we call on the Commission to propose an amendment to the ETS Directive to channel these investments appropriately,” he continued.
+“EU policies should also support European shipyards and maritime equipment manufacturers in modernising their facilities and improving their efficiency, while providing concrete incentives for shipowners to choose European shipyards for the energy transition of their fleets. This is vital for the resilience of Europe’s maritime cluster,” Tytgat concluded.
+
+EU-funded project targets next-gen ocean energy systems (offshore energy)
+November 4, 2025, by Zerina Maksumić
+The European Marine Energy Centre (EMEC) has launched the FOREST (Future Ocean Renewable Energy System Technologies) project with support from the European Commission under the Horizon Europe program.
+According to EMEC, the €4 million project brings together eight partners from the UK, Portugal, Spain, and Sweden to develop subsea components and digital technologies aimed at improving durability, reliability, and efficiency in ocean energy systems.
+Coordinated by EMEC in Orkney, Scotland, the three-year project seeks to enhance the performance of ocean energy arrays, reduce the levelized cost of energy (LCOE), support sustainability across the sector, and speed up market deployment. The project will also produce data and insights on ocean energy farm operations, focusing on availability, maintainability, reliability, survivability, and sustainability.
+“The FOREST project marks a major step forward for ocean energy, bringing together leading expertise from across Europe to tackle some of the sector’s most persistent challenges,” said Matthew Finn, Managing Director at EMEC.
+“By developing and testing next-generation subsea technologies here in Orkney, we’re advancing the reliability and efficiency of the ancillary systems crucial for ocean energy array deployments and helping to drive down costs. This collaboration demonstrates the power of innovation and partnership in accelerating the transition to clean, sustainable energy.”
+According to EMEC, the project will deliver three core innovations, including 33 kV super dynamic cables and a connection hub for ocean energy arrays designed by SubConnected, a subsea cable quick connector system developed by Apollo, and an optical measurement platform by Indeximate that integrates artificial intelligence and machine learning from CENER and Intelligent Plant to monitor cable and device health and optimise array performance. 
+These systems will undergo testing at EMEC’s wave and tidal test sites in Orkney, in collaboration with wave and tidal energy developers. Bureau Veritas will oversee compliance with international certification standards.
+“This project and its investment in advancing cutting-edge subsea technologies will help to catalyse the advancement of the renewable marine energy sector. A sector where Scotland has led the way through the development and deployment of a number of groundbreaking marine energy devices,”  said Scotland’s Energy Secretary, Gillian Martin.
+“It is particularly heartening to see that this project is coordinated by Scotland’s European Marine Energy Centre in Orkney, supported by Horizon Europe. This international collaboration highlights the importance of sharing expertise and innovation to accelerate market readiness in order to realise the potential of marine energy in supporting our transition to net zero.”
+According to EMEC, FOREST supports the EU Strategy on Offshore Renewable Energy and the Strategic Energy Technology (SET) Plan, aligning with the EU’s 1 GW ocean energy target. By improving reliability and reducing costs, the project is expected to strengthen investor confidence and accelerate the global deployment of ocean energy farms. 
+The FOREST consortium includes EMEC (Coordinator), Indeximate, Intelligent Plant, Bureau Veritas and Apollo (UK), WavEC Offshore Renewables (Portugal), CENER – National Renewable Energy Centre (Spain), and SubConnected (Sweden).
+
+Global LNG trade flows teeter on knife’s edge ahead of EU’s due diligence rules (LL)
+04 Nov 2025
+More LNG could be diverted to Asia instead if Corporate Sustainability Due Diligence Directive is adopted as exporters look to circumvent penalties associated with it
+IMPORTS of liquefied natural gas into Europe have come under pressure ahead of the EU’s Corporate Sustainability Due Diligence Directive phased implementation beginning next February.
+Major LNG exporters Qatar and the US two weeks ago hit out at the directive, citing that its anti-competitive nature will “cause considerable harm to the EU and its citizens, as it will lead to higher energy and other commodity prices, and have a chilling effect on investment and trade”.
+The comments came from a letter jointly written by the US secretary of energy Chris Wright, and Qatari minister of state for energy affairs Saad Sherida Al-Kaabi.
+The letter highlighted four articles in the directive that the US and Qatar took issue with, namely:
+Article 2, on the directive’s extraterritorial application
+Article 22, on transition plans for climate change mitigation which requires companies to have transition plans in line with the Paris Agreement and 2050 climate neutrality targets
+Article 27, on penalties for non-compliance which will not be less than 5% of the company’s net worldwide turnover in the previous year
+Article 29, on civil liability of companies
+“Together, these provisions pose significant challenges and seriously undermine the ability of the American, Qatari, and broader international energy community to maintain and expand their partnerships and operations within the EU,” the letter read.
+Al-Kaabi reiterated Qatar’s hard stance against the directive yesterday.
+“If Europe cannot look at how they can water down the CSDDD or cancel the CSDDD, and still have a penalty of 5% of our total world turnover…we will not be delivering LNG to Europe for sure. 100%.”
+His comments came during a panel discussion at UAE energy forum ADIPEC 2025 in Abu Dhabi.
+Al-Kaabi went on to highlight Qatar’s fundamental belief that achieving net zero emissions is impossible. This directly contravenes the CSDDD requiring parties to be compliant with the EU’s sustainability targets.
+He also emphasised that there will be implications beyond the oil and gas sector, citing the automobile sector as an example.
+Qatar is a major LNG producer globally. Cutting ties with Europe would cause a dent in its exports. But Qatar mainly supplies LNG to Asian countries.
+Data from price reporting agency Argus Media show that 85% of Qatar’s LNG exports went to Asian ports in 2024. Only 14% found its way to Europe.
+This year, 87% of Qatar’s LNG exports were to Asian countries with exports to Europe falling three percentage points to 11%.
+Europe would face a much bigger problem if the US joined Qatar in stopping LNG exports to Europe.
+In 2024, US LNG made up 44% of Europe’s imports. This rose to 56% this year.
+“US LNG imports have been the single most important factor in Europe reducing its reliance on Russian gas from approximately half of its needs to less than 20% since 2022” said Argus’ LNG and power generation fuels business development manager Bryan Lim.
+Lim iterated that US LNG was “crucial for Europe’s security of supply, especially in the face of geopolitical instability and potential supply shortfalls”.
+With the cost of delivering LNG to Europe expected to rise because of CSDDD, major LNG exporters could instead focus on selling more cargoes to Asia.
+“Such a shift may increase supply in the region, thereby raising the likelihood of downward pressure on Asian LNG prices,” Lim said.
+Beyond trade flows, Lim also hinted that the potential lack of LNG supplies in Europe could limit the region’s LNG bunkering ability.
+Newbuilding LNG dual-fuel vessels have been a popular choice by container carriers as part of their strategy to prepare for the International Maritime Organization’s Net-Zero Framework.
+Europe’s absence in LNG bunkering could be a big roadblock for shipping’s energy transition.
+
+Poland to invest EUR 2.35bn in major port expansion (shippingwatch)
+The port, which will be able to handle two million TEUs annually, is expected to cost EUR 2.35bn.
+Poland has launched a major expansion of the country’s third-largest port in Świnoujście, reports Polish media agency Polskie Radio.
+According to the media, the port will be able to handle up to two million TEU (20-foot containers, ed.) annually and is expected to cost up to EUR 2.35bn at today’s exchange rate.
+According to Poland’s Deputy Minister of Infrastructure, Arkadiusz Marchewka, the redevelopment will enable the world’s largest container ships to call at the port and deliver a faster return than the previous plan, which was drawn up under a previous government.
+He elaborated, according to the media, that the project will ensure the port’s development “for decades.”
+Poland’s largest port terminal is the Baltic Hub Container Terminal, located in Gdańsk. The world’s largest container ships, with a capacity of over 24,000 TEU, are able to call at this port.
+The expanded port in Świnoujście includes a 70 km-long entrance channel that is 500 meters wide and 17 meters deep, breakwaters, 2,900 meters of quay, two 3 km-long railway entrances, and a siding with ten 800-meter-long tracks, as well as new energy infrastructure.
+The port is designed to handle 400-meter-long container ships.
+
+China-France green shipping corridor signed to ‘advance’ zero-carbon shipping routes (offshore enegy)
+October 31, 2025, by Sara Kosmajac
+China and France have put pen to paper on an agreement to establish a green shipping corridor with the aim of accelerating efforts within the maritime decarbonization landscape, French classification society Bureau Veritas (BV) has revealed.
+As disclosed, the green shipping corridor is envisaged to be set up between China’s Ningbo Zhoushan Port and the French HAROPA Port.
+The initiative was unveiled at a recent event focused on the creation of sustainable global shipping solutions that was co-hosted by the Chinese Ministry of Transport and the Shanghai Municipal People’s Government.
+BV has highlighted that the core focus of the gathering was exploring maritime sustainability and investigating potential paths for future collaboration between the two nations, with the maritime industry acting as a focal point of the discussions.
+According to the classification society, the event had produced 30 “major” outcomes, encompassing a seven-point framework of the green shipping corridor initiative.
+In addition to aiding the development of the corridor network, the framework will reportedly also support clean energy-powered vessels, near-zero-carbon ports, as well as environmentally friendly fuel supply and certification systems.
+As informed, the corridor between HAROPA Ports and Ningbo-Zhoushan represents a collaboration between Bureau Veritas, CMA CGM, Zhejiang Provincial Seaport Investment & Operation Group, HAROPA Ports, MSC Group, MSC Terminal Investment Limited, and the China Waterborne Transport Research Institute.
+The deal is said to build on a memorandum of understanding (MoU) that was inked at the recently held Maritime Silk Road Forum in China.
+“This corridor will model international cooperation in green shipping, aligning with climate goals and enhancing China-Europe maritime ties,” Matthieu de Tugny, Executive Vice President, Industrials and Commodities, Bureau Veritas, commented.
+Green shipping corridors have gained a lot of traction worldwide, with the number of such projects jumping by 40%, according to a report published in September last year by the Getting to Zero Coalition. Chinese ports and organizations have not fallen behind this trend.
+At the end of October 2025, the Ministry of Transport of the Republic of Singapore and the Ministry of Transport of the People’s Republic of China formalized a green shipping corridor initiative between the two nations, following the earlier established municipality-level and provincial-level projects with Tianjin and Shandong.
+Similarly, in August this year, the Port of Barcelona and Shanghai International Port Group (SIPG) joined forces to intensify the connections between both ports and share knowledge in the areas of digitalization, standardization, and decarbonization of maritime transport.
+In May, Ningbo Zhoushan Port penned contracts with Germany’s Port of Hamburg and the Port of Wilhelmshaven and Spain’s Valenciaport regarding another corridor agreement.
+
+Singapore and Korea to establish green and digital shipping corridor (offshore energy)
+November 3, 2025, by Ajsa Habibic
+The Ministry of Transport of the Republic of Singapore and the Ministry of Oceans and Fisheries of the Republic of Korea (ROK) have joined forces to establish the Singapore-ROK Green and Digital Shipping Corridor (GDSC).
+The collaboration was formalized with a memorandum of understanding (MoU) signed on November 2.
+Under the agreement, the Maritime and Port Authority of Singapore (MPA) and the Ministry of Oceans and Fisheries will explore and implement initiatives to support the maritime sector’s transition to zero or near-zero greenhouse gas (GHG) emission fuels.
+The planned initiatives include developing bunkering infrastructure, aligning technical standards, exchanging technical knowledge, conducting trials with industry and research partners, and providing joint training for maritime stakeholders.
+The MoU also aims to accelerate digitalization to enhance information exchange and operational efficiency.
+Jeffrey Siow, Acting Minister for Transport, said: “This partnership underscores our shared commitment to building a sustainable and future-ready maritime sector. By advancing clean energy, digital innovation, and skills development, we not only address national priorities but also contribute to global efforts for green shipping and strengthen supply chain resilience.”
+Chun Jae Soo, Minister of Oceans and Fisheries, added: “The Republic of Korea and Singapore are key maritime partners in Asia, and together we will lead efforts to achieve international shipping decarbonisation. Through this cooperation, both countries will promote the adoption of green fuels and digital solutions, contributing to the sustainable growth of the global maritime sector.”
+Just recently, Singapore reached a similar agreement with China to establish a green and digital shipping corridor, intending to foster innovation, enhance maritime connectivity, and support the global transition towards a more sustainable maritime sector.  
+
+China passes revised Maritime Law (seatrade)
+Revised law includes digitalised documents, requirements for environmental protection, and the relationship between domestic and international markets.
+October 31, 2025
+2 Min Read
+China's top legislature passed the country's newly revised Maritime Law, taking effect on 1 May 2026.
+The revision of the Maritime Law adapts to the latest trends in shipping and trade and concerns the prosperity and stability of China's shipping industry and foreign trade.
+Based on China's status as both a major shipping power and a major trading nation, this comprehensive revision aims to reasonably balance the rights and responsibilities of relevant industry stakeholders, effectively stimulate endogenous momentum and vitality, and at the same time, refine and improve the maritime legal system with Chinese characteristics that aligns with international trends, thereby better adapting to high-level opening up.
+The main revisions are as follows:
+First, it aims to unify the legal application for domestic and international maritime cargo transport, better coordinate both domestic and international markets, and further promote the development of shipping and trade.
+Second, it seeks to appropriately adjust the rights and obligations of parties involved in maritime activities, reasonably allocate responsibilities and risks, and foster the formation of clearer and more stable market expectations.
+Third, in response to the practical need for the digitalization of shipping documents, it adjusts the rights and obligations of parties in maritime activities and clarifies the legal status and application rules for electronic transport records, to foster stable market expectations and provide an institutional guarantee for shipping industry's digital transformation.
+Fourth, to meet new requirements for marine environmental protection, the law introduces a new chapter on liability for ship oil pollution damage, further strengthening the legal framework for marine ecological conservation.
+Fifth, it optimizes the rules governing the application of law in foreign-related matters, stabilizes expectations for legal application, and better protects the legitimate rights and interests of Chinese and foreign parties.
+“The law has played a significant role in promoting the development of maritime transport and economic trade. According to statistics, over 90% of the total volume of foreign trade goods in China is transported by sea, and the Law has played a vital role in this process,” said Zhu Zhenyu, Deputy Director of China’s Water Transport Bureau of the Ministry of Transport.
+"It provides clear regulatory guidance for shipping activities, offers comprehensive legal protection for all parties involved in maritime transport, and serves as a powerful legal instrument for resolving foreign-related maritime disputes," continued Zhu.
+
+Norwegian-American cooperation will prevent GPS misdirection (shippingwatch)
+Ships from Wallenius Wilhelmsen and Frontline have tested the new product.
+Norwegian shipping company Tschudi, tech supplier SGMTechnology and US-based defense company Nal Research Corporation have launched a new maritime solution aimed at protecting vessels against the consequences of invisible threats such as jamming and spoofing.
+With the Russian aggression in Ukraine, cyber and information warfare has intensified security concerns for shipowners :
+“We have seen spoofing and jamming threats increasing, which pose true risk to seafarers, vessels and cargo,” Henry Tschudi, business developer at family-owned Tschudi Shipping Company says.
+Jamming
+Jamming involves sending very strong signals to interfere with the GPS signals.
+Jamming is more noticeable because it results in a complete loss of GPS functionality, and GPS receiver stops working.
+Jamming results in no position data.
+Spoofing
+Spoofing is a more insidious threat as a malicious entity sends fake GPS signals to the receiver, tricking it into calculating a false position.
+The user is unaware of the problem because the GPS appears to be working correctly, mislead navigation systems
+The new product, PntGuard, where the first three letters stands for positioning, navigation, and timing, can be helpful in preventing accidents and costs for vessels that might incur if their route is altered due to malicious attacks, says the company.
+The risk of collison and extra costs
+The team has tested their product in a six-month trial on board of ten different vessel types, including one from Wallenius Wilhelmsen and a Frontline supertanker.
+Earlier in June, Frontline’s Front Eagle was involved in an accident in the Persian Gulf. According to the maritime safety services Ambrey , this was the result of increased navigational hazards created by vessels trying to evade sanctions and inspection.
+“Current solutions can only detect and warn on interference. It is helpful, but it is not enough for those that navigate,”
+Robert Bills, president at NAL Research Corporation
+Collision is only one of the potential outcomes of GPS manipulation:
+“A vessel could end up without knowing in the territorial waters of hostile countries such as Iran, which usually arrest vessels that stay too long in their waters,” says Henry Tschudi.
+The pattern shows an increase of the phenomenon not only in the Baltic Sea and the Persian Gulf, but also in the Arctic.
+Henry Tschudi believes that, as information warfare has now spread globally the product could provide assistants to shipowners who sails in all routes and directions.
+Showing deviation in order to take action
+Many shipping companies have already introduced existing solutions to counter spoofing and jamming which uses GNSS and GPS systems.
+The Global Navigation Satellite System (GNSS) has been the golden standard for navigation for the maritime world, and solutions trying to address the issue of spoofing have relied on GNSS and GPS systems.
+But the three companies behind the new product are convinced that their product can provide an extra layer of protection:
+“Current solutions can only detect and warn of interference. It is helpful, but it is not enough for those that navigate,” says Robert Bills, president at Nal Research, who worked on PNT technology for over 10 years, now tailoring it specifically to the maritime segment.
+On a ship, the captain typically relies on GPS for navigation, which can easily be spoofed, and show a different – and misleading – position.
+The new system technology relies on the Iridium system of 66 cross links satellites in the European Low-earth Orbit (LEO) system to show the exact position of the vessel.
+Unlike the US-based GPS satellites, the LEO’s ones are much closer to the Earth and because of their further proximity, they send signals that are much stronger and more accurate.
+On the hardware side two component will be intalled on the vessel: a assured positioning, navigation and timing (APNT) receiver on deck connected with an Iridium PNT service and a below-deck unit.
+“This is a simple plug and play solution,” tells Steffen Grefsgård, chief executive at SGMTechnology.
+In practice the vessel’s captain will see on the screen that the GPS position is deviating from the position provided by the LEO system.
+
+UK issues guidance for shipping to help thwart sanctions evaders (shippingwatch)
+Due diligence and know-your-customer among measures encouraged by the UK government as it looks to clamp down on Russian sanctions breaches.
+The UK government has issued guidance specifically for the freight and shipping industries to help clamp down on Russian sanctions evaders.
+It is recommending ”enhanced due diligence procedures” as well as customer screening to identify any Russian sanctions breaches and avoid potential penalties.
+The guidance is intended for freight forwarders, carriers, hauliers, customs intermediaries, postal and express operators, and other companies facilitating the movement of goods, the gorvernment says.
+Examples of potential sanctions evasion include instances when a customer is willing to pay significantly above the known market rate for the product and destination, potentially due to taking an unnecessarily complex or circuitous transit route.
+In addition, vague labelling or last-minute changes to destination or using a third-party for onward delivery should raise questions, the government advises.
+Failure to comply with sanctions is ”a serious offence” and those who breach them may be subject to large financial penalties or referral for criminal prosecution.
+In May this year, GBP 1.16m was paid in relation to the export of goods in breach of Russian sanctions, which is the largest compound settlement the revenue and customs department has concluded for a Russia sanctions offence.
+
+India bags $135bn in investments at India Maritime Week 2025 (LL)
+31 Oct 2025
+Singapore will be a key partner in India’s maritime future with various agreements highlighted at the conference
+INDIA’s maritime industry secured a combined $135bn in investments during this year’s India Maritime Week held from 27-31 October in Mumbai.
+This year’s event saw 41% rise in investments generated compared to India’s last major shipping summit, the Global Maritime India Summit, held in October 2023.
+A total of 600 memoranda of understanding were signed at this year’s conference.
+India has grand ambitions for its shipping sector outlined in its 25-year maritime roadmap Maritime Amrit Kaal Vision 2047. The nation aims to drive sustainable, technologically advanced, and investment-driven maritime growth.
+Prime Minister Narendra Modi in his address on Wednesday highlighted the importance of the shipping sector, placing a strong emphasis on bringing India back to its former highs in shipbuilding.
+Of the $135bn invested at this week’s conference, 30% was targeted at port development and modernisation. Sustainability, shipping and shipbuilding, and port-led industrialisation each accounted for 20%. The remaining 10% invested was targeted at trade and business knowledge partnerships.
+“The signing of over 600 MoUs demonstrates the unprecedented global confidence in India’s maritime potential. These partnerships are not just investments — they are commitments toward building a sustainable, resilient, and globally competitive maritime future,” union minister for ports, shipping and waterways Sarbananda Sonowal said.
+The Shipping Corporation of India pledged $11.3bn to expand its fleet to 216 vessels by 2047. This will add around 10m gross tonnage.
+India’s oil and gas public sector undertakings also launched 59 new shipbuilding orders, totalling $5.4bn.
+Other noteworthy agreements and investments include:
+V.O. Chidambaranar Port Authority and Jindal India Power setting out to build a green ammonia plant and storage facility in Tuticorin worth $5.3bn.
+Paradip Port Authority and ACME Clean Tech Solutions setting up a green hydrogen project valued at $5bn.
+A power purchase agreement with HIF Global for an e-methanol project worth $4bn.
+Jawaharlal Nehru Port Authority and Adani Ports singing an MoU for the development and maintenance of land at Vadhvan Port, valued at $3bn and another $2.8bn MoU for the development and operation of container terminals at Vadhvan Port.
+JNPA and Boskalis International signing a separate $3bn MoU for land development and maintenance at Vadhvan Port.
+VOCPA signing a $2.9bn MoU with Green Infra Renewable Energy Farms/Sembcorp for a common storage area for green ammonia/hydrogen.
+DP World investing $5bn to boost India’s supply chain networks.
+Maersk investing $2bn to expand Pipavav port.
+The role of foreign investments will continue to be pivotal in India’s maritime evolution, with Singapore becoming a key partner for India’s maritime sector.
+The two countries held a meeting at the event to review its recently signed Singapore-India Green and Digital Shipping Corridor agreement. This MoU was signed in September.
+Singapore’s PSA International in September inaugurated the second phase of expansions at JNPA, a project worth $1.3bn.
+India also invited Singapore to strengthen its commitment to developing India’s maritime sector by joining India’s $11.3bn Maritime Investment Roadmap to boost shipbuilding, port modernisation and green-fuel collaboration.
+Singapore’s High Commissioner to India Simon Wong on social media platform X said that Singapore was “glad to be India’s largest foreign investor, including in port infrastructure.”
+Wong went on to express Singapore’s continued support to partner India in developing its maritime sector.
+
+World’s first solar energy system installation completed on seagoing ship (offshore energy)
+October 31, 2025, by Naida Hakirevic Prevljak
+Dutch maritime solar innovator Wattlab has delivered a seaworthy solar energy system for a diesel-electric vessel owned by compatriot shortsea shipping company Vertom.
+After two successful pilots with Wattlab in three years, Vertom chose to outfit its latest coaster with 79 kWp of installed solar power – the first seagoing vessel to do so.
+The 7,280 dwt diesel-electric multipurpose cargo vessel MV Vertom Tula was delivered earlier this year.
+As explained, the solar system represents “a major technical milestone and a step forward for sustainable shipping”.
+Wattlab has delivered and installed 44 Solar Flatracks that will provide power to onboard systems, reducing 20% of the hotel load.
+To understand and test Wattlab’s new technology and benefits, Vertom executed two pilot projects with Wattlab before deciding to fully outfit this newbuild.
+After production and assembly in September in Wattlab’s new production facilities in Rotterdam, the 44 Solar Flatracks were installed onboard within a day in the Port of Harlingen.
+The SolarDeck pilot project has been co-financed by the European Union’s Just Transition Fund (JTF). The JTF is a new instrument of the Cohesion Policy 2021-2027, as the first pillar of the Just Transition Mechanism in the context of the European Green Deal, aiming at achieving EU climate-neutrality by 2050.
+“We thank Vertom for their trust and the smooth collaboration in the past three years. Without them we could not have achieved this milestone; that goes both for the vessel itself as for the technology. We wish the Vertom Tula and its crew fair winds and following seas! In addition, we thank the EU’s Just Transition Fund (JTF), which co-financed this project,” Bo Salet, Co-founder and CEO of Wattlab, commented.
+“During the pilots, the test results showed that the Solar Flatrack system performs well in the tough coastal shipping environment. Based on the results of our own and TNO’s research in the past months, we consider Wattlab’s Solar Flatrack an effective option for reducing GHG and pollutant emissions. Of course, these things also depend on the conditions our vessels operate in, but it’s clear that the system can provide both a positive ROI and contribute to CO₂ reduction in shipping,” Thomas van Meerkerk, Business Development Manager at Vertom, said.
+Dutch independent research organization TNO has validated the CO2 emission reduction and ROI time of the system. Their report will be published shortly.
+Having a first full-scale system operational on a coaster is said to mark an important step in the evolution of maritime decarbonization strategies. With rising regulatory pressure (e.g. FuelEU Maritime, EU ETS) and volatile fuel prices, shipowners and operators are seeking ways to diversify their onboard energy mix.
+This project sets the stage for wider adoption across the sector, delivering emission reductions, fuel savings, and energy resilience, according to the two companies.
+
+What US-China trade deal means to crude, LPG, dry bulk and box shipping (LL)
+04 Nov 2025
+The shipping consequences of the US-China trade deal are complicated. There is a mix of positives and negatives, effects vary by segment, and the staying power of the agreement is a crucial variable
+IF US-China relations deteriorate, shipping executives say it’s good for rates because disruptions create fleet and trade-flow inefficiencies. If US-China relations improve, they say it’s good for rates because volumes rise.
+You can’t have it both ways. There’s a mix of positives and negatives in both scenarios, and different consequences in the short and long terms.
+Last week’s US-China trade deal is a case in point: there are upsides and downsides for rates, they vary by shipping segment, and there is a big question mark on the détente’s duration.
+Dry bulk shipping
+According to the White House fact sheet, China has committed to purchase at least 12m tonnes of US soyabeans in November and December, and at least 25m tonnes per year in 2026-2028. China would also resume sorghum purchases.
+The White House also said that China agreed to suspend all tariffs on US agriculture imposed since March. The current Chinese tariff on US soyabeans is 34%, according to the American Soybean Association.
+China has boycotted US soyabean purchases since April, replacing them with volumes from Brazil and Argentina.
+According to cargo inspection data from the US Department of Agriculture, Chinese imports of US soyabeans were down 3.66m tonnes in January-August versus the year before. Chinese imports of sorghum were down almost as much, by 3.59m tonnes.
+That data understates the threat to US exports from China’s shift to South America, because the US soyabean export season is primarily in the fourth quarter.
+According to Commodore Research, “The 25m-tonne annual commitment is not as significant as it might seem, considering that China in recent years has always been buying at least 25m tonnes. The 12m-tonne commitment [for November and December] is more interesting to us, considering how robust this total is for two months.”
+“For shipping, this truce could not be timelier,” said Xclusive Shipbrokers. “The absence of this route in recent months had erased close to 200 voyages and sharply thinned Q4 employment. Atlantic-Pacific repositioning costs are already tightening lists in the [US] Gulf, and fresh demand for prompt loadings is slowly creeping into FFA [forward freight agreement] pricing for early 2026.”
+The caveat is that China’s shift towards more South American cargoes has been touted by shipping executives as a positive for rates due to the slightly longer voyage distance versus the US Gulf and the higher congestion at South American ports.
+This implies that a return of China to the US could be negative for tonne-miles and tonne-days on a full-year basis.
+LPG shipping
+Liquified petroleum gas shipments aboard very large gas carriers have been affected by US and Chinese port fees, as well as the 10% Chinese tariff on US propane.
+The US port fees on Chinese-operated ships forced VLGCs operated by Cosco out of the US Gulf market and into the Middle East Gulf. As a result, US Gulf VLGC rates were significantly above MEG rates in late September and early October, prior to the October 14 port fee implementation date.
+Meanwhile, the Chinese port fees raised questions about the liability of US-listed Dorian LPG, which operates 25 VLGCs.
+The suspension of US port fees on November 10 will bring Cosco VLGCs back to the US Gulf, and the suspension of Chinese port fees will remove concerns about Dorian.
+VLGC spot rates have spiked since the US-China trade agreement.
+The Baltic Exchange MEG-Japan index was at $56,098 per day on Tuesday, up 53% versus October 24. The US Gulf-Japan index was at $64,015 per day, up 38% versus October 24.
+“The rally has been fuelled by the US-China truce and suspension of port fees,” said Clarksons Securities analyst Frode Mørkedal on Tuesday.
+“Brokers now report that [Chinese-linked VLGCs] are returning to the US market, which should tighten the MEG position list considerably. As ships reposition into different trade routes, they are effectively out of the market for a while.
+“These effects are expected to normalise over time,” he added.
+Jefferies analyst Omar Nokta attributed the recent US Gulf VLGC spot rate spike to a driver that has nothing to do with US-China trade relations. He noted that the US propane discount relative to both Asia and Europe has widened by 14% and 25%, respectively, since mid-October.
+Another factor to watch in the VLGC market is future Chinese buying of US propane.
+According to data from Vortexa, US LPG exports to China aboard VLGCs averaged 603,000 barrels per day in full-year 2024 and 616,000 bpd in the first quarter of this year, before dropping to just 298,000 bpd in April-October as a result of trade tensions.
+Monthly Chinese imports of US LPG bottomed at 159,000 bpd in May and have been rising since then, reaching 414,000 bpd in October.
+“You do see US LPG exports returning to China, however, because the 10% baseline tariff remains in place, we will continue to see China looking to diversify its import portfolio and the US diversifying its export portfolio,” said Vortexa head of Americas market analysis Samantha Hartke during a webinar on Tuesday.
+“We do not expect the record highs, just because both sides are doing their best to diversify.”
+Crude tanker shipping
+In the crude tanker sector, the suspension of Chinese port fees on US-linked vessels on November 10 will remove market inefficiencies, a negative for very large crude carrier rates.
+“The removal of these measures should be bearish for freight levels,” said Gibson Shipbrokers.
+“The VLCC market in particular has been impacted over the past two weeks by confusion over which vessels can call in China without risk of fees. In theory, with these issues now removed, charterers should see increased options when it comes to fixing.”
+Conversely, a resumption of Chinese buying of US crude would be positive for VLCC tonne-miles.
+According to data from the Energy Information Administration, China imported 8.3m barrels of US crude in January and February, then ceased purchases. It imported 79.2m barrels in 2024 and 167.4m barrels in 2023.
+“Overall, we believe this ‘truce’ will have a net positive effect on the tanker market as the benefits of resumed crude oil exports from the US Gulf to China will outweigh the minor negative impact of the removal of the inefficacies caused by the suspension of the port fees,” said Erik Broekhuizen, head of marine research and consulting at Poten & Partners.
+According to Gibson, “Talks of increased US energy purchases could be positive for VLCCs in particular. However, past experience has shown us that commitments to make big energy purchases are rarely delivered in full.”
+There are reasons for scepticism. China still has a 10% tariff on US crude and the White House fact sheet made no mention of energy purchases.
+Container shipping
+The trade deal removed the threat of a new 100% incremental US tariff on Chinese goods and pared existing tariffs. That’s good news for container shipping demand versus the alternative.
+“Lower tariffs ease pressure on US containerised imports, which are now expected to fall around 8% [in 2026] instead of 9%,” said Mørkedal.
+“If the previously threatened 100% tariffs had been introduced, volumes would have dropped as much as 15%.”
+The US said it will reduce the 20% fentanyl emergency tariffs on China to 10% starting on November 10. The reciprocal tariff will remain at 10% for a year and not snap back to 34%.
+According to the Peterson Institute, total US tariffs on Chinese goods averaged 58% prior the meeting on US president Donald Trump and Chinese President Xi Jinping. The latest deal would bring the average down to 48%.
+Evercore ISI China analyst Neo Wang believes the remaining 10% fentanyl tariff “should be gone in six months”. He said in a client note that “its complete removal is possible and officially hinges on the White House’s assessment of Beijing’s actions to address the US fentanyl concern”.
+Wang expects the removal of the final 10% “to be announced close to or during Trump’s visit to China in April 2026”.
+If so, US tariffs on Chinese goods would fall to 38%, including the 10% reciprocal tariff, 20% in pre-Trump 2.0 tariffs and 8% of Trump 2.0 sectoral tariffs. That would lower the spread with other Asian trading partners of the US, whose goods are being charged a tariff of around 20%.
+There are some theoretical negatives for container shipping as well.
+The tariff strategy under Trump 1.0 was to push US importers to diversify supply chains away from China to other countries. The strategy under Trump 2.0 appears to be revenue collection, with far lower tariff differentials between trading partners.
+A report in the New York Times highlighted how companies manufacturing goods overseas are planning to reduce diversification from China, given increasingly limited upside due to high tariffs elsewhere.
+Supply chain diversification is positive for container shipping demand, as more complex supply chains require more tonnage.
+Likewise, port fees were seen as a positive for the industry because it reduced the efficiency of the fleet, incentivising non-Chinese ships for US calls and Chinese ships for Chinese calls. This was particularly positive for containership lessors.
+“If you’re providing shipping capacity, you prefer a fragmented supply chain, an inefficient supply chain, a supply chain that requires more ships and capacity to run it. So, broadly speaking, disruption is good,” said Thomas Lister, chief executive of Global Ship Lease, at the Capital Link New York Maritime Forum last month.
+If so, then no port fees and a less supply chain diversification is bad.
+The counterargument is that it’s only bad if market participants believe there will be a lasting trade peace between the US and China. This is, after all, is the third “deal” with China announced by Trump in the last six months, and there are no guarantees it will survive its one-year term.
+
+No instant fix from Trump-Xi tariff truce (seatrade)
+Spot box rates on the Transpacific are likely to continue falling over the next 12 months, Xeneta warns.
+November 3, 2025
+2 Min Read
+President Trump may continue to revel in the aftermath of his ‘amazing’ meeting with China’s President Xi, but container lines on the Transpacific are likely to face weak demand, declining volumes and more falling rates through 2026.
+Leaders of the world’s two largest economies agreed a truce on tariffs but analysis by Xeneta indicates that it will not halt the decline in rates over the coming year. Box rates from China to US West Coast have plunged over the last 12 months – down a whopping 59% year-on-year to $2,147 per feu. Spot rates to the East Coast are down sharply too, with a fall of 48% to $3,144 per feu.
+“The US-China truce is a positive development,” said Emily Stausbøll, Xeneta Senior Shipping Analyst, on Friday, “but it will not suddenly breathe life into weakening ocean container shipping demand on Transpacific trades. 
+“Tariffs are still high despite the truce, and US shippers will use the first half of 2026 to draw down inventories built up through frontloading imports earlier in the year to protect supply chains in the wake of the escalating trade war,” she added. “Xeneta expects global average spot rates to fall up to 25% during 2026 and long-term rates to drop up to 10% against this backdrop of subdued demand between the world’s two more powerful trading nations.”
+If the Xeneta forecast for 2026 proves correct, it would leave global average long-term rates 20% below levels prevailing in December 2023, prior to the escalation of conflict in the Red Sea. 
+“The US-China truce sees the removal of port fees for ships calling at both sides of the Pacific,” Stausbøll noted. “This is welcome news for carriers, with some being hit with multi-million-dollar port fees, but they are still heading towards potentially loss-making territory if long term contract rates drop significantly below pre-Red Sea Crisis levels at the end of 2023.”
+She also pointed out that the truce is set to last only for 12 months, leaving both carriers and shippers facing an uncertain future. 
+“No one can say with any degree of certainty what the situation will be when the truce expires – or even if the agreement lasts the full 12 months,” she said. 
+
+HD Hyundai and Siemens join forces to modernise US shipbuilding (shippingwatch)
+HD Hyundai and Siemens are the latest to say they will help in President Trump's mission to restore US maritime dominance
+November 4, 2025
+2 Min Read
+The partners face a formidable task since the only ships to have been built in the US recently are those that are tied to Jones Act business or naval vessels for the US Navy. However, following President Trump’s signing of the executive order “Restoring America’s Maritime Dominance”, which itself is a questionable title, the pressure is now on to modernise US shipyards, re-train an expensive workforce, and introduce automation and digital shipbuilding technologies for the first time. 
+A key platform to funding the revitalisation of US shipyards – the port fees collected as result of the USTR Section 301 investigation into the dominance of Chinese shipbuilding – has been suspended for a year.
+The full title of the Ships for America Act, which has not yet passed into law, is the Shipbuilding and Harbor Infrastructure for Prosperity and Security for America Act. Its stated aim is to have 250 US-built commercial vessels flying the US flag on the water within ten years. However, analysts point out that ships take years to build in the US and there are few yards with experience of projects outside of Jones Act business.  
+However, the process has already begun. Hanwha Philly is already building a liquid natural gas carrier for its affiliate, Hanwha Shipping LLC. The vessel will be the first LNG carrier to be built in the US for 50 years.
+Meanwhile, the MoU prepares the way for Siemens Digital Industries Software to work with HD Hyundai on modernising US shipyards, develop workforce skills, and strengthen the maritime industrial base. The agreement launched joint initiatives for automation and global competitiveness, supporting US policy goals for cybersecurity and industrial resilience, the partners said. 
+The Siemens Xcelerator will provide underpin the process of the US shipbuilding revival. It is described as a digital business platform that combines hardware, software, and a partner ecosystem that supports digital transformation. 
+The two companies said that the collaboration would strengthen US maritime competitiveness and expand future cooperative opportunities. In alignment with US maritime policy goals, they plan jointly to support workforce development, cybersecurity, and industrial base resilience, helping to ensure the next generation of shipbuilders is equipped for a digital future, they said. 
+
+Suez Canal Authority seeks container lines return (seatrade)
+The Suez Canal invites all shipping lines to make trial voyages as CMA CGM has tests the water with two eastbound sailings through the waterway and the Red Sea.
+November 5, 2025
+3 Min Read
+The Suez Canal Authority (SCA) has met with representatives of major shipping lines to try and convince them to return to transiting the key waterway that connects Europe to Asia via the Red Sea.
+Admiral Ossama Rabiee, Chairman of the SCA, met with the representatives of 20 shipping lines and shipping agencies to discuss developments in the Red Sea and Bab el-Mandeb region. Major container lines, and many other shipping companies have diverted vessels via the Cape of Good for much of the last two years to avoid attacks in the Red Sea by the Houthi in Yemen. With peace continuing hold between Israel and Hamas in Gaza the Houthi have stopped attacking commercial shipping in the Red Sea region.
+The Admiral invited all shipping lines to conduct trial voyages of their container ships through the Suez Canal and commended French line CMA CGM for making two transits of the canal.
+Two container ships operated by French carrier CMA CGM recently transited the Suez Canal on their eastbound voyages to Asia, marking what consultant Linerlytica calls the “first tentative steps” in the return of shipping lines to the Red Sea.
+CMA CGM’s two vessels were both operating on its FAL1 service, which, like most other lines, have been diverted around the Cape of Good Hope over the last two years, following Houthi attacks on ships linked to, or calling at, Israeli companies or ports.
+“Notably CMA CGM has not diverted any North Europe headhaul ships westbound on the Suez [Canal] and is only redeploying ships on selective eastbound backhaul voyages in order to bring the ships and empty containers back to Asia following severe delays at European ports recently,” commented Linerlytica in its weekly market report.
+However, while the transits by 18,000 teu vessels are significant, CMA CGM is the only major container line that has continued to make adhoc transits of the Red Sea and Suez Canal over the last two years with the support of the French navy.
+The Marseille-headquartered line is looking to further Suez Canal transits. According to the SCA Tariq Zaghloul, CMA CGM Egypt & Sudan Cluster CEO told the meeting with the authorities that he “anticipated an increase in the group's voyages through the Suez Canal in the coming period”.‏
+The authority also reported MSC was looking to return to the canal on the backhaul to Asia. SCA said that Ehab Fathy, Operations Manager of the shipping line MSC in the Suez Canal region of Egypt, “anticipated a swift return of southbound vessels in the coming period, given the improved stability in the region”.
+Hapag-Lloyd meantime said it was monitoring developments in the Red Sea, while Maersk affirmed its commitment to investments in Egypt.
+According to the SCA October saw the highest number of vessels returning to transit the canal with 229 ships returning to the waterway. 
+For container shipping any return to the much shorter Suez route would release 130 ships, 5.9% of global capacity, for redeployment, “which would trigger severe disruptions to the freight and charter markets,” according to Linerlytica analysis.
+
+Flood of container capacity could trigger rate collapse on the Atlantic (shippingwatch)
+While utilization of ships on transatlantic routes is lower than in the years before the pandemic, carriers are on track to boost capacity big-time, writes Sea-intelligence.
+If container liner plans to increase capacity on westbound routes across the Atlantic are realized, it will lead to a downright collapse in freight rates on the key route, finds Sea-intelligence.
+In a new analysis, the firm looks at capacity prospects compared with current and historical capacity utilization – i.e. the space being used on ships.
+The analysis firm concludes that ship utilization as of September this year was significantly below the level seen in the years before the coronavirus pandemic around 2018-2019.
+At the same time, growth in shipping companies’ capacity on the route is expected to “become very extreme as we approach the end of 2025,” according to the analysis. It also emphasizes that spot rates largely follow capacity – albeit with a lag of around 28 weeks.
+Against this backdrop, Sea-Intelligence’s projections show that the spot rate for shipping a forty-foot container (FFE) westbound across the Atlantic could fall to USD -1,000 in January 2026.
+”The spot rates will obviously not go to the projected level of almost -1,000 USD/FFE, as negative spot rates do not make sense. But the model tells us that based on the 2018-2025 data, we are entering a territory where the utilisation is so weak that the model will likely cease to work and bottom out before rates become negative,” the analysis firm writes.
+“But most importantly, the analysis shows that the situation is becoming so serious that the realistic development will be that shipping companies will withdraw capacity from the trade to create a better balance.”
+Sea-Intelligence is therefore warning shippers that there is a real risk that some of the planned voyages in the coming months will end up being canceled.
+
+Matson projects more stable Chinese market after tariff pause (shippingwatch)
+However, the American container shipping company, which specializes in the Pacific Ocean, expects significantly lower results for 2025 as a whole.
+US-based container line Matson believes that the US-China agreement to pause the tariff war could create a more stable market in China.
+The statement comes in the carrier’s third-quarter financial report, which showed a decline in activity in the Chinese market. Matson specializes in Transpacific shipping.
+Container volumes into China fell by 12.8 percent compared to the same period last year, ”primarily due to the difficult environment characterized by continued uncertainty and volatility as a result of tariffs and global trade,” as Matson explains the decline.
+The downturn in activity between the US and Asia had an impact on earnings, which fell to a profit of USD 134.7 million from a profit of USD 199.1 million in the same quarter last year.
+Revenue declined from USD 962 million last year to USD 880 million in the third quarter of this year.
+”We expect operating income from ocean transportation in the fourth quarter of 2025 to be lower than the prior year due to lower freight rates and volume in our China service compared to the prior year. In the fourth quarter of 2025, we expect many of our customers in China to be cautious about inventory and work with previously purchased stocks,” writes chairman and CEO Matt Cox in the earnings report.
+”However, we expect a more stable trading environment for our customers in the fourth quarter as a result of less uncertainty surrounding tariffs, port charges, global trade, and other geopolitical factors due to the trade and economic agreement between the US and China.”
+
+MSC surpasses 7m teu in fleet capacity milestone （shippingwatch）
+The fleet of world’s largest container line is now larger than Maersk and Hapag-Lloyd combined.
+November 5, 2025
+Mediterranean Shipping Company (MSC) just keeps getting bigger and has now crossed the 7 million teu in capacity level putting it some 2.4 million teu ahead of its nearest rival Maersk.
+Analyst Alphaliner said in its weekly newsletter that the delivery of the 16,000 teu newbuilds MSC Salerno and MSC Grace from Dalian Shipbuilding International Corp (DSIC) and Yangzijiang respectively pushed the container line past the 7 million teu in capacity level.
+It has taken MSC taken just 15 months to reach 7 million fleet capacity from 6 million teu adding 799,000 teu from 68 newbuilding deliveries. There were also 25 vessels of 135,000 teu in capacity joining the fleet as charters and secondhand vessel acquisitions. The company has scrapped just nine vessels over the 15-month period all in the 900 – 3,300 teu range.
+With a fleet of 7 million teu in capacity MSC is larger than Maersk and Hapag-Lloyd combined, respectively the second and fifth largest lines with capacities of 4.59 million teu and 2.41 million teu.
+At present MSC controls 21% of the global container ship fleet by capacity but has further 125 newbuildings with a total capacity of 2.17 million teu on order potentially pushing it to 9 million teu in the coming years. However, the line does have a significant number of older vessels purchased secondhand in recent years which will be due for recycling in the coming years particularly if market conditions worsen due to overcapacity in the sector.
+The global container ship newbuild orderbook is at record level of over 10 million teu over 30% of the existing fleet. While diversions via the Cape of Good Hope to avoid Houthi attacks in the Red Sea have soaked up much of the new capacity delivered over the last two years the scale of new deliveries is putting the supply/demand balance and rates under pressure.
+Sixth largest container Ocean Network Express (ONE) has forecast that it will slip into the red in H2 FY2025 end 31 March 2026 with a net loss of $61 million.
+
+Maersk expands foothold in India with $2bn investment (LL)
+Investment from Maersk subsidiary APM Terminals will focus on expanding Pipavav port
+31 Oct 2025
+Maersk also registered a new Indian entity and flagged two vessels under the Indian registry
+DANISH container carrier Maersk has deepened its roots in India through a $2bn investment made during the India Maritime Week 2025, which took place this week.
+The investment will see its subsidiary APM Terminals Pipavav undertake an expansion of the port of Pipavav in the state of Gujarat.
+A memorandum of understanding was signed with the Gujarat Maritime Board. Maersk said the expansion would “significantly enhance the port’s capacity and capabilities with state-of-the-art container and liquid cargo-handling infrastructure”.
+“This investment plan is not just about expanding Pipavav Port, it’s about unlocking new opportunities for Gujarat, for India, and for global trade,” APM Terminals Asia & Middle East chief executive Jon Goldner said at IMW 2025.
+The agreement is subjected to a long-term concession agreement with Indian authorities.
+Maersk also reflagged two vessels, Maersk Vigo (IMO: 9401697) and Maersk Vilnius (IMO: 9408956), under the Indian register, as well as registering a new legal Indian entity, Maersk Bharat.
+This was done to align Maersk with the growing importance of domestic tonnage for supply chain resilience.
+Maersk Vigo was previously Singapore-flagged and built by Guangzhou Wenchong Shipyard. Maersk Vilnius was also previously Singapore-flagged and built by Dalian Shipbuilding.
+The carrier is also looking to increase its tie-ups with Indian shipyards. Maersk signed various MoUs for repair, maintenance and newbuilding opportunities.
+Shipbuilding was a key focus for this year’s IMW 2025, with Prime Minister Narendra Modi highlighting its priority for India’s maritime sector in the coming years.
+Maersk is also looking to purchase containers made by Indian companies.
+Beyond infrastructure, Maersk is exploring developing India’s maritime workforce by providing key training opportunities.
+
+Chinese yard prices stack up whatever happens to US port fees, argues Haynes Boone (LL)
+03 Nov 2025
+Thinking about ordering anywhere else? There isn’t anywhere else
+CHINESE dominance of shipbuilding is unshakeable and Trump’s plans to use port fees to resurrect the industry in the US will not succeed even if Washington doesn’t negotiate them away in trade talks with Beijing, according to a top shipbuilding lawyer.
+William Cecil is managing partner at the London office of Haynes Boone, a US firm acknowledged as one of the leading specialists in the sector.
+At the time of Cecil’s interview with Lloyd’s List on Friday, Donald Trump had just announced that the US was suspending the six- and even seven-figure-dollar levies on every call made by Chinese built or operated tonnage for one year.
+The scheme had been rolled out on October 14, on which date China retaliated with a broadly similar impost on ships with a US ownership or financial interest.
+But following a meeting between Trump and his Chinese counterpart Xi Jinping in Busan on Thursday, both sides agreed to take a breather pending further negotiations.
+“I expect things will go back to normal for a year. That fact that it is a year is significant,” said Cecil.
+“It’s not just delaying [roll out] by one or two months, which seems to have been the strategy on the tariffs. I suspect it will hold, because the reciprocal steps China took were painful.”
+Even when the prospect of unilateral US imposition of port fees first emerged earlier this year, it was always clear that there were going to be two big downsides. The first was the impact on US trade and the second was the inevitability of Chinese retaliation.
+After the initial announcement, several business sectors that faced detriment will almost certainly have made their case to the Trump administration, which has resulted in multiple subsequent amendments.
+The biggest question from Haynes Boone’s clients has been whether they should still order newbuildings from Chinese yards, said Cecil.
+For the brief period in which the industry was working out the answer to that conundrum, deals were not signed. But shipping now appears to have overcome any earlier reservations.
+According to statistics from Alphaliner, China’s share of the global boxship orderbook jumped to nearly 75% in Q3, even though that vessel type was one of the key targets of the US Trade Representative’s port fees scheme.
+“I have one client who had never built in China before and is now going to China for the first time. That is simply because the economics meant it made no sense to do otherwise,” Cecil observed.
+That will remain the case even if port fees are ultimately reinstated, he went on.
+“The US is 8%-10% of global trade. So you can build a ship in China and trade it in a lot of places without paying port fees.”
+Another consideration is that owners ordering new tonnage usually want to get their hands on the ships sooner rather than later.
+But the gap between signing a contract and delivery is running from two-and-a-half to three-and-a-half years right now. Even were owners minded to look elsewhere, no other shipbuilding nation is sitting on much by way of idle capacity right now.
+“Ships still need to be built and that’s not changing. If you want to reduce China’s market share in shipbuilding, you need to have another shipbuilding country that would take up the slack.
+“Japan hasn’t got a huge amount of capacity and hasn’t been building non-Japanese tonnage for a while, South Korea doesn’t have much spare capacity. So where are you going to build them?”
+It is not precluded that new shipbuilding centres will emerge in the coming period, especially in countries in which the state still plays a major role in economic planning.
+But a substantial supply of cheap labour would be required. While Philippines and Vietnam might fit that bill, neither of them has even one-tenth of the population of China. India’s nascent shipbuilding sector remains defence-oriented.
+There is another way of going about things. Anyone who has visited a Japanese yard knows that tasks such as fabrication shop welding have been within the capability of robots for decades.
+The cost of labour power is an important determinant. That’s why Japanese yards maximise technological inputs while their Chinese counterparts stick to old-school human metal-bashing.
+It’s not quite correct to claim that shipbuilding is still labour-intensive if you want it to be, Cecil commented. It’s more accurate to put the emphasis the other way round; it always will be labour-intensive unless you can’t afford it to be labour-intensive.
+These considerations are significant because Trump’s desire to drive a re-emergence of US shipbuilding, creating large numbers of blue-collar jobs for Americans, is central to the way port fees have been to the electorate.
+Following much haggling between Washington and Seoul, the big three Korean shipbuilders have promised to build facilities in the US. But their investment will still be small in the overall scheme of things and may generate little additional employment in the rustbelt.
+Press releases suggest that hulls will still be built in South Korea and then towed to the US for fitting out.
+Yes, such ships could easily be classified as “US-built” if that’s what the politicians want. But most of the work would still have been carried out in Asia.
+Changing shipbuilding’s centre of gravity is not in principle impossible. That has happened several times since the Second World War.
+Britain was the number one shipbuilding nation for over a century, building 57% of world tonnage in 1947. The decline was precipitate; just one decade later, that figure had fallen to 17%.
+By 1964, Japan was turning out 50% of the world’s ships. Its market share is now in the order of 10%-15%. South Korea started a shipbuilding industry from scratch in the 1970s and commanded 40% of the global orderbook in the early 2000s.
+China took the crown in 2010 and has held it ever since, developing a shipbuilding industry at scale. While there were at first issues with quality control, these have long ago been overcome.
+But while Trump’s wish to make American shipbuilding great again is understandable, nobody is going to pay $200m-$250m for a boxship that they could buy for $60m-$70m on the other side of the Pacific.
+“There is a recognition that China has what is close to a stranglehold on a strategically key industry — which is what shipping is, even though it’s an invisible industry.
+“The risk that China could turn off the taps on microchips is in the news a lot. If it turned the taps off on shipbuilding, the consequences would be slower, but still seismic.”
+So what now? As Cecil sees it, there is no getting around the reality that building a ship from start to finish in the US costs three or four times more than doing so in China.
+Owners are not going to buy from the US without big incentives to do so. While the US can afford to throw in enough carrots to grow its market share from its present minimal base, there are limits to what can be done.
+Access to Korean technology is going to help Trump’s effort. But there is also the question of the US’s diminished skill base, especially if it wants to go beyond fitting out.
+Outfitting is not rocket science. When Britain was still a shipbuilding contender, much of it was undertaken by apprentices, who were lads who left school at 14.
+In the run-up to the peak year of the shipping boom in 2008, Chinese yards went out into the countryside to recruit and were able to train up farmworkers for outfitting purposes in a matter of weeks.
+It would be a reversal of recent trends for the world’s largest economy to move down the value chain, but that might be the game plan here.
+Moreover, without skilled workers, orders would be limited to basic standardised vessel designs rather than anything more advanced, which would require expertise in project management and design systems.
+Cecil’s prediction is that, five years from now, the world’s shipbuilding industry will look pretty much like it does now.
+“The ships will probably look different, depending on what happens with new fuels and autonomous vessels.
+“But in terms of trying to alter the status quo in respect of Chinese dominance, it’s just too late.”
+
+Trouble ahead for marine insurers, IUMI warns (LL)
+04 Nov 2025
+Weak dollar squeezing premium income and boosting claims costs
+THERE may be trouble ahead for insurance markets, despite underwriters raking in record premiums last year, according to the latest annual statistics report from the International Union of Marine Insurance.
+Most classes look solid for now, with offshore energy the main exception. But political tensions, falling interest rates, the weak dollar and an ageing world fleet all point to a difficult 2026, the organisation’s secretary-general argued.
+As revealed at the influential trade association’s annual conference in Singapore in September, aggregate premiums hit an all-time high of $39.9bn in 2024, an increase of 1.5% on the prior year.
+IUMI identified key growth drivers as a continued rise in global trade volumes and values in the case of cargo, and a rise in vessel numbers and vessels values for hull & machinery.
+Stability was witnessed across all lines of business except for offshore, which fell victim to oil price dynamics, reducing premium income to $4.3bn, a cut of 7.9%.
+London continues to dominate this market with a 60% share. Notably, the Nordics were the only market to expand its share, which picked up 27%.
+In addition to pressures on oil prices, other factors at work included sanctions, decarbonisation initiatives and market capacity.
+Ocean hull premiums were reported at $9.67 billion, up by 3.5% on the previous year. Europe continues to dominate the niche and has seen an unbroken growth trend since 2019, with loss ratios relatively steady.
+Growth in the Russian hull market reached 42% largely due to sanctions preventing Russia from placing risks overseas. Loss ratios for Europe were described as relatively stable.
+Premiums for cargo insurance, which remains the single biggest class and makes up over half the total book, reached $22.64bn.
+While that represents a 1.6% uptick, IUMI believes the increase was subdued largely due to general economic and trade conditions.
+China performed particularly well, and loss ratios improved for the sixth consecutive year.
+The data in the report was gathered from a number of agencies including IUMI’s own sources and is analysed and presented with some additional commentary.
+The document also provides an update on IUMI’s Major Claims Database, which contains data from 2013 onward, with 30 national insurance associations now contributing to the hull and cargo analysis. More than 17,400 observations have now been recorded.
+For the first time, it also includes a hull inflation index, designed to help insurers explain marine repair cost inflation with reference to a range of macroeconomic indicators.
+IUMI secretary-general Lars Lange said: “Our data relating to 2024 shows that the ocean hull and cargo markets have been relatively stable with little positive development.
+“The offshore energy sector continued to struggle as a result of a low oil price and a reduction in capex spend in some regions.”
+Lange also highlighted problems on the horizon for all lines of business, with political and trade tensions creating an unprecedented level of uncertainty, including war risks, tariffs and other economic measures.
+Global interest rates have fallen, and while inflation is down in most regions, the weak US dollar is squeezing premium income, while adding to claims costs for insurers paying out in non-US dollar currencies.
+On top of this, the current stand-off over shipping decarbonisation leaves underwriters forced to cover a world fleet where the average vessel age is approaching 23 years.
+Climate change, the persistence of large vessel fires and risk accumulations are also taking their toll.
+
+Analysts warn that the shadow fleet is about to become more shady (shippingwatch)
+Shadow fleet activity and linked maritime incidents are expected to increase as non-compliant behavior will become the standard.
+The newly imposed US sanctions targeting Russia’s two largest oil companies, Rosneft and Lukoil, will have the collateral effect of pushing more vessels into illicit traffic and intensifying maritime unsafe practices for shipowners, project analysts.
+Russia’s unsanctioned scope in which it can sell crude oil has become even smaller due to actions by the US, UK, and EU.
+“This doesn’t halt the trade. Instead, it forces even more of it into the shadows,” says Tyler Nielsen to ShippingWatch. He is chief executive and principal advisor at consultancy Sanctions Advisory.
+Rosneft and Lukoil have so far accounted for approximately 60% of Russia’s seaborne crude exports to India, corresponding to around 1.6 to 1.7 million barrels per day, or about 35% of India’s total imports.
+As Opec+ countries increase their output of crude oil, more compliant crude can flow into countries such as India benefitting tanker companies, yet cheaper Russian oil will need to be transported and stored somewhere.
+Daniel Müller, intelligence analyst at risk and insurance solutions firm Ambrey, says that although countries as India and China are cutting back imports from Russia, the sanctions have already started to have consequences. He has observed initial transfers on the high seas between different shadow fleet actors.
+Müller anticipates a change in dark tanker vessel’s movement and shift in trade routes, although it is still unclear where the cargos will go.
+Scarlett Suarez, analyst at Dryad Global, tells ShippingWatch that long-term effectiveness of the sanctions may be limited by Russia’s adaptive strategies.
+“While the sanctions may reduce Russia’s revenue by between USD two and four billion annually, they inadvertently amplify illicit operations, undermining maritime safety as India shifts to mitigate supply disruptions,” Scarlett Suarez tells ShippingWatch.
+Dark fleet getting darker
+Dryad Global projects a 20 to 30% increase in shadow fleet activity by the first quarter of 2026, which could result in a 25 to 35% rise in maritime incidents, particularly in India’s coastal waters, where most of the Russian crude is shipped.
+Sanctions Advisory’s chief exec Tyler Nielsen worked in the early 2010s in the US Treasury on similar enforcement against Iranian oil importers.
+“Back then, it was a way to increase pressure. Now, it’s a way to evade, and the importers are similar, so they have extensive experience executing those mechanisms,” Tyler Nielsen warns.
+As more mainstream operators exit the market, Nielsen foresees that non-compliant behaviors will become the default standard for global crude trade.
+“Tactics such as disabling the Automatic Identification System (AIS) to ”go dark” or conducting continuous ship-to-ship transfers, are not new. They are simply being deployed at a much greater scale and will continue to be so,” he tells ShippingWatch.
+Data shared by Dryad Global shows that AIS-disabled vessels increase collision risks by about 40% in congested areas like the Arabian Sea, and the fleet’s aging tankers have caused more than 20 incidents since 2022.
+According to Scarlett Suarez, currently 30 to 40% of Russia’s shadow fleet disables or spoofs AIS to avoid tracking.
+“This could rise to 50 to 70% for India-bound routes, similar to Iran’s fleet, which operates 70 to 90% dark in the Persian Gulf,” says Drystad Global’s analyst.
+Ambrey’s analyst, Daniel Müller considers also sees it as possible that less crude will move by sea, as Iranian entities might try to establish a land route to Russia.
